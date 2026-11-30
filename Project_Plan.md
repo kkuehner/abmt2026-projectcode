@@ -4,14 +4,14 @@
 Reduce car use (trips, km) and congestion, and shift demand to PT, bike and walk, using a
 daily mobility-credit budget with congestion-dependent credit prices. Then check who carries the burden.
 
-## Status (2026-11-23)
+## Status (2026-11-30)
 
 | Phase | Status |
 |---|---|
 | **0. Baseline** | ✅ Baseline run, evaluation script (`evaluate_matsim_fribourg.py`), congestion per link and 15-min bin (TTI) |
 | **1a. Pricing** | ✅ Credit cost per trip, credit utility term (residents only, no income factor), credit-aware car routing |
-| **1b. Budget** | ✅ Implemented and unit-tested (budget B, look-ahead constraint, scarcity penalty f, credit output CSV); not yet run on the scenario |
-| **2. Testing & tuning** | 🔄 First run of 1a with realistic, moderate effects (see results); repeat once 1b exists |
+| **1b. Budget** | ✅ Implemented and unit-tested (budget B, look-ahead constraint, scarcity penalty f, credit output CSV). The Fribourg run completed 60 iterations. |
+| **2. Testing & tuning** | 🔄 Initial 1a and 1b runs evaluated. |
 | 3.–5. | Not started |
 
 ### First results: baseline vs. pricing without budget (residents)
@@ -46,6 +46,27 @@ Driver vehicle-km uses resident `car` legs scaled from the 10 % sample. Changes 
 In 1a, **34.9 % of residents** used more than the proposed **11.59-credit** daily allowance. This gives a reference for how much demand the default 1b budget might affect. Actual budget pressure will depend on how residents adapt and whose allowance is raised.
 
 [Mode share by driver and passenger](evaluation_baseline_vs_phase1a_updated/plots/09_mode_share_car_driver_passenger.png) · [Network delay and TTI](evaluation_baseline_vs_phase1a_updated/plots/08_network_congestion_15min.png)
+
+### 1b
+
+The budget run completed 60 iterations with an **11.59-credit** daily allowance and used the same baseline TTI table as the pricing-only run. Trip metrics cover Fribourg residents (`cantonName = fribourg`), and network delay includes all traffic.
+
+| Indicator | Pricing (1a) | Pricing + budget (1b) | Change |
+|---|---:|---:|---:|
+| Resident driver vehicle-km | 5.18 M | 2.21 M | −57.3 % |
+| Car driver share | 46.95 % | 19.61 % | −27.34 pp |
+| Car passenger share | 13.25 % | 22.58 % | +9.34 pp |
+| Public transport share | 13.03 % | 22.74 % | +9.71 pp |
+| Walking share | 23.87 % | 28.39 % | +4.52 pp |
+| Cycling share | 2.90 % | 6.68 % | +3.78 pp |
+| All-day network delay (veh·h) | 50,243 | 37,422 | −25.5 % |
+| Peak network delay (veh·h), 07:00–09:00 and 16:00–19:00 | 21,378 | 14,416 | −32.6 % |
+
+Driver vehicle-km uses resident `car` legs scaled from the 10 % sample. Changes use unrounded values.
+
+At iteration 60, residents used an average of **5.80 credits per day** and **11.3 %** exceeded their allowance. In 1a, **34.9 %** used more than the same allowance. The comparison reflects both the budget and the loop-pricing fix. The 1a run charged 445 loop trips, and 1b charged zero.
+
+[Mode share by driver and passenger](evaluation_phase1a_vs_phase1b/plots/09_mode_share_car_driver_passenger.png) · [Network delay and TTI](evaluation_phase1a_vs_phase1b/plots/08_network_congestion_15min.png)
 
 ## Decisions & parameters (single source of truth)
 

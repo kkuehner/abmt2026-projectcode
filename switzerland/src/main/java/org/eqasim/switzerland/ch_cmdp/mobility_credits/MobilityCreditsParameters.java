@@ -58,15 +58,23 @@ public class MobilityCreditsParameters implements ParameterDefinition {
 		public double ptTrips = 6.0;
 		/** Budget covers a car round trip of 2 x this distance (uncongested price). */
 		public double carRoundTripOneWay_km = 10.0;
-		/** Look-ahead: a remaining trip up to this distance can be walked (0 credits). */
+		/**
+		 * Look-ahead: a remaining trip up to this distance can be walked (0 credits).
+		 */
 		public double walkMax_km = 2.0;
 		/** Look-ahead: a remaining trip up to this distance can be cycled. */
 		public double bikeMax_km = 8.0;
-		/** Straight-line distance x this factor = estimated travel distance of a remaining trip. */
+		/**
+		 * Straight-line distance x this factor = estimated travel distance of a
+		 * remaining trip.
+		 */
 		public double beelineFactor = 1.3;
 	}
 
-	/** Scarcity penalty f = weight * (credit term per credit) * c_tour * s^exponent (Project_Plan.md D11). */
+	/**
+	 * Scarcity penalty f = weight * (credit term per credit) * c_tour * s^exponent
+	 * (Project_Plan.md D11).
+	 */
 	public static class ScarcityParameters {
 		public double weight = 1.0;
 		public double exponent = 2.0;
@@ -77,7 +85,7 @@ public class MobilityCreditsParameters implements ParameterDefinition {
 		 * Car passengers pay the car credits of the same trip divided by this
 		 * occupancy.
 		 */
-		public double occupancy = 2.0;
+		public double occupancy = 1.0;
 	}
 
 	/**
