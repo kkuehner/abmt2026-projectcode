@@ -23,6 +23,7 @@ public final class MobilityCreditsConfigGroup extends ReflectiveConfigGroup {
 	private String residentAttribute = "cantonName";
 	private String residentValue = "fribourg";
 	private boolean budgetEnabled = false;
+	private boolean dynamicPricing = false;
 	private int outputInterval = 10;
 
 	public MobilityCreditsConfigGroup() {
@@ -51,6 +52,16 @@ public final class MobilityCreditsConfigGroup extends ReflectiveConfigGroup {
 	@StringSetter("budgetEnabled")
 	public void setBudgetEnabled(boolean budgetEnabled) {
 		this.budgetEnabled = budgetEnabled;
+	}
+
+	@StringGetter("dynamicPricing")
+	public boolean isDynamicPricing() {
+		return dynamicPricing;
+	}
+
+	@StringSetter("dynamicPricing")
+	public void setDynamicPricing(boolean dynamicPricing) {
+		this.dynamicPricing = dynamicPricing;
 	}
 
 	@StringGetter("outputInterval")
@@ -123,8 +134,12 @@ public final class MobilityCreditsConfigGroup extends ReflectiveConfigGroup {
 		comments.put("budgetEnabled", "Adds the daily budget, look-ahead constraint and scarcity penalty (Phase 1b). "
 				+ "Default: false (pricing only). Requires DiscreteModeChoice modelType 'Tour' and tourEstimator "
 				+ "'Cumulative'; the run scripts then switch the DMC settings automatically.");
+		comments.put("dynamicPricing", "Phase 3A: congestion prices follow the congestion measured in the previous "
+				+ "iterations (option C), starting from congestionPath. Default: false (fixed prices, option B). "
+				+ "Works with and without the budget.");
 		comments.put("outputInterval",
-				"Write mobility_credits_persons.csv.gz every n iterations (and in the last one). 0: last only.");
+				"Write mobility_credits_persons.csv.gz (and with dynamic pricing mobility_credits_congestion.csv.gz) "
+						+ "every n iterations (and in the last one). 0: last only.");
 		return comments;
 	}
 }

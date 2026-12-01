@@ -80,6 +80,18 @@ public class MobilityCreditsParameters implements ParameterDefinition {
 		public double exponent = 2.0;
 	}
 
+	/** Dynamic congestion pricing, option C (Project_Plan.md D15-D19). Only used with mobilityCredits.dynamicPricing. */
+	public static class DynamicParameters {
+		/** Smoothing: next table = (1 - smoothing) * current table + smoothing * measured congestion. */
+		public double smoothing = 0.3;
+		/** Prices stay fixed during this last fraction of the iterations (0: update until the end). */
+		public double freezeFraction = 0.2;
+		/** A link and time bin with fewer car/truck traversals counts as uncongested (same rule as the input file). */
+		public int minVehicles = 5;
+		/** Length of a time bin in seconds. */
+		public double binSize_s = 900.0;
+	}
+
 	public static class CarPassengerParameters {
 		/**
 		 * Car passengers pay the car credits of the same trip divided by this
@@ -111,6 +123,7 @@ public class MobilityCreditsParameters implements ParameterDefinition {
 	public final CarPassengerParameters carPassenger = new CarPassengerParameters();
 	public final BudgetParameters budget = new BudgetParameters();
 	public final ScarcityParameters scarcity = new ScarcityParameters();
+	public final DynamicParameters dynamic = new DynamicParameters();
 
 	public static MobilityCreditsParameters buildDefault() {
 		return new MobilityCreditsParameters();
@@ -151,6 +164,22 @@ public class MobilityCreditsParameters implements ParameterDefinition {
 
 		if (!(budget.beelineFactor >= 1.0)) {
 			throw new IllegalStateException("budget.beelineFactor must be at least 1, got " + budget.beelineFactor);
+		}
+
+		if (!(dynamic.smoothing > 0.0 && dynamic.smoothing <= 1.0)) {
+			throw new IllegalStateException("dynamic.smoothing must be in (0, 1], got " + dynamic.smoothing);
+		}
+
+		if (!(dynamic.freezeFraction >= 0.0 && dynamic.freezeFraction <= 1.0)) {
+			throw new IllegalStateException("dynamic.freezeFraction must be in [0, 1], got " + dynamic.freezeFraction);
+		}
+
+		if (dynamic.minVehicles < 1) {
+			throw new IllegalStateException("dynamic.minVehicles must be at least 1, got " + dynamic.minVehicles);
+		}
+
+		if (!(dynamic.binSize_s > 0.0) || !Double.isFinite(dynamic.binSize_s)) {
+			throw new IllegalStateException("dynamic.binSize_s must be finite and positive, got " + dynamic.binSize_s);
 		}
 
 		requireWindow("pt.morningPeak", pt.morningPeakStart_h, pt.morningPeakEnd_h);

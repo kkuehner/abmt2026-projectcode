@@ -1,6 +1,7 @@
 package org.eqasim.switzerland.ch_cmdp.mobility_credits;
 
 import java.io.BufferedReader;
+import java.io.BufferedWriter;
 import java.io.IOException;
 import java.io.UncheckedIOException;
 import java.util.ArrayList;
@@ -8,6 +9,7 @@ import java.util.Arrays;
 import java.util.Comparator;
 import java.util.HashMap;
 import java.util.List;
+import java.util.Locale;
 import java.util.Map;
 
 import org.matsim.api.core.v01.Id;
@@ -15,8 +17,8 @@ import org.matsim.api.core.v01.network.Link;
 import org.matsim.core.utils.io.IOUtils;
 
 /**
- * Baseline congestion per link and time bin, used for fixed congestion
- * pricing (option B).
+ * Congestion per link and time bin. Read from the baseline file for fixed congestion pricing (option B); with
+ * dynamic pricing (option C) {@link DynamicPricingListener} replaces its content between iterations.
  * <p>
  * Supports CSV files with either seconds (`time_bin_start_s`) or hours
  * (`bin_start_hour`),
@@ -27,10 +29,53 @@ public class LinkCongestionTable {
 
 	static final String LINK_ID = "link_id";
 
-	private final Map<Id<Link>, Bins> bins;
+	/** Replaced as a whole (never modified), so readers always see one consistent table. */
+	private volatile Map<Id<Link>, Bins> bins;
 
 	private LinkCongestionTable(Map<Id<Link>, Bins> bins) {
 		this.bins = bins;
+	}
+
+	/**
+	 * Takes over the content of the other table. Everyone holding this table (credit calculator, router, look-ahead)
+	 * sees the new prices from then on. Only call between iterations, not while mode choice runs.
+	 */
+	void replaceWith(LinkCongestionTable other) {
+		this.bins = other.bins;
+	}
+
+	/** Visits every stored bin (link, start, end, ratio). */
+	public void forEach(BinConsumer consumer) {
+		for (var entry : bins.entrySet()) {
+			Bins linkBins = entry.getValue();
+
+			for (int i = 0; i < linkBins.starts.length; i++) {
+				consumer.accept(entry.getKey(), linkBins.starts[i], linkBins.ends[i], linkBins.ratios[i]);
+			}
+		}
+	}
+
+	@FunctionalInterface
+	public interface BinConsumer {
+		void accept(Id<Link> linkId, double start_s, double end_s, double ratio);
+	}
+
+	/** Writes the table in the input format (readable again with {@link #read(String)}). */
+	public void write(String path) {
+		try (BufferedWriter writer = IOUtils.getBufferedWriter(path)) {
+			writer.write("link_id,time_bin_start_s,time_bin_end_s,tti\n");
+
+			for (var entry : bins.entrySet()) {
+				Bins linkBins = entry.getValue();
+
+				for (int i = 0; i < linkBins.starts.length; i++) {
+					writer.write(String.format(Locale.US, "%s,%.0f,%.0f,%.4f\n", entry.getKey(), linkBins.starts[i],
+							linkBins.ends[i], linkBins.ratios[i]));
+				}
+			}
+		} catch (IOException e) {
+			throw new UncheckedIOException(e);
+		}
 	}
 
 	/**

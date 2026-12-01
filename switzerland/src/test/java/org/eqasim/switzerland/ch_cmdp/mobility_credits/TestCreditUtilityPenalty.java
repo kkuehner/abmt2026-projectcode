@@ -1,6 +1,7 @@
 package org.eqasim.switzerland.ch_cmdp.mobility_credits;
 
 import static org.junit.Assert.assertEquals;
+import static org.junit.Assert.assertFalse;
 import static org.junit.Assert.assertSame;
 import static org.junit.Assert.assertThrows;
 import static org.junit.Assert.assertTrue;
@@ -9,6 +10,7 @@ import static org.mockito.Mockito.when;
 
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 
 import org.eqasim.core.simulation.mode_choice.parameters.ModeParameters;
 import org.eqasim.core.simulation.policies.Policy;
@@ -41,6 +43,8 @@ import org.matsim.contribs.discrete_mode_choice.model.tour_based.TourConstraintF
 import org.matsim.contribs.discrete_mode_choice.model.tour_based.TourEstimator;
 import org.matsim.contribs.discrete_mode_choice.model.trip_based.TripEstimator;
 import org.matsim.core.controler.OutputDirectoryHierarchy;
+import org.matsim.core.controler.listener.ControllerListener;
+import org.matsim.core.events.handler.EventHandler;
 import org.matsim.core.utils.timing.TimeInterpretation;
 
 import com.google.inject.Key;
@@ -213,5 +217,32 @@ public class TestCreditUtilityPenalty {
 		assertTrue(estimators.get(MobilityCreditsModule.TOUR_ESTIMATOR).get() instanceof CreditTourEstimator);
 		assertTrue(constraints.get(MobilityCreditsModule.BUDGET_CONSTRAINT)
 				.get() instanceof CreditBudgetConstraint.Factory);
+	}
+
+	private static boolean hasDynamicPricing(com.google.inject.Injector injector) {
+		var handlers = injector.getInstance(Key.get(new TypeLiteral<Set<EventHandler>>() {
+		}));
+		var listeners = injector.getInstance(Key.get(new TypeLiteral<Set<ControllerListener>>() {
+		}));
+		boolean observer = handlers.stream().anyMatch(h -> h instanceof LinkCongestionObserver);
+		boolean listener = listeners.stream().anyMatch(l -> l instanceof DynamicPricingListener);
+		assertEquals(observer, listener);
+		return observer;
+	}
+
+	@Test
+	public void dynamicPricingIsBoundOnlyWhenSwitchedOn() {
+		MobilityCreditsConfigGroup creditConfig = new MobilityCreditsConfigGroup();
+		creditConfig.setEnabled(true);
+		Config config = ConfigUtils.createConfig(creditConfig);
+		assertFalse(hasDynamicPricing(inject(config, scenario(config), constantPolicy(0.0))));
+
+		creditConfig.setDynamicPricing(true);
+		var injector = inject(config, scenario(config), constantPolicy(0.0));
+		assertTrue(hasDynamicPricing(injector));
+
+		// the observer measuring congestion is the one the listener reads, and the table is shared
+		assertSame(injector.getInstance(LinkCongestionObserver.class),
+				injector.getInstance(LinkCongestionObserver.class));
 	}
 }

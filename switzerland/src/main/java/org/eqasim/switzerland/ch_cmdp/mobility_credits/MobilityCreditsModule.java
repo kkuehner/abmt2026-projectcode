@@ -44,6 +44,9 @@ import com.google.inject.Singleton;
  * </ul>
  * With {@code mobilityCredits.budgetEnabled} also the look-ahead constraint and the scarcity penalty (Phase 1b). Their
  * DMC names must be in the DMC config, see {@link #adaptConfig(Config)}.
+ * <p>
+ * With {@code mobilityCredits.dynamicPricing} the congestion prices are updated between iterations (Phase 3A, see
+ * {@link DynamicPricingListener}).
  */
 public class MobilityCreditsModule extends AbstractEqasimExtension {
 	private static final Logger logger = LogManager.getLogger(MobilityCreditsModule.class);
@@ -66,10 +69,16 @@ public class MobilityCreditsModule extends AbstractEqasimExtension {
 			return;
 		}
 
-		logger.info("Mobility credits enabled (budget: {})", creditConfig.isBudgetEnabled());
+		logger.info("Mobility credits enabled (budget: {}, dynamic pricing: {})", creditConfig.isBudgetEnabled(),
+				creditConfig.isDynamicPricing());
 		bind(UtilityPenalty.class).toProvider(UtilityPenaltyProvider.class);
 		bind(CreditStats.class).in(Singleton.class);
 		addControllerListenerBinding().to(CreditOutputListener.class);
+
+		if (creditConfig.isDynamicPricing()) {
+			addEventHandlerBinding().to(LinkCongestionObserver.class);
+			addControllerListenerBinding().to(DynamicPricingListener.class);
+		}
 
 		if (creditConfig.isBudgetEnabled()) {
 			bindTourConstraintFactory(BUDGET_CONSTRAINT).to(CreditBudgetConstraint.Factory.class);
@@ -149,6 +158,12 @@ public class MobilityCreditsModule extends AbstractEqasimExtension {
 		LinkCongestionTable table = LinkCongestionTable.read(url.getPath());
 		logger.info("Loaded congestion ratios for {} links from {}", table.getNumberOfLinks(), path);
 		return table;
+	}
+
+	@Provides
+	@Singleton
+	LinkCongestionObserver provideLinkCongestionObserver(MobilityCreditsParameters parameters) {
+		return new LinkCongestionObserver(parameters.dynamic.binSize_s);
 	}
 
 	@Provides
