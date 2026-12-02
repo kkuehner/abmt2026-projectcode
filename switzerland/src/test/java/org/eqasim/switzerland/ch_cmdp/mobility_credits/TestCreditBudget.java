@@ -131,6 +131,18 @@ public class TestCreditBudget {
 		assertEquals(15.0, day.getBudget(), DELTA);
 	}
 
+	@Test
+	public void fixedBudgetOverridesDefaultAndStillAllowsMinimumNeed() {
+		parameters.budget.credits = 4.0;
+		parameters.pt.constant_credits = 5.0;
+		assertEquals(4.0, CreditBudget.equal(calculator(), parameters).getBudget(null), DELTA);
+
+		Person person = person("p", new double[] { 0, 20000, 0 }, new double[] { 12, 13 });
+		var day = profiles().get(person);
+		assertTrue(day.isRaised());
+		assertEquals(10.0, day.getBudget(), DELTA);
+	}
+
 	// ----- look-ahead constraint -----
 
 	private static TripCandidate trip(String mode) {

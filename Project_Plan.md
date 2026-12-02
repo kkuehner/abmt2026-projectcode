@@ -112,8 +112,8 @@ Plots: [baseline vs. 1a](evaluation_baseline_vs_phase1a_occupancy_1.0/plots/09_m
 | D12 | Budget calibration check | Later: check B against the baseline's daily credits per resident ("B covers X %"), may replace D6 | Ties B to observed behaviour instead of a rule of thumb |
 | D13 | Loop trips (`*_loop`) | **0 credits**, never blocked by the budget | Survey trips with the same start and end: teleported with 0 km, no road use, mode fixed by the input. A price can't change behaviour and only uses up budget (caused the 1b crash of resident `1176674`) |
 | D14 | Running earlier phases | Every new feature gets its own `mobilityCredits.*` switch, **off by default**; one shared parameter file for all phases | Any earlier phase stays runnable with the current code (e.g. 1a = budget off); parameter changes apply to all phases |
-| D15 | 3A: measuring congestion | In the simulation, per link and 15-min bin, **cars and trucks only**, ≥ 5 traversals (else uncongested) | Same rule as the fixed table, so B vs. C compares only the pricing. Bikes still count with less weight: they use 0.2 PCU of road capacity in the simulation, which slows the cars and so shows up in the measured car times. A bike's own time is not measured, because it is slow from its speed, not from traffic |
-| D16 | 3A: TTI reference time | Free-flow time rounded as MATSim does (whole seconds + 1) | Otherwise very short links read TTI > 1.5 without any traffic. The Python table (B) still uses the exact free-flow time |
+| D15 | 3A: measuring congestion | In the simulation, per link and 15-min bin, **cars and trucks only**, ≥ 5 traversals (else uncongested) | Both the fixed table and dynamic observer exclude bike travel times. Bikes use 0.2 PCU in QSim, so their effect on car travel times still shows up in the measurements. |
+| D16 | TTI and delay reference time | Use `floor(link length / free speed) + 1` seconds for the one-second QSim runs. | The fixed price table and dynamic pricing use the same free-flow reference. This avoids charging for QSim's time step on short links. |
 | D17 | 3A: starting point | Iteration 0 uses the fixed baseline table (B) | Same start as 1a/1b; C only shows how prices move from there |
 | D18 | 3A: smoothing | `next = 0.7 · current + 0.3 · measured` after every iteration | Damps oscillation (leave priced road → road free → come back) |
 | D19 | 3A: freeze | No price updates in the last 20 % of iterations (from it. 48 of 60) | Agents settle under constant prices; the evaluation shows a stable state |
@@ -137,6 +137,7 @@ Plots: [baseline vs. 1a](evaluation_baseline_vs_phase1a_occupancy_1.0/plots/09_m
 | `routingValueOfTime_CHF_h` | 15.0 | fixed | Same as the tolls value of time |
 | `budget.ptTrips` | 6 | lever | D6: allowance for a PT-heavy day |
 | `budget.carRoundTripOneWay_km` | 10.0 | lever | D6: allowance for a typical car commute (2 × 10 km) → B ≈ 11.6 credits |
+| `budget.credits` | 0 | lever | Sets the allowance directly when positive. Zero activates the D6 rule. |
 | `budget.walkMax_km` / `bikeMax_km` | 2 / 8 | fixed | D10: matches the baseline mode-by-distance shares |
 | `budget.beelineFactor` | 1.3 | fixed | Usual straight-line → network detour |
 | `scarcity.weight` (w) | 1.0 | behavioural | At full scarcity a credit counts double |
@@ -146,32 +147,32 @@ Plots: [baseline vs. 1a](evaluation_baseline_vs_phase1a_occupancy_1.0/plots/09_m
 | `dynamic.minVehicles` | 5 | fixed | D15: same rule as the fixed table |
 | `dynamic.binSize_s` | 900 | fixed | 15-min bins, same as the fixed table |
 
-**Groups:** *fixed* = set once from data or convention, not tuned; *lever* = varied in a small scenario grid
-(the policy being studied); *behavioural* = unknown, shown as sensitivity. Fix the targets before tuning
-(e.g. "−X % car km, no group loses more than Y"), otherwise the result is chosen, not found.
+**Parameter groups.** Fixed settings come from data or design conventions. Policy levers vary in the sweep,
+and behavioural settings get sensitivity checks. Each comparison uses a matching control.
 
 ## Open issues
 
-**Bikes are counted as delayed cars (evaluation and price table; teammate is fixing).** Bikes are simulated on the
-road network (`mainMode = car,truck,bike`, seepage). `extract_link_congestion_from_events` in
-`evaluate_matsim_fribourg.py` uses every vehicle that enters and leaves a link, bikes included, and compares its time
-with the car free-flow time. A bike at ~4 m/s on a 50 km/h road then reads as a car at TTI ≈ 3.5. Example: link
-`56168` at 00:00 in `evaluation_results/csv_baseline/link_congestion_15min_bins.csv`, 1 vehicle, 34 m in 8 s
-(4.3 m/s), TTI 3.70. Consequences:
-- **Delay figures are too high**, and grow with the bike share. Likely explains why 1b at occupancy 1 shows more delay
-  than at occupancy 2 (bikes 9.3 % vs. 6.7 %) and why delay falls only 19 % while the driver share falls ~60 %.
-- **Congestion prices are too high** on links with many bikes, because the price table comes from the same function.
-
-Fix: take each vehicle's mode from the `vehicle enters traffic` event (`networkMode`) and skip bikes; re-evaluate all
-runs (events files only, no reruns), regenerate the price table, then rerun for Phase 2.
-Also to check (not verified): MATSim rounds link travel times up to whole seconds, so very short links can show
-TTI > 1.5 without any congestion.
+**Earlier congestion reports and fixed price tables used bike travel times and the continuous free-flow reference.**
+The evaluator now reads `networkMode` from `vehicle enters traffic` events, skips bike traversals, and uses the QSim
+reference in D16. Re-evaluate existing runs from their event files to update reported delay. Regenerate the baseline
+price table and rerun pricing scenarios to measure how corrected prices affect travel choices. The earlier results
+above use the original table.
 
 **Forced car tours can exceed the credit budget.** In 1b, resident `1176674` reached a zero-distance `car_loop` from the input with 0.7437 credits remaining. The loop cost 1 credit, and the mode rules offered no walking or other non-car option. The budget rejected the only option and replanning stopped.
 
 The tour model now checks vehicle continuity, trip rules, routing and utility as usual. A feasible walking tour remains available through the non-car safety net. If the budget rules out every otherwise feasible tour, the model selects the one with the smallest projected credit overrun. Each exception logs the resident, trip number, modes and projected overrun, and the iteration credit summary reports the count. Root cause fixed by D13: loop trips are now free and never blocked, so this case can no longer occur. The fallback stays as a guard; any forced overflow logged from now on is a real budget problem and worth checking.
 
 ## Model
+
+### Congestion reference time
+
+QSim advances in one-second steps in the Fribourg runs. It floors the nominal link travel time to a whole second and
+processes the exit at the next eligible node step. The fixed pricing table (B), the dynamic update (C), and the Python
+delay calculation therefore use `t_ref = floor(link length / free speed) + 1 second`. TTI is `max(1, mean link travel
+time / t_ref)`, and delay per vehicle is `max(0, mean link travel time − t_ref)`.
+
+At 07:00 on baseline link `1186191`, 43 non-bike traversals averaged 2.00 s. The continuous free-flow time of 1.019 s
+produced a TTI of 1.96 and a medium surcharge. The QSim reference is 2.00 s, giving a TTI of 1.00 for that bin.
 
 ### Cost per trip
 
@@ -212,7 +213,7 @@ log-normal fitted to the baseline trip distances per mode.
 | **0. Baseline** | Calibrated Fribourg 10% scenario unchanged; link × time congestion | Reference values; input for link prices |
 | **1a. Pricing** | Credit costs, credit utility term, credit-aware routing | Runnable "pricing without budget" scenario |
 | **1b. Budget** | Budget B, look-ahead constraint, f, credit output CSV | Credit balances visible; budget binds for some agents |
-| **2. Testing & tuning** | Scenario grid over levers; sensitivity for behavioural parameters | Fewer car trips and car km, less peak delay, stable convergence |
+| **2. Testing & tuning** | One-at-a-time tests for policy levers and behavioural parameters | Direction and size of changes in travel choices, delay, and credit balances |
 | **3A. Dynamic pricing** | Congestion prices updated from the previous iterations (option C) instead of the fixed baseline table (B) | Prices follow the congestion the policy leaves; comparison B vs. C |
 | **3B. Departure-time choice** | Agents can shift departure times, so the peak surcharges (car congestion, PT peak factor) can cause peak spreading | Peak spreading |
 | **3C. Fine tuning (optional)** | Per-agent acceptable distances in the look-ahead; more detailed scarcity penalty f | More realistic look-ahead and scarcity behaviour |
@@ -222,40 +223,25 @@ log-normal fitted to the baseline trip distances per mode.
 **Limitations:** activity chains are fixed (measure utility loss, not lost activities); no PT crowding; bikes pass
 queued cars (seepage, 0.2 PCU); freight is exempt; "dynamic" means "based on the previous iteration".
 
-### Phase 2: testing plan (proposal, not yet implemented)
+### Phase 2: testing plan
 
-**Question:** how large should B be? At 11.59 credits (D6 rule) 1b cuts the driver share from 51 % to ~20 %, far more
-than intended. In 1a, 34.9 % of residents used more than 11.59 credits, so the rule covers only ~65 % of today's
-daily credit use. Prices (1a levers) stay fixed; only the budget varies.
+The goal is to estimate how outcomes respond to each parameter. The Euler sweep tests **two values per
+policy lever or behavioural parameter** and compares them with a control at the defaults. All full runs
+use 60 iterations, seed 518745, occupancy 1.0, and the corrected baseline TTI table. Prices stay fixed
+except for the dynamic smoothing comparison, which uses its own dynamic control at 0.3.
 
-**Prerequisite:** the bike fix in the evaluation script and a regenerated price table without bikes. Running the
-grid before that would mean repeating every run.
+Price and scarcity comparisons use the default allowance of 11.5916 credits as a fixed amount. This
+keeps a change to a trip price from also recalculating the daily allowance through D6. The two D6
+inputs run with that rule active. In particular, testing 3 and 30 PT trips spans the point where the
+PT calculation overtakes the car round-trip allowance. The direct allowance tests use 17.0425 and
+31.4738 credits, covering 75 % and 95 % of credit use in the corrected 1a run.
 
-**Targets (to be fixed before tuning; numbers open):**
-- resident driver km −10 to −20 % vs. baseline;
-- peak network delay below 1a;
-- car passenger share not above baseline;
-- at most X % of residents with the budget raised to their minimum need.
-
-**Code changes:**
-
-| Where | What | Why |
-|---|---|---|
-| `MobilityCreditsParameters.budget` | New `credits`: 0 (default) = D6 rule; > 0 = fixed B | Grid sets B directly (`--credit-parameter:budget.credits 18`) |
-| `MobilityCreditsModule.provideCreditBudget` | Uses it; logs which rule applied | The log shows each run's B |
-| New `analyze_credits.py` | Reads `mobility_credits_persons.csv.gz`: daily credits per resident, B covering 75 / 85 / 95 % of residents, share over budget and raised | D12: B from data instead of a rule of thumb |
-| Tests | Fixed B overrides the rule; the minimum-need guarantee (D7) still applies | |
-
-**Runs (60 iterations each, ~7 in total):**
-
-| # | Run | Purpose |
-|---|---|---|
-| 1 | 1a with the new price table | Calibration: B for 75 / 85 / 95 % coverage from its persons file |
-| 2–4 | 1b at B(75 %), B(85 %), B(95 %) | Effect curve between ~65 % coverage (−31 pp drivers) and ~no effect |
-| 5–6 | Chosen B with scarcity `w` = 0 and 2 | Sensitivity to f (behavioural, not measurable) |
-| 7 | Chosen scenario, different seed | Run-to-run noise: which differences are real (cf. the unexplained delay gap between occupancy 1 and 2) |
-
-**Open decisions:** target numbers; coverage levels (75 / 85 / 95 %?); run capacity (~7 runs feasible?).
+The [Euler workflow](scripts/phase2_euler.sh) submits two smoke tests, **30 full runs** (28 variants
+and two controls), and a report job. The archive contains the exact sweep settings, per-run outcomes,
+and the direction and size of each change from its control. Outcomes include driver vehicle-km,
+mode shares, peak and daily delay, credit use, and budget pressure. The smoothing comparison also
+reports TTI changes across updates. With a single seed and one parameter varied at a time, these are
+descriptive tendencies at the settings tested.
 
 ## Running a scenario
 ```bash

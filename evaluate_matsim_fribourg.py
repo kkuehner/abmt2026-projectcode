@@ -6,9 +6,9 @@ Project: Tradable Mobility Credits with Dynamic Pricing (Canton of Fribourg)
 Updates:
 - Population and trip metrics use the mobility credits resident rule:
   cantonName must equal fribourg.
-- Road congestion extraction (`extract_link_congestion_from_events`) includes ALL vehicles 
-  on the network (residents, cross-border travelers, and freight) to ensure total physical 
-  congestion is accurately measured.
+- Road congestion extraction (`extract_link_congestion_from_events`) includes road traffic
+  from all populations, excludes bike traversals, and uses QSim's one-second
+  free-flow reference to calculate TTI and delay.
 
 run with:
 
@@ -24,6 +24,7 @@ python evaluate_matsim_fribourg.py \
 import os
 import gzip
 import argparse
+import math
 import xml.etree.ElementTree as ET
 from collections import defaultdict
 import numpy as np
@@ -198,7 +199,7 @@ def load_persons_and_trips(sim_dir):
     return persons, trips
 
 # ==============================================================================
-# 3. ROAD CONGESTION EXTRACTION (INCLUDES EVERYONE: Residents + Freight + External)
+# 3. ROAD CONGESTION EXTRACTION
 # ==============================================================================
 def parse_network_xml(network_path):
     open_fn = gzip.open if network_path.endswith(".gz") else open
@@ -232,9 +233,10 @@ def extract_link_congestion_from_events(
     min_sim_vehicles=DEFAULT_MIN_SIM_VEHICLES
 ):
     """
-    Parses output_events.xml(.gz) including ALL vehicles (residents, through-traffic, 
-    and freight) to calculate the primary road congestion metric: 
-    Travel Time Index (TTI) in 15-minute bins (default bin_size_s = 900s).
+    Parses output_events.xml(.gz) to calculate road Travel Time Index (TTI) in
+    15-minute bins. Bike traversals are excluded from counts and travel times
+    because link free-flow time is based on motor traffic.
+    The reference time is the first eligible exit tick in one-second QSim.
     Bins below the minimum completed traversal count get a neutral TTI of 1.0.
     Observed TTI and delay remain available for inspection.
     """
@@ -243,6 +245,7 @@ def extract_link_congestion_from_events(
 
     open_fn = gzip.open if events_path.endswith(".gz") else open
     valid_links = set(network_df["link_id"].unique())
+    bikes_in_traffic = set()
     enter_times = {}
     stats = defaultdict(lambda: [0, 0.0])
 
@@ -251,10 +254,16 @@ def extract_link_congestion_from_events(
         for event, elem in context:
             if elem.tag == "event":
                 etype = elem.attrib.get("type")
-                if etype == "entered link":
+                if etype == "vehicle enters traffic":
+                    vid = elem.attrib.get("vehicle")
+                    if elem.attrib.get("networkMode") == "bike":
+                        bikes_in_traffic.add(vid)
+                    else:
+                        bikes_in_traffic.discard(vid)
+                elif etype == "entered link":
                     lid = elem.attrib.get("link")
-                    if lid in valid_links:
-                        vid = elem.attrib.get("vehicle")
+                    vid = elem.attrib.get("vehicle")
+                    if lid in valid_links and vid not in bikes_in_traffic:
                         t = float(elem.attrib.get("time", 0.0))
                         enter_times[(vid, lid)] = t
                 elif etype == "left link":
@@ -275,6 +284,7 @@ def extract_link_congestion_from_events(
                     lid = elem.attrib.get("link")
                     vid = elem.attrib.get("vehicle")
                     enter_times.pop((vid, lid), None)
+                    bikes_in_traffic.discard(vid)
                 elem.clear()
 
     rows = []
@@ -282,17 +292,18 @@ def extract_link_congestion_from_events(
 
     for (lid, time_bin), (sim_count, sum_tt) in stats.items():
         net_info = net_lookup[lid]
-        free_tt = net_info["free_time_s"]
+        # QSim floors travel time and processes the exit at the next node tick.
+        free_tt = math.floor(net_info["free_time_s"]) + 1.0
         length_m = net_info["length_m"]
         cap_vh = net_info["capacity_vh"]
 
-        avg_tt = max(sum_tt / sim_count, free_tt) if sim_count > 0 else free_tt
+        avg_tt = sum_tt / sim_count
         delay_per_veh_s = max(0.0, avg_tt - free_tt)
         # Scale volume for 15-minute bin (capacity and volume scaled appropriately)
         scaled_volume = sim_count * sample_factor
         total_delay_veh_hours = (delay_per_veh_s * scaled_volume) / 3600.0
 
-        observed_tti = avg_tt / free_tt if free_tt > 0 else 1.0
+        observed_tti = max(1.0, avg_tt / free_tt)
         low_volume = sim_count < min_sim_vehicles
         tti = 1.0 if low_volume else observed_tti
         bin_hour = time_bin * (bin_size_s / 3600.0)
@@ -605,7 +616,7 @@ def plot_15min_network_congestion(bin_cong_base, bin_cong_comp, out_path, label_
 # 6. MAIN CLI ENTRYPOINT
 # ==============================================================================
 def main():
-    parser = argparse.ArgumentParser(description="Extract MATSim/eqasim metrics (residents only) & congestion in 15-min bins (everyone).")
+    parser = argparse.ArgumentParser(description="Extract Fribourg resident metrics and 15-minute road congestion excluding bike traversals.")
     parser.add_argument("--sim_dir", required=True, help="Path to baseline MATSim simulation output folder.")
     parser.add_argument("--compare_dir", default=None, help="Optional path to policy implementation output folder.")
     parser.add_argument("--label_base", default="Baseline", help="Legend label for baseline.")
@@ -629,7 +640,7 @@ def main():
 
     bin_cong_base, daily_cong_base = pd.DataFrame(), pd.DataFrame()
     if net_file and events_file:
-        print(f"[2/4] Extracting link congestion in 15-min bins (INCLUDES EVERYONE: residents, freight, cross-border)...")
+        print("[2/4] Extracting link congestion in 15-min bins, excluding bike traversals...")
         net_df = parse_network_xml(net_file)
         bin_cong_base, daily_cong_base = extract_link_congestion_from_events(
             events_file, net_df, sample_factor=args.sample_factor,

@@ -10,5 +10,12 @@ simulation_output
 simulation_output_baseline
 runs/
 
+# Euler bundles, batches, and downloads copied to the repository root
+/phase2_euler*_bundle/
+/abmt-phase2-tendencies-*/
+/tendencies.*/
+/phase2_results_*/
+/results.tar.gz
+
 # Generated link-level congestion exports
 /evaluation_*/**/link_congestion_15min_bins.csv

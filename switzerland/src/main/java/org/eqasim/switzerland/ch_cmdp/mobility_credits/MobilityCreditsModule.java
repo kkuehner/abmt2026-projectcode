@@ -210,12 +210,19 @@ public class MobilityCreditsModule extends AbstractEqasimExtension {
 	@Provides
 	@Singleton
 	CreditBudget provideCreditBudget(CreditCalculator calculator, MobilityCreditsParameters parameters) {
+		CreditBudget budget = CreditBudget.equal(calculator, parameters);
+		if (parameters.budget.credits > 0.0) {
+			logger.info("Fixed credit budget: {} credits/day (before the minimum-need guarantee)",
+					parameters.budget.credits);
+			return budget;
+		}
+
 		double pt = parameters.budget.ptTrips * calculator.getOffPeakPtTripCredits();
 		double car = 2.0 * calculator.getUncongestedCarTripCredits(parameters.budget.carRoundTripOneWay_km);
 		logger.info("Equal credit budget: max({} PT trips = {}, car round trip 2 x {} km = {}) = {} credits/day "
 				+ "(before the minimum-need guarantee)", parameters.budget.ptTrips, pt,
 				parameters.budget.carRoundTripOneWay_km, car, Math.max(pt, car));
-		return CreditBudget.equal(calculator, parameters);
+		return budget;
 	}
 
 	@Provides

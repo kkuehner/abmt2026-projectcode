@@ -54,6 +54,8 @@ public class MobilityCreditsParameters implements ParameterDefinition {
 
 	/** Budget and look-ahead (Project_Plan.md D6, D7, D10). */
 	public static class BudgetParameters {
+		/** Fixed daily allowance. Zero uses the PT and car round-trip rule. */
+		public double credits = 0.0;
 		/** Budget covers this many PT trips (off-peak price). */
 		public double ptTrips = 6.0;
 		/** Budget covers a car round trip of 2 x this distance (uncongested price). */
@@ -155,6 +157,7 @@ public class MobilityCreditsParameters implements ParameterDefinition {
 			throw new IllegalStateException("carPassenger.occupancy must be at least 1");
 		}
 
+		requireNonNegative("budget.credits", budget.credits);
 		requireNonNegative("budget.ptTrips", budget.ptTrips);
 		requireNonNegative("budget.carRoundTripOneWay_km", budget.carRoundTripOneWay_km);
 		requireNonNegative("budget.walkMax_km", budget.walkMax_km);
