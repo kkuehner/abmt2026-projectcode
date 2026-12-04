@@ -4,6 +4,7 @@ import ch.sbb.matsim.config.SwissRailRaptorConfigGroup;
 import ch.sbb.matsim.mobsim.qsim.SBBTransitModule;
 import ch.sbb.matsim.mobsim.qsim.pt.SBBTransitEngineQSimModule;
 import org.eqasim.switzerland.ch_cmdp.StrategyWeightDecay.StrategyWeightDecayModule;
+import org.eqasim.switzerland.ch_cmdp.departure_time.DepartureTimeChoiceModule;
 import org.eqasim.switzerland.ch_cmdp.mobility_credits.MobilityCreditsModule;
 import org.eqasim.switzerland.ch_cmdp.mobility_credits.MobilityCreditsRoutingModule;
 import org.eqasim.switzerland.ch_cmdp.tolls.TollsModule;
@@ -38,6 +39,7 @@ public class RunSimulation {
 		configurator.configure(config);
 		cmd.applyConfiguration(config);
 		MobilityCreditsModule.adaptConfig(config); // after the command line: it may enable the credit budget
+		DepartureTimeChoiceModule.adaptConfig(config); // after the command line: it may enable departure-time choice
 
 		if (cmd.hasOption("preventwaitingtoentertraffic")) {
 			if (cmd.getOption("preventwaitingtoentertraffic").get().equals("y")) {

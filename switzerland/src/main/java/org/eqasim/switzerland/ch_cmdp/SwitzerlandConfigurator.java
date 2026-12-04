@@ -3,6 +3,8 @@ package org.eqasim.switzerland.ch_cmdp;
 //import org.eqasim.core.components.config.EqasimConfigGroup;
 import org.eqasim.core.simulation.EqasimConfigurator;
 import org.eqasim.switzerland.ch_cmdp.config.SwissPTZonesConfigGroup;
+import org.eqasim.switzerland.ch_cmdp.departure_time.DepartureTimeChoiceConfigGroup;
+import org.eqasim.switzerland.ch_cmdp.departure_time.DepartureTimeChoiceModule;
 import org.eqasim.switzerland.ch_cmdp.mobility_credits.MobilityCreditsConfigGroup;
 import org.eqasim.switzerland.ch_cmdp.mobility_credits.MobilityCreditsModule;
 import org.eqasim.switzerland.ch_cmdp.mode_choice.SwissModeChoiceModule;
@@ -33,6 +35,11 @@ public class SwitzerlandConfigurator extends EqasimConfigurator {
 		// Must come after the core PolicyModule (registered in the super constructor), because it extends its penalty.
 		registerConfigGroup(new MobilityCreditsConfigGroup(), false);
 		registerModule(new MobilityCreditsModule(cmd));
+
+		// Departure-time choice: always registered, inactive unless departureTimeChoice.enabled = true.
+		// Independent of the credits, so it can also run on the baseline (control run).
+		registerConfigGroup(new DepartureTimeChoiceConfigGroup(), false);
+		registerModule(new DepartureTimeChoiceModule());
 	}
 
 	@Override

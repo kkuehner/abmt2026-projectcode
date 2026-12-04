@@ -4,93 +4,50 @@
 Reduce car use (trips, km) and congestion, and shift demand to PT, bike and walk, using a
 daily mobility-credit budget with congestion-dependent credit prices. Then check who carries the burden.
 
-## Status (2026-12-01)
+## Status (2026-12-04)
 
 | Phase | Status |
 |---|---|
 | **0. Baseline** | ✅ Baseline run, evaluation script (`evaluate_matsim_fribourg.py`), congestion per link and 15-min bin (TTI) |
 | **1a. Pricing** | ✅ Credit cost per trip, credit utility term (residents only, no income factor), credit-aware car routing |
 | **1b. Budget** | ✅ Implemented and unit-tested (budget B, look-ahead constraint, scarcity penalty f, credit output CSV). The Fribourg run completed 60 iterations. |
-| **2. Testing & tuning** | 🔄 Initial 1a and 1b runs evaluated, at occupancy 2 and 1.0 (D5). |
+| **2. Testing & tuning** | 🔄 1a and 1b rerun with the corrected price table and evaluation; 30-run one-at-a-time sweep done (tendencies below). |
 | **3A. Dynamic pricing** | ✅ Implemented and unit-tested (switch `dynamicPricing`, D15–D19); not yet run on the scenario |
-| 3B.–5. | Not started |
+| **3B. Departure-time choice** | ✅ Implemented and unit-tested (switch `departureTimeChoice.enabled`, D20–D24); not yet run on the scenario |
+| 3C.–5. | Not started |
 
-### First results: baseline vs. pricing without budget (residents)
+### Current results (corrected evaluation, occupancy 1.0)
 
-| Indicator | Baseline | Pricing (1a) | Change |
-|---|---|---|---|
-| Car mode share (incl. car passenger) | 66.1 % | 61.3 % | −4.9 pp |
-| PT / bike / walk share | 10.4 / 2.4 / 21.1 % | 13.1 / 3.1 / 22.6 % | +2.7 / +0.7 / +1.5 pp |
-| Car km (scaled) | 12.69 M | 12.41 M | −2.2 % |
-| Network delay, all traffic (veh·h) | 55,663 | 47,420 | −14.8 % |
+1a and 1b rerun with the corrected baseline price table (bikes excluded, QSim reference time, D15/D16) and
+evaluated with the corrected script. Budget 11.59 credits (D6), 60 iterations, seed 518745. Trip metrics cover
+Fribourg residents (`cantonName = fribourg`); network delay covers all road traffic except bikes.
 
-The shift is strongest for 2–20 km trips (car −5 to −6 pp, mostly to PT); trips above 50 km don't change.
-Source: `evaluation_base_vs_phase1/`.
-
-### 1a (occupancy 2)
-
-The pricing-only rerun used the regenerated baseline TTI table with a minimum of five simulated traversals per link per 15-minute bin. Person and trip metrics use the simulation's Fribourg resident filter (`cantonName = fribourg`). Network delay includes all traffic.
-
-| Indicator | Baseline | Pricing (1a) | Change |
-|---|---:|---:|---:|
-| Resident driver vehicle-km | 5.55 M | 5.18 M | −6.7 % |
-| Car driver share | 51.17 % | 46.95 % | −4.22 pp |
-| Car passenger share | 12.80 % | 13.25 % | +0.45 pp |
-| Public transport share | 11.19 % | 13.03 % | +1.84 pp |
-| Walking share | 22.48 % | 23.87 % | +1.40 pp |
-| Cycling share | 2.36 % | 2.90 % | +0.53 pp |
-| All-day network delay (veh·h) | 55,663 | 50,243 | −9.7 % |
-| Peak network delay (veh·h), 07:00–09:00 and 16:00–19:00 | 24,648 | 21,378 | −13.3 % |
-
-Driver vehicle-km uses resident `car` legs scaled from the 10 % sample. Changes use unrounded values.
-
-In 1a, **34.9 % of residents** used more than the proposed **11.59-credit** daily allowance. This gives a reference for how much demand the default 1b budget might affect. Actual budget pressure will depend on how residents adapt and whose allowance is raised.
-
-[Mode share by driver and passenger](evaluation_baseline_vs_phase1a_updated/plots/09_mode_share_car_driver_passenger.png) · [Network delay and TTI](evaluation_baseline_vs_phase1a_updated/plots/08_network_congestion_15min.png)
-
-### 1b (occupancy 2)
-
-The budget run completed 60 iterations with an **11.59-credit** daily allowance and used the same baseline TTI table as the pricing-only run. Trip metrics cover Fribourg residents (`cantonName = fribourg`), and network delay includes all traffic.
-
-| Indicator | Pricing (1a) | Pricing + budget (1b) | Change |
-|---|---:|---:|---:|
-| Resident driver vehicle-km | 5.18 M | 2.21 M | −57.3 % |
-| Car driver share | 46.95 % | 19.61 % | −27.34 pp |
-| Car passenger share | 13.25 % | 22.58 % | +9.34 pp |
-| Public transport share | 13.03 % | 22.74 % | +9.71 pp |
-| Walking share | 23.87 % | 28.39 % | +4.52 pp |
-| Cycling share | 2.90 % | 6.68 % | +3.78 pp |
-| All-day network delay (veh·h) | 50,243 | 37,422 | −25.5 % |
-| Peak network delay (veh·h), 07:00–09:00 and 16:00–19:00 | 21,378 | 14,416 | −32.6 % |
-
-Driver vehicle-km uses resident `car` legs scaled from the 10 % sample. Changes use unrounded values.
-
-At iteration 60, residents used an average of **5.80 credits per day** and **11.3 %** exceeded their allowance. In 1a, **34.9 %** used more than the same allowance. The comparison reflects both the budget and the loop-pricing fix. The 1a run charged 445 loop trips, and 1b charged zero.
-
-[Mode share by driver and passenger](evaluation_phase1a_vs_phase1b/plots/09_mode_share_car_driver_passenger.png) · [Network delay and TTI](evaluation_phase1a_vs_phase1b/plots/08_network_congestion_15min.png)
-
-### 1a and 1b with occupancy 1.0 (current default, D5)
-
-With occupancy 2, the 1b budget pushed about 9 pp of trips into the passenger seat. Both runs were repeated with `carPassenger.occupancy = 1.0`, so that a passenger pays the same as a driver. Same baseline, TTI table and budget (11.59 credits) as above.
-
-| Indicator | Baseline | 1a occ 1 | 1b occ 1 | Change 1a / 1b vs. baseline |
+| Indicator | Baseline | 1a (pricing) | 1b (pricing + budget) | Change 1a / 1b vs. baseline |
 |---|---:|---:|---:|---:|
-| Car driver share | 51.2 % | ~48.1 % | ~19.9 % | ~−3 / ~−31 pp |
-| Car passenger share | 12.8 % | ~11.5 % | ~13.4 % | ~−1 / ~+1 pp |
-| Car share (driver + passenger) | 63.97 % | 59.60 % | 33.29 % | −4.37 / −30.68 pp |
-| Public transport share | 11.19 % | 13.35 % | 27.98 % | +2.16 / +16.79 pp |
-| Walking share | 22.48 % | 23.94 % | 29.41 % | +1.46 / +6.93 pp |
-| Cycling share | 2.36 % | 3.12 % | 9.32 % | +0.75 / +6.95 pp |
-| Resident car-km, driver + passenger (scaled) | 7.11 M | 6.78 M | 3.87 M | −4.6 / −45.5 % |
-| All-day network delay (veh·h) | 55,663 | 52,068 | 45,040 | −6.5 / −19.1 % |
+| Car driver share | 51.2 % | ~48.2 % | ~20.1 % | ~−3 / ~−31 pp |
+| Car passenger share | 12.8 % | ~11.5 % | ~13.5 % | ~−1 / ~+1 pp |
+| Car share (driver + passenger) | 63.97 % | 59.71 % | 33.63 % | −4.27 / −30.34 pp |
+| Public transport share | 11.19 % | 13.30 % | 27.77 % | +2.11 / +16.58 pp |
+| Walking share | 22.48 % | 23.92 % | 29.36 % | +1.44 / +6.88 pp |
+| Cycling share | 2.36 % | 3.08 % | 9.25 % | +0.71 / +6.88 pp |
+| Resident car-km, driver + passenger (scaled) | 7.11 M | 6.79 M | 3.91 M | −4.5 / −45.0 % |
+| All-day network delay (veh·h) | 46,678 | 42,482 | 22,640 | −9.0 / −51.5 % |
 
-`~` values are read from the driver/passenger plots; the committed CSVs only hold the combined car share. Driver vehicle-km and peak delay still need to be extracted from the run outputs.
+`~` values are read from the driver/passenger plots; the CSVs only hold the combined car share. Changes use
+unrounded values. In 1b, delay falls in both peaks (morning peak ~1,360 → ~590 veh·h per 15 min, evening
+~1,670 → ~560) and the volume-weighted TTI stays below ~1.5 all day.
 
-Compared with 1b at occupancy 2, the driver share stays at about 20 %, but the passenger loophole closes (~13 % instead of 22.6 %); the trips go to PT (+5.2 pp) and bike (+2.6 pp) instead.
+Plots: [baseline vs. 1a](evaluation_baseline_vs_phase1a_occupancy_1.0_tti_excl_bikes_qsim1s/plots/09_mode_share_car_driver_passenger.png) · [baseline vs. 1b](evaluation_baseline_vs_phase1b_occupancy_1.0_tti_excl_bikes_qsim1s/plots/09_mode_share_car_driver_passenger.png) · [1a vs. 1b](evaluation_phase1a_vs_phase1b_occupancy_1.0_tti_excl_bikes_qsim1s/plots/09_mode_share_car_driver_passenger.png) · [network delay, baseline vs. 1b](evaluation_baseline_vs_phase1b_occupancy_1.0_tti_excl_bikes_qsim1s/plots/08_network_congestion_15min.png)
 
-**To check:** 1b at occupancy 1 has fewer car trips but **20 % more network delay** than 1b at occupancy 2 (45,040 vs. 37,422 veh·h). Possible causes: more network-simulated bikes (9.3 % vs. 6.7 %), more traffic from non-residents, or run-to-run noise.
+### Earlier runs (superseded, kept for the lessons)
 
-Plots: [baseline vs. 1a](evaluation_baseline_vs_phase1a_occupancy_1.0/plots/09_mode_share_car_driver_passenger.png) · [baseline vs. 1b](evaluation_baseline_vs_phase1b_occupancy_1.0/plots/09_mode_share_car_driver_passenger.png) · [1a vs. 1b](evaluation_phase1a_vs_phase1b_occupancy_1.0/plots/09_mode_share_car_driver_passenger.png) · [network delay, baseline vs. 1b](evaluation_baseline_vs_phase1b_occupancy_1.0/plots/08_network_congestion_15min.png)
+Delay and prices in these runs counted bikes as delayed cars, so their delay figures are too high
+(baseline 55,663 instead of 46,678 veh·h) and their prices too high on links with bikes.
+- **Occupancy 2 (D5):** in 1b the passenger share rose from 12.8 % to 22.6 % (passenger loophole); with
+  occupancy 1.0 it stays near baseline. Folders `evaluation_baseline_vs_phase1a_updated/`, `evaluation_phase1a_vs_phase1b/`.
+- **Loop trips (D13):** the first 1b attempt crashed on a forced `car_loop`; 1a charged 445 loop trips before the fix.
+- **Bike counting:** 1b at occupancy 1 showed only −19 % delay with the old evaluation; corrected it is −51.5 %.
+  Folders `evaluation_*_occupancy_1.0/`, `evaluation_base_vs_phase1/`.
 
 ## Decisions & parameters (single source of truth)
 
@@ -117,6 +74,11 @@ Plots: [baseline vs. 1a](evaluation_baseline_vs_phase1a_occupancy_1.0/plots/09_m
 | D17 | 3A: starting point | Iteration 0 uses the fixed baseline table (B) | Same start as 1a/1b; C only shows how prices move from there |
 | D18 | 3A: smoothing | `next = 0.7 · current + 0.3 · measured` after every iteration | Damps oscillation (leave priced road → road free → come back) |
 | D19 | 3A: freeze | No price updates in the last 20 % of iterations (from it. 48 of 60) | Agents settle under constant prices; the evaluation shows a stable state |
+| D20 | 3B: approach | Own replanning strategy `DepartureTimeChoice` next to mode choice (weight 0.05 each); it keeps the modes and only moves times | Mode and time choice settle together over the iterations; the DMC library stays untouched (joint choice would need deep DMC changes and ~5× estimation per tour) |
+| D21 | 3B: what moves | A whole tour (home → … → home) by one shift; activities inside keep their durations. Not allowed if the tour would start before the previous tour ends, end after the next tour starts, or leave the day (0–30 h) | Keeps activity chains and durations intact (chains are fixed, see limitations) |
+| D22 | 3B: reference time | Shifts and schedule delay are measured against the **input population** times, stored once at startup | Otherwise times drift step by step and agents can never "go back" |
+| D23 | 3B: schedule-delay penalty | Early **9 CHF/h**, late **36 CHF/h** (Small 1982: 0.6 × and 2.4 × value of time, VOT 15 CHF/h as in routing), × \|β_cost\| into utility (no income factor) | Standard reference; late arrival costs far more than early. 30 min early ≈ 4.5 CHF ≈ 0.43 utility |
+| D24 | 3B: who and switch | All agents of the main population (residents and others); freight and cross-border keep their times. Own switch `departureTimeChoice.enabled`, **independent of the credits** | Time choice is behaviour, not policy. The independent switch allows the control run "baseline + time choice", which separates the policy effect from the effect of time choice itself |
 
 ### Parameters
 
@@ -146,6 +108,13 @@ Plots: [baseline vs. 1a](evaluation_baseline_vs_phase1a_occupancy_1.0/plots/09_m
 | `dynamic.freezeFraction` | 0.2 | fixed | D19: last 20 % of iterations at constant prices |
 | `dynamic.minVehicles` | 5 | fixed | D15: same rule as the fixed table |
 | `dynamic.binSize_s` | 900 | fixed | 15-min bins, same as the fixed table |
+| `departureTimeChoice.shifts_min` | −60, −30, 0, 30, 60 | tunable (resolution) | D21: half-hour steps match the hourly peak windows; must contain 0 |
+| `departureTimeChoice.earlyPenalty_CHF_h` | 9.0 | behavioural | D23: 0.6 × VOT (Small 1982) |
+| `departureTimeChoice.latePenalty_CHF_h` | 36.0 | behavioural | D23: 2.4 × VOT (Small 1982) |
+| `departureTimeChoice.strategyWeight` | 0.05 | fixed | D20: same share of agents per iteration as mode choice |
+
+The `departureTimeChoice.*` values are config settings (`--config:departureTimeChoice.<name> <value>`), not credit
+parameters, because time choice also runs without credits (D24).
 
 **Parameter groups.** Fixed settings come from data or design conventions. Policy levers vary in the sweep,
 and behavioural settings get sensitivity checks. Each comparison uses a matching control.
@@ -154,9 +123,8 @@ and behavioural settings get sensitivity checks. Each comparison uses a matching
 
 **Earlier congestion reports and fixed price tables used bike travel times and the continuous free-flow reference.**
 The evaluator now reads `networkMode` from `vehicle enters traffic` events, skips bike traversals, and uses the QSim
-reference in D16. Re-evaluate existing runs from their event files to update reported delay. Regenerate the baseline
-price table and rerun pricing scenarios to measure how corrected prices affect travel choices. The earlier results
-above use the original table.
+reference in D16. ✅ Resolved: the price table was regenerated and 1a / 1b rerun and re-evaluated ("Current
+results"). Only the superseded runs still use the original table.
 
 **Forced car tours can exceed the credit budget.** In 1b, resident `1176674` reached a zero-distance `car_loop` from the input with 0.7437 credits remaining. The loop cost 1 credit, and the mode rules offered no walking or other non-car option. The budget rejected the only option and replanning stopped.
 
@@ -203,6 +171,17 @@ for each tour of the day, in order:
   if only budget-rejected options remain: choose the smallest overrun and log it
 ```
 
+### Departure-time choice (3B, per replanning of one agent)
+```
+for each tour of the day, in order (modes unchanged):
+  for each shift s in shifts_min (relative to the input times):
+     move all activity end times of the tour to input + s
+     feasible? starts after the previous tour, ends before the next one, all tour constraints
+               (incl. credit budget) accept it — the current timing is always feasible
+     utility = tour utility at the new times (travel times + credits) − schedule-delay penalty(s)
+  logit picks one shift; routes are updated for the new times
+```
+
 **Phase-3 extension:** per-agent walk/bike distance limits, drawn once per agent (person id + seed) from a
 log-normal fitted to the baseline trip distances per mode.
 
@@ -243,6 +222,19 @@ mode shares, peak and daily delay, credit use, and budget pressure. The smoothin
 reports TTI changes across updates. With a single seed and one parameter varied at a time, these are
 descriptive tendencies at the settings tested.
 
+**First tendencies** (driver km vs. control, from [the tendency plot](evaluation_phase2/plots/parameter_tendencies.png)):
+
+| Effect | Parameter (low / high value) |
+|---|---|
+| Large | `budget.credits` 17.04 / 31.47: **+39 / +111 %**; `car.distanceFactor_credits` 1 / 3: **+54 / −10 %**; `budget.carRoundTripOneWay_km` 5 / 20: −9 / +16 %; `budget.ptTrips` 30: +21 % (raises B to 15 credits; 3 has no effect) |
+| Medium | `car.constant_credits` 0.5 / 1.5: +6 / −5 % |
+| < 1 % | `creditValue_CHF`, both congestion surcharges, PT price and peak factor, bike price, scarcity `w` and `k`, `dynamic.smoothing` |
+
+Peak delay moves in the same direction, at about half to two thirds of the size. With the budget on, **the size
+of B decides the outcome**: prices matter mainly through how many car trips fit into B (distance factor,
+constant), while the credit term in the utility and the congestion surcharges barely change behaviour. Effects
+below ~1 % are within what a single seed can resolve.
+
 ## Running a scenario
 ```bash
 mvn -Pstandalone -pl switzerland -am package -DskipTests        # in repo root
@@ -269,15 +261,19 @@ tourEstimator `Cumulative`, which the Fribourg config has.
 
 **Which phase to run (D14):** same code and parameters, only the switches differ.
 
-| Phase | `mobilityCredits.enabled` | `mobilityCredits.budgetEnabled` | `mobilityCredits.dynamicPricing` |
-|---|---|---|---|
-| 0. Baseline | false (default) | – | – |
-| 1a. Pricing | true | false (default) | false (default) |
-| 1b. Budget | true | true | false (default) |
-| 3A. Dynamic pricing | true | true or false (with / without budget) | true |
+| Phase | `mobilityCredits.enabled` | `mobilityCredits.budgetEnabled` | `mobilityCredits.dynamicPricing` | `departureTimeChoice.enabled` |
+|---|---|---|---|---|
+| 0. Baseline | false (default) | – | – | false (default) |
+| 1a. Pricing | true | false (default) | false (default) | false (default) |
+| 1b. Budget | true | true | false (default) | false (default) |
+| 3A. Dynamic pricing | true | true or false (with / without budget) | true | false (default) |
+| 3B. Departure-time choice | true | true or false | true or false | true |
+| 3B control: baseline + time choice | false | – | – | true |
 
 Later phases add their own switch here (e.g. metric-based budget), off by default.
 Dynamic pricing still needs `congestionPath` as the starting table (D17).
+3B is judged against its control: policy + time choice vs. baseline + time choice (D24).
+The time-choice switch sits outside `mobilityCredits.*` so the control can run without credits (exception to D14).
 
 **Credit output** (whenever credits are enabled, also without budget):
 - Log line per iteration: mean credits/day, % of residents with < 10 % budget left, % over budget, % budget raised,
@@ -289,3 +285,5 @@ Dynamic pricing still needs `congestionPath` as the starting table (D17).
 - With dynamic pricing: `ITERS/it.N/N.mobility_credits_congestion.csv.gz` (same interval and last iteration) holds
   the TTI table used in that iteration, in the input format, so it can be reused as `congestionPath`. Log line per
   update: congested links, medium / high link-bins, mean TTI change (should shrink towards the freeze).
+- With departure-time choice: log line per iteration with the shifts chosen in that replanning, and the share of
+  all activity end times currently shifted by −60 … +60 min against the input (should settle over the iterations).
