@@ -1,0 +1,2 @@
+scenario,budget,resident_trips,driver_share_pct,passenger_share_pct,pt_share_pct,bike_share_pct,walk_share_pct,driver_km,daily_delay_veh_h,peak_delay_veh_h,residents_over_budget_pct,residents_with_budget_raised_pct,mean_credits_used
+budget_17.0425,17.0425,106872,30.42518152556329,13.87734860393742,21.81113855827532,6.542405868702747,27.343925443521222,3298212.3600000003,28191.529800000004,10831.9134,7.297156425551631,0.0,7.730314602999941

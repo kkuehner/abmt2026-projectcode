@@ -19,3 +19,7 @@ runs/
 
 # Generated link-level congestion exports
 /evaluation_*/**/link_congestion_15min_bins.csv
+
+# Phase 3B cluster bookkeeping
+/evaluation_phase3b_budget_sweep/jobs.txt
+/evaluation_phase3b_budget_sweep/budget_*/evaluation.ok

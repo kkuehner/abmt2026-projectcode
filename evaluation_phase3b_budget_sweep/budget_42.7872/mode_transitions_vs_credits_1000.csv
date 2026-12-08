@@ -1,0 +1,3444 @@
+dimension,group,mode_ref,mode_run,trips
+all,All residents,Bike,Bike,3241
+all,All residents,Bike,Car passenger,4
+all,All residents,Bike,Public Transport,3
+all,All residents,Bike,Walk,30
+all,All residents,Car driver,Bike,138
+all,All residents,Car driver,Car driver,50040
+all,All residents,Car driver,Car passenger,546
+all,All residents,Car driver,Public Transport,665
+all,All residents,Car driver,Walk,287
+all,All residents,Car passenger,Bike,23
+all,All residents,Car passenger,Car driver,81
+all,All residents,Car passenger,Car passenger,11327
+all,All residents,Car passenger,Public Transport,464
+all,All residents,Car passenger,Walk,324
+all,All residents,Public Transport,Bike,6
+all,All residents,Public Transport,Car driver,65
+all,All residents,Public Transport,Car passenger,310
+all,All residents,Public Transport,Public Transport,13656
+all,All residents,Public Transport,Walk,150
+all,All residents,Walk,Bike,56
+all,All residents,Walk,Car driver,39
+all,All residents,Walk,Car passenger,279
+all,All residents,Walk,Public Transport,132
+all,All residents,Walk,Walk,25037
+income,"10,000+ CHF",Bike,Bike,69
+income,"10,000+ CHF",Bike,Car passenger,1
+income,"10,000+ CHF",Bike,Walk,1
+income,"10,000+ CHF",Car driver,Bike,4
+income,"10,000+ CHF",Car driver,Car driver,2483
+income,"10,000+ CHF",Car driver,Car passenger,24
+income,"10,000+ CHF",Car driver,Public Transport,36
+income,"10,000+ CHF",Car driver,Walk,10
+income,"10,000+ CHF",Car passenger,Car driver,4
+income,"10,000+ CHF",Car passenger,Car passenger,197
+income,"10,000+ CHF",Car passenger,Public Transport,8
+income,"10,000+ CHF",Car passenger,Walk,11
+income,"10,000+ CHF",Public Transport,Car driver,3
+income,"10,000+ CHF",Public Transport,Car passenger,9
+income,"10,000+ CHF",Public Transport,Public Transport,317
+income,"10,000+ CHF",Public Transport,Walk,5
+income,"10,000+ CHF",Walk,Car driver,3
+income,"10,000+ CHF",Walk,Car passenger,10
+income,"10,000+ CHF",Walk,Public Transport,7
+income,"10,000+ CHF",Walk,Walk,794
+income,"2,500–<5,000 CHF",Bike,Bike,1565
+income,"2,500–<5,000 CHF",Bike,Car passenger,3
+income,"2,500–<5,000 CHF",Bike,Public Transport,3
+income,"2,500–<5,000 CHF",Bike,Walk,11
+income,"2,500–<5,000 CHF",Car driver,Bike,59
+income,"2,500–<5,000 CHF",Car driver,Car driver,21217
+income,"2,500–<5,000 CHF",Car driver,Car passenger,246
+income,"2,500–<5,000 CHF",Car driver,Public Transport,288
+income,"2,500–<5,000 CHF",Car driver,Walk,105
+income,"2,500–<5,000 CHF",Car passenger,Bike,10
+income,"2,500–<5,000 CHF",Car passenger,Car driver,32
+income,"2,500–<5,000 CHF",Car passenger,Car passenger,5722
+income,"2,500–<5,000 CHF",Car passenger,Public Transport,227
+income,"2,500–<5,000 CHF",Car passenger,Walk,141
+income,"2,500–<5,000 CHF",Public Transport,Bike,1
+income,"2,500–<5,000 CHF",Public Transport,Car driver,28
+income,"2,500–<5,000 CHF",Public Transport,Car passenger,152
+income,"2,500–<5,000 CHF",Public Transport,Public Transport,6478
+income,"2,500–<5,000 CHF",Public Transport,Walk,65
+income,"2,500–<5,000 CHF",Walk,Bike,26
+income,"2,500–<5,000 CHF",Walk,Car driver,21
+income,"2,500–<5,000 CHF",Walk,Car passenger,125
+income,"2,500–<5,000 CHF",Walk,Public Transport,52
+income,"2,500–<5,000 CHF",Walk,Walk,11794
+income,"5,000–<7,500 CHF",Bike,Bike,1039
+income,"5,000–<7,500 CHF",Bike,Walk,10
+income,"5,000–<7,500 CHF",Car driver,Bike,63
+income,"5,000–<7,500 CHF",Car driver,Car driver,16934
+income,"5,000–<7,500 CHF",Car driver,Car passenger,167
+income,"5,000–<7,500 CHF",Car driver,Public Transport,206
+income,"5,000–<7,500 CHF",Car driver,Walk,114
+income,"5,000–<7,500 CHF",Car passenger,Bike,9
+income,"5,000–<7,500 CHF",Car passenger,Car driver,31
+income,"5,000–<7,500 CHF",Car passenger,Car passenger,2926
+income,"5,000–<7,500 CHF",Car passenger,Public Transport,126
+income,"5,000–<7,500 CHF",Car passenger,Walk,97
+income,"5,000–<7,500 CHF",Public Transport,Bike,3
+income,"5,000–<7,500 CHF",Public Transport,Car driver,24
+income,"5,000–<7,500 CHF",Public Transport,Car passenger,80
+income,"5,000–<7,500 CHF",Public Transport,Public Transport,3739
+income,"5,000–<7,500 CHF",Public Transport,Walk,47
+income,"5,000–<7,500 CHF",Walk,Bike,15
+income,"5,000–<7,500 CHF",Walk,Car driver,7
+income,"5,000–<7,500 CHF",Walk,Car passenger,90
+income,"5,000–<7,500 CHF",Walk,Public Transport,41
+income,"5,000–<7,500 CHF",Walk,Walk,6759
+income,"7,500–<10,000 CHF",Bike,Bike,152
+income,"7,500–<10,000 CHF",Bike,Walk,6
+income,"7,500–<10,000 CHF",Car driver,Bike,6
+income,"7,500–<10,000 CHF",Car driver,Car driver,3537
+income,"7,500–<10,000 CHF",Car driver,Car passenger,50
+income,"7,500–<10,000 CHF",Car driver,Public Transport,53
+income,"7,500–<10,000 CHF",Car driver,Walk,23
+income,"7,500–<10,000 CHF",Car passenger,Bike,1
+income,"7,500–<10,000 CHF",Car passenger,Car passenger,461
+income,"7,500–<10,000 CHF",Car passenger,Public Transport,24
+income,"7,500–<10,000 CHF",Car passenger,Walk,19
+income,"7,500–<10,000 CHF",Public Transport,Car passenger,16
+income,"7,500–<10,000 CHF",Public Transport,Public Transport,652
+income,"7,500–<10,000 CHF",Public Transport,Walk,8
+income,"7,500–<10,000 CHF",Walk,Bike,3
+income,"7,500–<10,000 CHF",Walk,Car driver,2
+income,"7,500–<10,000 CHF",Walk,Car passenger,14
+income,"7,500–<10,000 CHF",Walk,Public Transport,10
+income,"7,500–<10,000 CHF",Walk,Walk,1420
+income,"<2,500 CHF",Bike,Bike,416
+income,"<2,500 CHF",Bike,Walk,2
+income,"<2,500 CHF",Car driver,Bike,6
+income,"<2,500 CHF",Car driver,Car driver,5869
+income,"<2,500 CHF",Car driver,Car passenger,59
+income,"<2,500 CHF",Car driver,Public Transport,82
+income,"<2,500 CHF",Car driver,Walk,35
+income,"<2,500 CHF",Car passenger,Bike,3
+income,"<2,500 CHF",Car passenger,Car driver,14
+income,"<2,500 CHF",Car passenger,Car passenger,2021
+income,"<2,500 CHF",Car passenger,Public Transport,79
+income,"<2,500 CHF",Car passenger,Walk,56
+income,"<2,500 CHF",Public Transport,Bike,2
+income,"<2,500 CHF",Public Transport,Car driver,10
+income,"<2,500 CHF",Public Transport,Car passenger,53
+income,"<2,500 CHF",Public Transport,Public Transport,2470
+income,"<2,500 CHF",Public Transport,Walk,25
+income,"<2,500 CHF",Walk,Bike,12
+income,"<2,500 CHF",Walk,Car driver,6
+income,"<2,500 CHF",Walk,Car passenger,40
+income,"<2,500 CHF",Walk,Public Transport,22
+income,"<2,500 CHF",Walk,Walk,4270
+residential_area,Urban core,Bike,Bike,793
+residential_area,Urban core,Bike,Public Transport,1
+residential_area,Urban core,Bike,Walk,5
+residential_area,Urban core,Car driver,Bike,3
+residential_area,Urban core,Car driver,Car driver,5190
+residential_area,Urban core,Car driver,Car passenger,82
+residential_area,Urban core,Car driver,Public Transport,135
+residential_area,Urban core,Car driver,Walk,48
+residential_area,Urban core,Car passenger,Bike,5
+residential_area,Urban core,Car passenger,Car driver,11
+residential_area,Urban core,Car passenger,Car passenger,1789
+residential_area,Urban core,Car passenger,Public Transport,105
+residential_area,Urban core,Car passenger,Walk,40
+residential_area,Urban core,Public Transport,Bike,1
+residential_area,Urban core,Public Transport,Car driver,18
+residential_area,Urban core,Public Transport,Car passenger,71
+residential_area,Urban core,Public Transport,Public Transport,4583
+residential_area,Urban core,Public Transport,Walk,49
+residential_area,Urban core,Walk,Bike,11
+residential_area,Urban core,Walk,Car driver,8
+residential_area,Urban core,Walk,Car passenger,53
+residential_area,Urban core,Walk,Public Transport,36
+residential_area,Urban core,Walk,Walk,7162
+residential_area,rural,Bike,Bike,878
+residential_area,rural,Bike,Car passenger,1
+residential_area,rural,Bike,Walk,10
+residential_area,rural,Car driver,Bike,66
+residential_area,rural,Car driver,Car driver,19270
+residential_area,rural,Car driver,Car passenger,181
+residential_area,rural,Car driver,Public Transport,200
+residential_area,rural,Car driver,Walk,88
+residential_area,rural,Car passenger,Bike,4
+residential_area,rural,Car passenger,Car driver,24
+residential_area,rural,Car passenger,Car passenger,3847
+residential_area,rural,Car passenger,Public Transport,130
+residential_area,rural,Car passenger,Walk,118
+residential_area,rural,Public Transport,Bike,1
+residential_area,rural,Public Transport,Car driver,16
+residential_area,rural,Public Transport,Car passenger,96
+residential_area,rural,Public Transport,Public Transport,3137
+residential_area,rural,Public Transport,Walk,29
+residential_area,rural,Walk,Bike,18
+residential_area,rural,Walk,Car driver,8
+residential_area,rural,Walk,Car passenger,81
+residential_area,rural,Walk,Public Transport,35
+residential_area,rural,Walk,Walk,6348
+residential_area,suburban,Bike,Bike,1185
+residential_area,suburban,Bike,Car passenger,3
+residential_area,suburban,Bike,Public Transport,2
+residential_area,suburban,Bike,Walk,11
+residential_area,suburban,Car driver,Bike,63
+residential_area,suburban,Car driver,Car driver,21640
+residential_area,suburban,Car driver,Car passenger,230
+residential_area,suburban,Car driver,Public Transport,266
+residential_area,suburban,Car driver,Walk,118
+residential_area,suburban,Car passenger,Bike,12
+residential_area,suburban,Car passenger,Car driver,40
+residential_area,suburban,Car passenger,Car passenger,4513
+residential_area,suburban,Car passenger,Public Transport,183
+residential_area,suburban,Car passenger,Walk,131
+residential_area,suburban,Public Transport,Bike,2
+residential_area,suburban,Public Transport,Car driver,24
+residential_area,suburban,Public Transport,Car passenger,108
+residential_area,suburban,Public Transport,Public Transport,4174
+residential_area,suburban,Public Transport,Walk,47
+residential_area,suburban,Walk,Bike,16
+residential_area,suburban,Walk,Car driver,19
+residential_area,suburban,Walk,Car passenger,108
+residential_area,suburban,Walk,Public Transport,41
+residential_area,suburban,Walk,Walk,8738
+residential_area,urban,Bike,Bike,385
+residential_area,urban,Bike,Walk,4
+residential_area,urban,Car driver,Bike,6
+residential_area,urban,Car driver,Car driver,3940
+residential_area,urban,Car driver,Car passenger,53
+residential_area,urban,Car driver,Public Transport,64
+residential_area,urban,Car driver,Walk,33
+residential_area,urban,Car passenger,Bike,2
+residential_area,urban,Car passenger,Car driver,6
+residential_area,urban,Car passenger,Car passenger,1178
+residential_area,urban,Car passenger,Public Transport,46
+residential_area,urban,Car passenger,Walk,35
+residential_area,urban,Public Transport,Bike,2
+residential_area,urban,Public Transport,Car driver,7
+residential_area,urban,Public Transport,Car passenger,35
+residential_area,urban,Public Transport,Public Transport,1762
+residential_area,urban,Public Transport,Walk,25
+residential_area,urban,Walk,Bike,11
+residential_area,urban,Walk,Car driver,4
+residential_area,urban,Walk,Car passenger,37
+residential_area,urban,Walk,Public Transport,20
+residential_area,urban,Walk,Walk,2789
+home_grid,"2548000,1176000",Car driver,Car driver,58
+home_grid,"2548000,1176000",Car passenger,Car passenger,15
+home_grid,"2548000,1176000",Car passenger,Walk,1
+home_grid,"2548000,1176000",Walk,Walk,1
+home_grid,"2548000,1184000",Bike,Bike,2
+home_grid,"2548000,1184000",Car driver,Car driver,38
+home_grid,"2548000,1184000",Car driver,Car passenger,2
+home_grid,"2548000,1184000",Car driver,Public Transport,3
+home_grid,"2548000,1184000",Car driver,Walk,4
+home_grid,"2548000,1184000",Car passenger,Car passenger,8
+home_grid,"2548000,1184000",Public Transport,Public Transport,5
+home_grid,"2548000,1184000",Walk,Walk,5
+home_grid,"2550000,1158000",Bike,Bike,8
+home_grid,"2550000,1158000",Car driver,Car driver,62
+home_grid,"2550000,1158000",Car driver,Car passenger,2
+home_grid,"2550000,1158000",Car passenger,Car passenger,9
+home_grid,"2550000,1158000",Public Transport,Public Transport,7
+home_grid,"2550000,1158000",Walk,Walk,6
+home_grid,"2550000,1160000",Bike,Bike,5
+home_grid,"2550000,1160000",Car driver,Car driver,10
+home_grid,"2550000,1160000",Car passenger,Car passenger,3
+home_grid,"2550000,1160000",Public Transport,Public Transport,2
+home_grid,"2550000,1160000",Walk,Walk,7
+home_grid,"2550000,1162000",Bike,Bike,4
+home_grid,"2550000,1162000",Car driver,Car driver,57
+home_grid,"2550000,1162000",Car passenger,Car passenger,5
+home_grid,"2550000,1162000",Public Transport,Public Transport,9
+home_grid,"2550000,1162000",Walk,Walk,8
+home_grid,"2550000,1164000",Car driver,Car driver,5
+home_grid,"2550000,1166000",Bike,Bike,2
+home_grid,"2550000,1166000",Car driver,Car driver,21
+home_grid,"2550000,1166000",Car passenger,Car passenger,3
+home_grid,"2550000,1166000",Car passenger,Public Transport,1
+home_grid,"2550000,1166000",Public Transport,Public Transport,1
+home_grid,"2550000,1166000",Walk,Walk,4
+home_grid,"2550000,1174000",Bike,Bike,2
+home_grid,"2550000,1174000",Car driver,Car driver,16
+home_grid,"2550000,1174000",Car passenger,Car passenger,8
+home_grid,"2550000,1174000",Public Transport,Public Transport,1
+home_grid,"2550000,1174000",Walk,Walk,2
+home_grid,"2550000,1180000",Bike,Bike,2
+home_grid,"2550000,1180000",Car driver,Car driver,5
+home_grid,"2550000,1180000",Car passenger,Car passenger,8
+home_grid,"2550000,1180000",Public Transport,Public Transport,4
+home_grid,"2550000,1180000",Walk,Walk,2
+home_grid,"2550000,1182000",Car driver,Car driver,44
+home_grid,"2550000,1182000",Car passenger,Car passenger,21
+home_grid,"2550000,1182000",Car passenger,Walk,1
+home_grid,"2550000,1182000",Public Transport,Public Transport,9
+home_grid,"2550000,1182000",Walk,Walk,13
+home_grid,"2550000,1184000",Bike,Bike,6
+home_grid,"2550000,1184000",Car driver,Car driver,291
+home_grid,"2550000,1184000",Car driver,Car passenger,3
+home_grid,"2550000,1184000",Car driver,Public Transport,3
+home_grid,"2550000,1184000",Car driver,Walk,2
+home_grid,"2550000,1184000",Car passenger,Car passenger,68
+home_grid,"2550000,1184000",Car passenger,Public Transport,1
+home_grid,"2550000,1184000",Car passenger,Walk,2
+home_grid,"2550000,1184000",Public Transport,Public Transport,47
+home_grid,"2550000,1184000",Walk,Walk,124
+home_grid,"2550000,1186000",Car driver,Car driver,50
+home_grid,"2550000,1186000",Car passenger,Car passenger,14
+home_grid,"2550000,1186000",Public Transport,Public Transport,7
+home_grid,"2550000,1186000",Walk,Walk,3
+home_grid,"2552000,1150000",Car driver,Car driver,4
+home_grid,"2552000,1150000",Car passenger,Car passenger,1
+home_grid,"2552000,1150000",Public Transport,Public Transport,1
+home_grid,"2552000,1150000",Walk,Walk,2
+home_grid,"2552000,1152000",Bike,Bike,6
+home_grid,"2552000,1152000",Car driver,Car driver,187
+home_grid,"2552000,1152000",Car passenger,Car passenger,27
+home_grid,"2552000,1152000",Car passenger,Walk,1
+home_grid,"2552000,1152000",Public Transport,Public Transport,25
+home_grid,"2552000,1152000",Walk,Walk,37
+home_grid,"2552000,1154000",Car driver,Car driver,3
+home_grid,"2552000,1158000",Bike,Bike,2
+home_grid,"2552000,1158000",Car driver,Car driver,101
+home_grid,"2552000,1158000",Car passenger,Car passenger,14
+home_grid,"2552000,1158000",Public Transport,Car passenger,1
+home_grid,"2552000,1158000",Public Transport,Public Transport,4
+home_grid,"2552000,1158000",Walk,Car passenger,1
+home_grid,"2552000,1158000",Walk,Walk,12
+home_grid,"2552000,1160000",Bike,Bike,2
+home_grid,"2552000,1160000",Car driver,Car driver,95
+home_grid,"2552000,1160000",Car passenger,Car passenger,43
+home_grid,"2552000,1160000",Car passenger,Public Transport,3
+home_grid,"2552000,1160000",Public Transport,Public Transport,23
+home_grid,"2552000,1160000",Walk,Walk,31
+home_grid,"2552000,1162000",Car driver,Car driver,116
+home_grid,"2552000,1162000",Car passenger,Car passenger,20
+home_grid,"2552000,1162000",Public Transport,Public Transport,14
+home_grid,"2552000,1162000",Walk,Walk,36
+home_grid,"2552000,1164000",Bike,Bike,8
+home_grid,"2552000,1164000",Car driver,Car driver,215
+home_grid,"2552000,1164000",Car driver,Walk,2
+home_grid,"2552000,1164000",Car passenger,Car passenger,41
+home_grid,"2552000,1164000",Car passenger,Public Transport,1
+home_grid,"2552000,1164000",Car passenger,Walk,2
+home_grid,"2552000,1164000",Public Transport,Public Transport,51
+home_grid,"2552000,1164000",Walk,Car passenger,1
+home_grid,"2552000,1164000",Walk,Public Transport,1
+home_grid,"2552000,1164000",Walk,Walk,60
+home_grid,"2552000,1166000",Bike,Bike,5
+home_grid,"2552000,1166000",Car driver,Car driver,96
+home_grid,"2552000,1166000",Car passenger,Car passenger,10
+home_grid,"2552000,1166000",Public Transport,Car passenger,2
+home_grid,"2552000,1166000",Public Transport,Public Transport,13
+home_grid,"2552000,1166000",Walk,Public Transport,1
+home_grid,"2552000,1166000",Walk,Walk,13
+home_grid,"2552000,1176000",Bike,Bike,8
+home_grid,"2552000,1176000",Car driver,Car driver,56
+home_grid,"2552000,1176000",Car passenger,Car passenger,10
+home_grid,"2552000,1176000",Car passenger,Public Transport,2
+home_grid,"2552000,1176000",Public Transport,Public Transport,2
+home_grid,"2552000,1176000",Walk,Walk,9
+home_grid,"2552000,1178000",Car driver,Car driver,4
+home_grid,"2552000,1180000",Bike,Bike,6
+home_grid,"2552000,1180000",Car driver,Car driver,53
+home_grid,"2552000,1180000",Car driver,Car passenger,2
+home_grid,"2552000,1180000",Car driver,Public Transport,2
+home_grid,"2552000,1180000",Car passenger,Car passenger,14
+home_grid,"2552000,1180000",Public Transport,Public Transport,8
+home_grid,"2552000,1180000",Walk,Walk,18
+home_grid,"2552000,1182000",Bike,Bike,2
+home_grid,"2552000,1182000",Car driver,Car driver,60
+home_grid,"2552000,1182000",Car passenger,Car passenger,13
+home_grid,"2552000,1182000",Car passenger,Walk,1
+home_grid,"2552000,1182000",Public Transport,Public Transport,7
+home_grid,"2552000,1182000",Walk,Car passenger,2
+home_grid,"2552000,1182000",Walk,Walk,13
+home_grid,"2552000,1184000",Car driver,Bike,2
+home_grid,"2552000,1184000",Car driver,Car driver,132
+home_grid,"2552000,1184000",Car passenger,Car passenger,33
+home_grid,"2552000,1184000",Car passenger,Walk,1
+home_grid,"2552000,1184000",Public Transport,Car passenger,1
+home_grid,"2552000,1184000",Public Transport,Public Transport,11
+home_grid,"2552000,1184000",Walk,Walk,39
+home_grid,"2552000,1186000",Bike,Bike,10
+home_grid,"2552000,1186000",Car driver,Car driver,219
+home_grid,"2552000,1186000",Car driver,Walk,2
+home_grid,"2552000,1186000",Car passenger,Bike,1
+home_grid,"2552000,1186000",Car passenger,Car passenger,48
+home_grid,"2552000,1186000",Public Transport,Public Transport,12
+home_grid,"2552000,1186000",Walk,Bike,1
+home_grid,"2552000,1186000",Walk,Walk,45
+home_grid,"2552000,1188000",Car driver,Car driver,20
+home_grid,"2552000,1188000",Car passenger,Car passenger,1
+home_grid,"2552000,1188000",Walk,Walk,7
+home_grid,"2554000,1148000",Bike,Bike,3
+home_grid,"2554000,1148000",Car driver,Car driver,23
+home_grid,"2554000,1148000",Car driver,Car passenger,1
+home_grid,"2554000,1148000",Car driver,Public Transport,1
+home_grid,"2554000,1148000",Public Transport,Public Transport,1
+home_grid,"2554000,1148000",Walk,Walk,4
+home_grid,"2554000,1150000",Bike,Bike,25
+home_grid,"2554000,1150000",Car driver,Car driver,450
+home_grid,"2554000,1150000",Car driver,Car passenger,2
+home_grid,"2554000,1150000",Car driver,Public Transport,3
+home_grid,"2554000,1150000",Car driver,Walk,1
+home_grid,"2554000,1150000",Car passenger,Car passenger,95
+home_grid,"2554000,1150000",Car passenger,Walk,2
+home_grid,"2554000,1150000",Public Transport,Car passenger,2
+home_grid,"2554000,1150000",Public Transport,Public Transport,53
+home_grid,"2554000,1150000",Walk,Car passenger,6
+home_grid,"2554000,1150000",Walk,Walk,200
+home_grid,"2554000,1152000",Bike,Bike,22
+home_grid,"2554000,1152000",Car driver,Car driver,243
+home_grid,"2554000,1152000",Car driver,Car passenger,1
+home_grid,"2554000,1152000",Car driver,Public Transport,2
+home_grid,"2554000,1152000",Car passenger,Car driver,1
+home_grid,"2554000,1152000",Car passenger,Car passenger,67
+home_grid,"2554000,1152000",Car passenger,Walk,1
+home_grid,"2554000,1152000",Public Transport,Car driver,1
+home_grid,"2554000,1152000",Public Transport,Public Transport,47
+home_grid,"2554000,1152000",Public Transport,Walk,1
+home_grid,"2554000,1152000",Walk,Walk,110
+home_grid,"2554000,1158000",Bike,Bike,2
+home_grid,"2554000,1158000",Car driver,Car driver,60
+home_grid,"2554000,1158000",Car driver,Public Transport,2
+home_grid,"2554000,1158000",Car passenger,Car passenger,20
+home_grid,"2554000,1158000",Public Transport,Public Transport,9
+home_grid,"2554000,1158000",Walk,Walk,16
+home_grid,"2554000,1160000",Bike,Bike,2
+home_grid,"2554000,1160000",Car driver,Car driver,85
+home_grid,"2554000,1160000",Car passenger,Car passenger,16
+home_grid,"2554000,1160000",Public Transport,Public Transport,14
+home_grid,"2554000,1160000",Walk,Walk,16
+home_grid,"2554000,1162000",Bike,Bike,4
+home_grid,"2554000,1162000",Car driver,Car driver,108
+home_grid,"2554000,1162000",Car driver,Car passenger,4
+home_grid,"2554000,1162000",Car passenger,Car passenger,34
+home_grid,"2554000,1162000",Car passenger,Public Transport,1
+home_grid,"2554000,1162000",Car passenger,Walk,1
+home_grid,"2554000,1162000",Public Transport,Public Transport,37
+home_grid,"2554000,1162000",Walk,Walk,23
+home_grid,"2554000,1164000",Bike,Bike,12
+home_grid,"2554000,1164000",Car driver,Car driver,176
+home_grid,"2554000,1164000",Car driver,Car passenger,1
+home_grid,"2554000,1164000",Car driver,Public Transport,1
+home_grid,"2554000,1164000",Car passenger,Car passenger,62
+home_grid,"2554000,1164000",Car passenger,Public Transport,2
+home_grid,"2554000,1164000",Car passenger,Walk,1
+home_grid,"2554000,1164000",Public Transport,Car passenger,3
+home_grid,"2554000,1164000",Public Transport,Public Transport,64
+home_grid,"2554000,1164000",Public Transport,Walk,1
+home_grid,"2554000,1164000",Walk,Car passenger,2
+home_grid,"2554000,1164000",Walk,Walk,104
+home_grid,"2554000,1166000",Car driver,Car driver,19
+home_grid,"2554000,1166000",Car passenger,Car passenger,6
+home_grid,"2554000,1166000",Walk,Walk,4
+home_grid,"2554000,1174000",Car driver,Car driver,6
+home_grid,"2554000,1174000",Car passenger,Car passenger,2
+home_grid,"2554000,1174000",Public Transport,Car passenger,1
+home_grid,"2554000,1174000",Walk,Walk,1
+home_grid,"2554000,1176000",Car driver,Car driver,62
+home_grid,"2554000,1176000",Car passenger,Car passenger,16
+home_grid,"2554000,1176000",Public Transport,Public Transport,7
+home_grid,"2554000,1176000",Walk,Walk,10
+home_grid,"2554000,1178000",Bike,Bike,2
+home_grid,"2554000,1178000",Car driver,Car driver,29
+home_grid,"2554000,1178000",Car driver,Car passenger,3
+home_grid,"2554000,1178000",Car driver,Public Transport,1
+home_grid,"2554000,1178000",Car driver,Walk,2
+home_grid,"2554000,1178000",Car passenger,Car passenger,13
+home_grid,"2554000,1178000",Car passenger,Public Transport,1
+home_grid,"2554000,1178000",Public Transport,Car passenger,1
+home_grid,"2554000,1178000",Public Transport,Public Transport,3
+home_grid,"2554000,1178000",Walk,Walk,12
+home_grid,"2554000,1180000",Bike,Bike,2
+home_grid,"2554000,1180000",Car driver,Car driver,52
+home_grid,"2554000,1180000",Car driver,Public Transport,3
+home_grid,"2554000,1180000",Car driver,Walk,1
+home_grid,"2554000,1180000",Car passenger,Car passenger,9
+home_grid,"2554000,1180000",Car passenger,Public Transport,1
+home_grid,"2554000,1180000",Car passenger,Walk,1
+home_grid,"2554000,1180000",Public Transport,Public Transport,5
+home_grid,"2554000,1180000",Walk,Walk,3
+home_grid,"2554000,1182000",Bike,Bike,2
+home_grid,"2554000,1182000",Car driver,Car driver,91
+home_grid,"2554000,1182000",Car driver,Car passenger,1
+home_grid,"2554000,1182000",Car driver,Walk,1
+home_grid,"2554000,1182000",Car passenger,Car passenger,35
+home_grid,"2554000,1182000",Public Transport,Public Transport,15
+home_grid,"2554000,1182000",Walk,Walk,17
+home_grid,"2554000,1184000",Bike,Bike,2
+home_grid,"2554000,1184000",Car driver,Car driver,94
+home_grid,"2554000,1184000",Car driver,Car passenger,1
+home_grid,"2554000,1184000",Car driver,Public Transport,1
+home_grid,"2554000,1184000",Car passenger,Car passenger,11
+home_grid,"2554000,1184000",Car passenger,Public Transport,1
+home_grid,"2554000,1184000",Public Transport,Car passenger,1
+home_grid,"2554000,1184000",Public Transport,Public Transport,4
+home_grid,"2554000,1184000",Walk,Walk,6
+home_grid,"2554000,1186000",Bike,Bike,4
+home_grid,"2554000,1186000",Car driver,Car driver,230
+home_grid,"2554000,1186000",Car driver,Public Transport,1
+home_grid,"2554000,1186000",Car driver,Walk,3
+home_grid,"2554000,1186000",Car passenger,Car passenger,40
+home_grid,"2554000,1186000",Car passenger,Walk,1
+home_grid,"2554000,1186000",Public Transport,Car passenger,1
+home_grid,"2554000,1186000",Public Transport,Public Transport,22
+home_grid,"2554000,1186000",Walk,Car passenger,3
+home_grid,"2554000,1186000",Walk,Walk,66
+home_grid,"2554000,1188000",Bike,Bike,30
+home_grid,"2554000,1188000",Car driver,Car driver,797
+home_grid,"2554000,1188000",Car driver,Car passenger,10
+home_grid,"2554000,1188000",Car driver,Public Transport,9
+home_grid,"2554000,1188000",Car driver,Walk,4
+home_grid,"2554000,1188000",Car passenger,Car driver,1
+home_grid,"2554000,1188000",Car passenger,Car passenger,149
+home_grid,"2554000,1188000",Car passenger,Public Transport,1
+home_grid,"2554000,1188000",Car passenger,Walk,7
+home_grid,"2554000,1188000",Public Transport,Car passenger,3
+home_grid,"2554000,1188000",Public Transport,Public Transport,133
+home_grid,"2554000,1188000",Public Transport,Walk,2
+home_grid,"2554000,1188000",Walk,Car driver,1
+home_grid,"2554000,1188000",Walk,Car passenger,4
+home_grid,"2554000,1188000",Walk,Public Transport,2
+home_grid,"2554000,1188000",Walk,Walk,488
+home_grid,"2554000,1190000",Car driver,Car driver,2
+home_grid,"2556000,1150000",Car driver,Car driver,4
+home_grid,"2556000,1150000",Car passenger,Car passenger,4
+home_grid,"2556000,1150000",Public Transport,Public Transport,4
+home_grid,"2556000,1150000",Walk,Walk,3
+home_grid,"2556000,1152000",Bike,Bike,22
+home_grid,"2556000,1152000",Car driver,Car driver,293
+home_grid,"2556000,1152000",Car driver,Car passenger,5
+home_grid,"2556000,1152000",Car driver,Public Transport,3
+home_grid,"2556000,1152000",Car driver,Walk,2
+home_grid,"2556000,1152000",Car passenger,Car passenger,100
+home_grid,"2556000,1152000",Car passenger,Public Transport,1
+home_grid,"2556000,1152000",Car passenger,Walk,4
+home_grid,"2556000,1152000",Public Transport,Car passenger,2
+home_grid,"2556000,1152000",Public Transport,Public Transport,50
+home_grid,"2556000,1152000",Walk,Car passenger,2
+home_grid,"2556000,1152000",Walk,Public Transport,1
+home_grid,"2556000,1152000",Walk,Walk,144
+home_grid,"2556000,1156000",Car driver,Car driver,19
+home_grid,"2556000,1156000",Car passenger,Car passenger,2
+home_grid,"2556000,1156000",Public Transport,Public Transport,4
+home_grid,"2556000,1156000",Walk,Walk,7
+home_grid,"2556000,1158000",Bike,Bike,12
+home_grid,"2556000,1158000",Car driver,Car driver,87
+home_grid,"2556000,1158000",Car driver,Car passenger,1
+home_grid,"2556000,1158000",Car driver,Public Transport,1
+home_grid,"2556000,1158000",Car passenger,Car passenger,24
+home_grid,"2556000,1158000",Car passenger,Public Transport,1
+home_grid,"2556000,1158000",Public Transport,Public Transport,11
+home_grid,"2556000,1158000",Walk,Walk,9
+home_grid,"2556000,1160000",Car driver,Car driver,51
+home_grid,"2556000,1160000",Car passenger,Car passenger,22
+home_grid,"2556000,1160000",Car passenger,Walk,1
+home_grid,"2556000,1160000",Public Transport,Public Transport,10
+home_grid,"2556000,1160000",Walk,Walk,39
+home_grid,"2556000,1162000",Bike,Bike,4
+home_grid,"2556000,1162000",Car driver,Car driver,83
+home_grid,"2556000,1162000",Car passenger,Car passenger,14
+home_grid,"2556000,1162000",Public Transport,Public Transport,6
+home_grid,"2556000,1162000",Walk,Walk,4
+home_grid,"2556000,1164000",Bike,Bike,6
+home_grid,"2556000,1164000",Car driver,Car driver,76
+home_grid,"2556000,1164000",Car driver,Car passenger,1
+home_grid,"2556000,1164000",Car driver,Public Transport,1
+home_grid,"2556000,1164000",Car passenger,Car passenger,31
+home_grid,"2556000,1164000",Car passenger,Public Transport,2
+home_grid,"2556000,1164000",Car passenger,Walk,1
+home_grid,"2556000,1164000",Public Transport,Car passenger,1
+home_grid,"2556000,1164000",Public Transport,Public Transport,19
+home_grid,"2556000,1164000",Walk,Car passenger,1
+home_grid,"2556000,1164000",Walk,Walk,10
+home_grid,"2556000,1166000",Bike,Bike,8
+home_grid,"2556000,1166000",Car driver,Car driver,195
+home_grid,"2556000,1166000",Car driver,Car passenger,5
+home_grid,"2556000,1166000",Car driver,Public Transport,7
+home_grid,"2556000,1166000",Car driver,Walk,4
+home_grid,"2556000,1166000",Car passenger,Car passenger,41
+home_grid,"2556000,1166000",Public Transport,Car passenger,1
+home_grid,"2556000,1166000",Public Transport,Public Transport,38
+home_grid,"2556000,1166000",Public Transport,Walk,1
+home_grid,"2556000,1166000",Walk,Car passenger,2
+home_grid,"2556000,1166000",Walk,Walk,45
+home_grid,"2556000,1168000",Car driver,Car driver,19
+home_grid,"2556000,1168000",Car passenger,Car passenger,1
+home_grid,"2556000,1168000",Public Transport,Public Transport,1
+home_grid,"2556000,1170000",Bike,Bike,6
+home_grid,"2556000,1170000",Car driver,Bike,2
+home_grid,"2556000,1170000",Car driver,Car driver,34
+home_grid,"2556000,1170000",Car passenger,Car passenger,11
+home_grid,"2556000,1170000",Public Transport,Public Transport,1
+home_grid,"2556000,1170000",Walk,Walk,6
+home_grid,"2556000,1174000",Car driver,Car driver,4
+home_grid,"2556000,1174000",Car passenger,Car passenger,1
+home_grid,"2556000,1174000",Public Transport,Public Transport,1
+home_grid,"2556000,1176000",Bike,Bike,5
+home_grid,"2556000,1176000",Car driver,Car driver,54
+home_grid,"2556000,1176000",Car passenger,Car passenger,13
+home_grid,"2556000,1176000",Public Transport,Public Transport,8
+home_grid,"2556000,1176000",Walk,Walk,11
+home_grid,"2556000,1178000",Car driver,Car driver,21
+home_grid,"2556000,1178000",Public Transport,Public Transport,2
+home_grid,"2556000,1178000",Walk,Walk,1
+home_grid,"2556000,1180000",Bike,Bike,3
+home_grid,"2556000,1180000",Car driver,Car driver,42
+home_grid,"2556000,1180000",Car passenger,Car passenger,17
+home_grid,"2556000,1180000",Car passenger,Walk,1
+home_grid,"2556000,1180000",Public Transport,Public Transport,13
+home_grid,"2556000,1180000",Walk,Walk,17
+home_grid,"2556000,1182000",Car driver,Car driver,13
+home_grid,"2556000,1184000",Bike,Bike,10
+home_grid,"2556000,1184000",Car driver,Car driver,212
+home_grid,"2556000,1184000",Car driver,Car passenger,1
+home_grid,"2556000,1184000",Car driver,Public Transport,1
+home_grid,"2556000,1184000",Car passenger,Car passenger,40
+home_grid,"2556000,1184000",Public Transport,Car passenger,1
+home_grid,"2556000,1184000",Public Transport,Public Transport,28
+home_grid,"2556000,1184000",Walk,Car passenger,1
+home_grid,"2556000,1184000",Walk,Walk,40
+home_grid,"2556000,1186000",Bike,Bike,10
+home_grid,"2556000,1186000",Car driver,Car driver,211
+home_grid,"2556000,1186000",Car driver,Car passenger,3
+home_grid,"2556000,1186000",Car driver,Public Transport,3
+home_grid,"2556000,1186000",Car passenger,Car passenger,33
+home_grid,"2556000,1186000",Car passenger,Walk,1
+home_grid,"2556000,1186000",Public Transport,Public Transport,19
+home_grid,"2556000,1186000",Walk,Walk,24
+home_grid,"2556000,1188000",Car driver,Car driver,118
+home_grid,"2556000,1188000",Car driver,Car passenger,1
+home_grid,"2556000,1188000",Car driver,Public Transport,1
+home_grid,"2556000,1188000",Car passenger,Car passenger,20
+home_grid,"2556000,1188000",Car passenger,Public Transport,1
+home_grid,"2556000,1188000",Public Transport,Public Transport,12
+home_grid,"2556000,1188000",Public Transport,Walk,1
+home_grid,"2556000,1188000",Walk,Walk,15
+home_grid,"2556000,1190000",Bike,Bike,7
+home_grid,"2556000,1190000",Car driver,Car driver,123
+home_grid,"2556000,1190000",Car passenger,Car passenger,28
+home_grid,"2556000,1190000",Car passenger,Walk,2
+home_grid,"2556000,1190000",Public Transport,Public Transport,15
+home_grid,"2556000,1190000",Public Transport,Walk,1
+home_grid,"2556000,1190000",Walk,Car passenger,2
+home_grid,"2556000,1190000",Walk,Public Transport,2
+home_grid,"2556000,1190000",Walk,Walk,17
+home_grid,"2558000,1150000",Car driver,Car driver,15
+home_grid,"2558000,1150000",Car passenger,Car passenger,2
+home_grid,"2558000,1150000",Walk,Walk,8
+home_grid,"2558000,1152000",Bike,Bike,53
+home_grid,"2558000,1152000",Car driver,Bike,2
+home_grid,"2558000,1152000",Car driver,Car driver,975
+home_grid,"2558000,1152000",Car driver,Car passenger,6
+home_grid,"2558000,1152000",Car driver,Public Transport,2
+home_grid,"2558000,1152000",Car driver,Walk,3
+home_grid,"2558000,1152000",Car passenger,Car passenger,212
+home_grid,"2558000,1152000",Car passenger,Public Transport,5
+home_grid,"2558000,1152000",Car passenger,Walk,3
+home_grid,"2558000,1152000",Public Transport,Car passenger,3
+home_grid,"2558000,1152000",Public Transport,Public Transport,136
+home_grid,"2558000,1152000",Public Transport,Walk,1
+home_grid,"2558000,1152000",Walk,Car passenger,2
+home_grid,"2558000,1152000",Walk,Public Transport,1
+home_grid,"2558000,1152000",Walk,Walk,559
+home_grid,"2558000,1154000",Bike,Bike,6
+home_grid,"2558000,1154000",Car driver,Car driver,81
+home_grid,"2558000,1154000",Car passenger,Car passenger,27
+home_grid,"2558000,1154000",Public Transport,Public Transport,3
+home_grid,"2558000,1154000",Public Transport,Walk,1
+home_grid,"2558000,1154000",Walk,Car passenger,1
+home_grid,"2558000,1154000",Walk,Walk,14
+home_grid,"2558000,1156000",Bike,Bike,2
+home_grid,"2558000,1156000",Car driver,Car driver,18
+home_grid,"2558000,1156000",Car driver,Car passenger,2
+home_grid,"2558000,1156000",Car passenger,Car passenger,3
+home_grid,"2558000,1156000",Public Transport,Public Transport,1
+home_grid,"2558000,1156000",Walk,Walk,6
+home_grid,"2558000,1158000",Bike,Bike,2
+home_grid,"2558000,1158000",Car driver,Car driver,23
+home_grid,"2558000,1158000",Car passenger,Car passenger,20
+home_grid,"2558000,1158000",Car passenger,Public Transport,1
+home_grid,"2558000,1158000",Car passenger,Walk,2
+home_grid,"2558000,1158000",Public Transport,Car passenger,1
+home_grid,"2558000,1158000",Public Transport,Public Transport,4
+home_grid,"2558000,1158000",Walk,Car passenger,1
+home_grid,"2558000,1158000",Walk,Walk,4
+home_grid,"2558000,1160000",Bike,Bike,13
+home_grid,"2558000,1160000",Car driver,Car driver,76
+home_grid,"2558000,1160000",Car passenger,Car passenger,13
+home_grid,"2558000,1160000",Public Transport,Public Transport,4
+home_grid,"2558000,1160000",Walk,Walk,2
+home_grid,"2558000,1162000",Bike,Bike,2
+home_grid,"2558000,1162000",Car driver,Car driver,40
+home_grid,"2558000,1162000",Car passenger,Car passenger,8
+home_grid,"2558000,1162000",Public Transport,Public Transport,10
+home_grid,"2558000,1162000",Walk,Walk,11
+home_grid,"2558000,1164000",Bike,Bike,6
+home_grid,"2558000,1164000",Car driver,Car driver,56
+home_grid,"2558000,1164000",Car passenger,Car passenger,21
+home_grid,"2558000,1164000",Public Transport,Car passenger,1
+home_grid,"2558000,1164000",Public Transport,Public Transport,5
+home_grid,"2558000,1164000",Walk,Walk,8
+home_grid,"2558000,1166000",Bike,Bike,14
+home_grid,"2558000,1166000",Car driver,Car driver,147
+home_grid,"2558000,1166000",Car passenger,Car passenger,44
+home_grid,"2558000,1166000",Car passenger,Public Transport,1
+home_grid,"2558000,1166000",Public Transport,Public Transport,13
+home_grid,"2558000,1166000",Walk,Walk,31
+home_grid,"2558000,1168000",Bike,Bike,2
+home_grid,"2558000,1168000",Car driver,Car driver,34
+home_grid,"2558000,1168000",Car passenger,Car passenger,7
+home_grid,"2558000,1168000",Car passenger,Public Transport,1
+home_grid,"2558000,1168000",Public Transport,Public Transport,9
+home_grid,"2558000,1168000",Walk,Walk,14
+home_grid,"2558000,1170000",Bike,Bike,38
+home_grid,"2558000,1170000",Car driver,Car driver,653
+home_grid,"2558000,1170000",Car driver,Car passenger,6
+home_grid,"2558000,1170000",Car driver,Public Transport,11
+home_grid,"2558000,1170000",Car driver,Walk,2
+home_grid,"2558000,1170000",Car passenger,Car driver,2
+home_grid,"2558000,1170000",Car passenger,Car passenger,117
+home_grid,"2558000,1170000",Car passenger,Public Transport,5
+home_grid,"2558000,1170000",Car passenger,Walk,7
+home_grid,"2558000,1170000",Public Transport,Car passenger,8
+home_grid,"2558000,1170000",Public Transport,Public Transport,198
+home_grid,"2558000,1170000",Public Transport,Walk,1
+home_grid,"2558000,1170000",Walk,Bike,2
+home_grid,"2558000,1170000",Walk,Car passenger,3
+home_grid,"2558000,1170000",Walk,Public Transport,4
+home_grid,"2558000,1170000",Walk,Walk,412
+home_grid,"2558000,1172000",Bike,Bike,2
+home_grid,"2558000,1172000",Car driver,Car driver,68
+home_grid,"2558000,1172000",Car driver,Car passenger,1
+home_grid,"2558000,1172000",Car driver,Public Transport,1
+home_grid,"2558000,1172000",Car driver,Walk,1
+home_grid,"2558000,1172000",Car passenger,Car passenger,11
+home_grid,"2558000,1172000",Public Transport,Bike,1
+home_grid,"2558000,1172000",Public Transport,Public Transport,11
+home_grid,"2558000,1172000",Walk,Bike,1
+home_grid,"2558000,1172000",Walk,Walk,12
+home_grid,"2558000,1182000",Bike,Bike,4
+home_grid,"2558000,1182000",Car driver,Car driver,99
+home_grid,"2558000,1182000",Car driver,Public Transport,2
+home_grid,"2558000,1182000",Car passenger,Car passenger,9
+home_grid,"2558000,1182000",Car passenger,Public Transport,3
+home_grid,"2558000,1182000",Car passenger,Walk,1
+home_grid,"2558000,1182000",Public Transport,Car passenger,2
+home_grid,"2558000,1182000",Public Transport,Public Transport,22
+home_grid,"2558000,1182000",Public Transport,Walk,1
+home_grid,"2558000,1182000",Walk,Car passenger,1
+home_grid,"2558000,1182000",Walk,Walk,31
+home_grid,"2558000,1184000",Bike,Bike,10
+home_grid,"2558000,1184000",Car driver,Car driver,159
+home_grid,"2558000,1184000",Car passenger,Car passenger,32
+home_grid,"2558000,1184000",Car passenger,Public Transport,3
+home_grid,"2558000,1184000",Car passenger,Walk,2
+home_grid,"2558000,1184000",Public Transport,Public Transport,46
+home_grid,"2558000,1184000",Walk,Car passenger,1
+home_grid,"2558000,1184000",Walk,Walk,84
+home_grid,"2558000,1186000",Bike,Bike,2
+home_grid,"2558000,1186000",Car driver,Bike,2
+home_grid,"2558000,1186000",Car driver,Car driver,28
+home_grid,"2558000,1186000",Car passenger,Car passenger,7
+home_grid,"2558000,1186000",Public Transport,Public Transport,1
+home_grid,"2558000,1186000",Walk,Walk,5
+home_grid,"2558000,1188000",Car driver,Car driver,63
+home_grid,"2558000,1188000",Car passenger,Car passenger,14
+home_grid,"2558000,1188000",Car passenger,Public Transport,1
+home_grid,"2558000,1188000",Public Transport,Public Transport,8
+home_grid,"2558000,1188000",Walk,Walk,13
+home_grid,"2558000,1190000",Car driver,Car driver,64
+home_grid,"2558000,1190000",Car passenger,Car passenger,3
+home_grid,"2558000,1190000",Public Transport,Public Transport,3
+home_grid,"2558000,1190000",Walk,Walk,4
+home_grid,"2560000,1152000",Car driver,Car driver,89
+home_grid,"2560000,1152000",Car driver,Car passenger,1
+home_grid,"2560000,1152000",Car driver,Public Transport,1
+home_grid,"2560000,1152000",Car passenger,Car passenger,18
+home_grid,"2560000,1152000",Car passenger,Public Transport,1
+home_grid,"2560000,1152000",Public Transport,Public Transport,7
+home_grid,"2560000,1152000",Walk,Car passenger,1
+home_grid,"2560000,1152000",Walk,Walk,18
+home_grid,"2560000,1154000",Car driver,Car driver,4
+home_grid,"2560000,1154000",Walk,Walk,2
+home_grid,"2560000,1156000",Bike,Bike,6
+home_grid,"2560000,1156000",Car driver,Car driver,92
+home_grid,"2560000,1156000",Car driver,Car passenger,3
+home_grid,"2560000,1156000",Car driver,Walk,2
+home_grid,"2560000,1156000",Car passenger,Car passenger,32
+home_grid,"2560000,1156000",Public Transport,Car passenger,1
+home_grid,"2560000,1156000",Public Transport,Public Transport,29
+home_grid,"2560000,1156000",Walk,Walk,58
+home_grid,"2560000,1158000",Bike,Bike,14
+home_grid,"2560000,1158000",Car driver,Car driver,127
+home_grid,"2560000,1158000",Car driver,Car passenger,2
+home_grid,"2560000,1158000",Car driver,Public Transport,2
+home_grid,"2560000,1158000",Car passenger,Car passenger,56
+home_grid,"2560000,1158000",Car passenger,Public Transport,2
+home_grid,"2560000,1158000",Car passenger,Walk,1
+home_grid,"2560000,1158000",Public Transport,Car passenger,1
+home_grid,"2560000,1158000",Public Transport,Public Transport,45
+home_grid,"2560000,1158000",Walk,Car passenger,2
+home_grid,"2560000,1158000",Walk,Walk,70
+home_grid,"2560000,1160000",Bike,Bike,2
+home_grid,"2560000,1160000",Car driver,Car driver,44
+home_grid,"2560000,1160000",Car driver,Car passenger,1
+home_grid,"2560000,1160000",Car driver,Public Transport,1
+home_grid,"2560000,1160000",Car passenger,Car passenger,14
+home_grid,"2560000,1160000",Car passenger,Public Transport,1
+home_grid,"2560000,1160000",Public Transport,Public Transport,15
+home_grid,"2560000,1160000",Walk,Walk,19
+home_grid,"2560000,1162000",Car driver,Car driver,52
+home_grid,"2560000,1162000",Car passenger,Car passenger,4
+home_grid,"2560000,1162000",Public Transport,Public Transport,2
+home_grid,"2560000,1162000",Walk,Walk,8
+home_grid,"2560000,1164000",Bike,Bike,4
+home_grid,"2560000,1164000",Car driver,Car driver,47
+home_grid,"2560000,1164000",Car passenger,Car passenger,8
+home_grid,"2560000,1164000",Public Transport,Car passenger,1
+home_grid,"2560000,1164000",Public Transport,Public Transport,2
+home_grid,"2560000,1164000",Walk,Walk,9
+home_grid,"2560000,1166000",Bike,Bike,18
+home_grid,"2560000,1166000",Car driver,Car driver,188
+home_grid,"2560000,1166000",Car driver,Car passenger,1
+home_grid,"2560000,1166000",Car driver,Public Transport,2
+home_grid,"2560000,1166000",Car driver,Walk,1
+home_grid,"2560000,1166000",Car passenger,Car passenger,44
+home_grid,"2560000,1166000",Car passenger,Public Transport,2
+home_grid,"2560000,1166000",Car passenger,Walk,1
+home_grid,"2560000,1166000",Public Transport,Public Transport,13
+home_grid,"2560000,1166000",Walk,Walk,59
+home_grid,"2560000,1168000",Bike,Bike,8
+home_grid,"2560000,1168000",Car driver,Car driver,121
+home_grid,"2560000,1168000",Car driver,Car passenger,3
+home_grid,"2560000,1168000",Car driver,Walk,3
+home_grid,"2560000,1168000",Car passenger,Car driver,1
+home_grid,"2560000,1168000",Car passenger,Car passenger,28
+home_grid,"2560000,1168000",Car passenger,Public Transport,1
+home_grid,"2560000,1168000",Car passenger,Walk,1
+home_grid,"2560000,1168000",Public Transport,Car driver,1
+home_grid,"2560000,1168000",Public Transport,Car passenger,3
+home_grid,"2560000,1168000",Public Transport,Public Transport,21
+home_grid,"2560000,1168000",Public Transport,Walk,1
+home_grid,"2560000,1168000",Walk,Car passenger,2
+home_grid,"2560000,1168000",Walk,Public Transport,2
+home_grid,"2560000,1168000",Walk,Walk,26
+home_grid,"2560000,1170000",Bike,Bike,6
+home_grid,"2560000,1170000",Car driver,Car driver,201
+home_grid,"2560000,1170000",Car driver,Car passenger,1
+home_grid,"2560000,1170000",Car driver,Public Transport,1
+home_grid,"2560000,1170000",Car passenger,Car passenger,37
+home_grid,"2560000,1170000",Car passenger,Walk,2
+home_grid,"2560000,1170000",Public Transport,Public Transport,48
+home_grid,"2560000,1170000",Walk,Car passenger,1
+home_grid,"2560000,1170000",Walk,Public Transport,2
+home_grid,"2560000,1170000",Walk,Walk,77
+home_grid,"2560000,1172000",Bike,Bike,6
+home_grid,"2560000,1172000",Car driver,Car driver,111
+home_grid,"2560000,1172000",Car driver,Car passenger,3
+home_grid,"2560000,1172000",Car driver,Public Transport,1
+home_grid,"2560000,1172000",Car driver,Walk,2
+home_grid,"2560000,1172000",Car passenger,Car passenger,15
+home_grid,"2560000,1172000",Car passenger,Public Transport,1
+home_grid,"2560000,1172000",Public Transport,Public Transport,14
+home_grid,"2560000,1172000",Walk,Walk,41
+home_grid,"2560000,1176000",Car driver,Car driver,47
+home_grid,"2560000,1176000",Car driver,Car passenger,8
+home_grid,"2560000,1176000",Car driver,Public Transport,2
+home_grid,"2560000,1176000",Car passenger,Car passenger,10
+home_grid,"2560000,1176000",Public Transport,Public Transport,11
+home_grid,"2560000,1176000",Walk,Walk,8
+home_grid,"2560000,1178000",Car driver,Car driver,59
+home_grid,"2560000,1178000",Car passenger,Car passenger,20
+home_grid,"2560000,1178000",Car passenger,Public Transport,3
+home_grid,"2560000,1178000",Public Transport,Car passenger,1
+home_grid,"2560000,1178000",Public Transport,Public Transport,15
+home_grid,"2560000,1178000",Walk,Walk,54
+home_grid,"2560000,1180000",Bike,Bike,2
+home_grid,"2560000,1180000",Car driver,Car driver,7
+home_grid,"2560000,1180000",Public Transport,Public Transport,2
+home_grid,"2560000,1182000",Bike,Bike,8
+home_grid,"2560000,1182000",Car driver,Car driver,160
+home_grid,"2560000,1182000",Car driver,Public Transport,2
+home_grid,"2560000,1182000",Car driver,Walk,3
+home_grid,"2560000,1182000",Car passenger,Car passenger,12
+home_grid,"2560000,1182000",Car passenger,Walk,2
+home_grid,"2560000,1182000",Public Transport,Car passenger,1
+home_grid,"2560000,1182000",Public Transport,Public Transport,8
+home_grid,"2560000,1182000",Walk,Walk,29
+home_grid,"2560000,1188000",Car driver,Car driver,39
+home_grid,"2560000,1188000",Car passenger,Car passenger,9
+home_grid,"2560000,1188000",Public Transport,Public Transport,10
+home_grid,"2560000,1188000",Walk,Walk,8
+home_grid,"2560000,1190000",Bike,Bike,2
+home_grid,"2560000,1190000",Car driver,Car driver,30
+home_grid,"2560000,1190000",Car passenger,Car passenger,4
+home_grid,"2560000,1190000",Car passenger,Public Transport,1
+home_grid,"2560000,1190000",Public Transport,Public Transport,2
+home_grid,"2560000,1190000",Walk,Walk,10
+home_grid,"2560000,1192000",Car driver,Car driver,98
+home_grid,"2560000,1192000",Car driver,Car passenger,2
+home_grid,"2560000,1192000",Car driver,Public Transport,2
+home_grid,"2560000,1192000",Car passenger,Car passenger,26
+home_grid,"2560000,1192000",Car passenger,Public Transport,3
+home_grid,"2560000,1192000",Public Transport,Public Transport,9
+home_grid,"2560000,1192000",Walk,Walk,39
+home_grid,"2560000,1194000",Car driver,Car driver,43
+home_grid,"2560000,1194000",Car passenger,Car passenger,17
+home_grid,"2560000,1194000",Public Transport,Public Transport,7
+home_grid,"2560000,1194000",Walk,Walk,12
+home_grid,"2562000,1150000",Car driver,Bike,2
+home_grid,"2562000,1150000",Car driver,Car driver,40
+home_grid,"2562000,1150000",Car passenger,Car passenger,6
+home_grid,"2562000,1150000",Public Transport,Public Transport,2
+home_grid,"2562000,1150000",Walk,Walk,4
+home_grid,"2562000,1152000",Car driver,Bike,2
+home_grid,"2562000,1152000",Car driver,Car driver,116
+home_grid,"2562000,1152000",Car driver,Car passenger,2
+home_grid,"2562000,1152000",Car driver,Walk,4
+home_grid,"2562000,1152000",Car passenger,Bike,2
+home_grid,"2562000,1152000",Car passenger,Car passenger,18
+home_grid,"2562000,1152000",Public Transport,Public Transport,9
+home_grid,"2562000,1152000",Walk,Walk,42
+home_grid,"2562000,1160000",Car driver,Car driver,13
+home_grid,"2562000,1164000",Car driver,Car driver,19
+home_grid,"2562000,1164000",Car driver,Car passenger,1
+home_grid,"2562000,1164000",Car driver,Public Transport,4
+home_grid,"2562000,1164000",Car passenger,Car passenger,1
+home_grid,"2562000,1164000",Public Transport,Public Transport,1
+home_grid,"2562000,1166000",Car driver,Car driver,95
+home_grid,"2562000,1166000",Car driver,Car passenger,1
+home_grid,"2562000,1166000",Car driver,Public Transport,2
+home_grid,"2562000,1166000",Car driver,Walk,1
+home_grid,"2562000,1166000",Car passenger,Car passenger,13
+home_grid,"2562000,1166000",Public Transport,Public Transport,12
+home_grid,"2562000,1166000",Public Transport,Walk,1
+home_grid,"2562000,1166000",Walk,Car passenger,1
+home_grid,"2562000,1166000",Walk,Walk,20
+home_grid,"2562000,1168000",Bike,Bike,4
+home_grid,"2562000,1168000",Car driver,Car driver,72
+home_grid,"2562000,1168000",Car driver,Car passenger,1
+home_grid,"2562000,1168000",Car driver,Walk,1
+home_grid,"2562000,1168000",Car passenger,Car passenger,15
+home_grid,"2562000,1168000",Car passenger,Public Transport,2
+home_grid,"2562000,1168000",Public Transport,Car passenger,2
+home_grid,"2562000,1168000",Public Transport,Public Transport,11
+home_grid,"2562000,1168000",Walk,Public Transport,2
+home_grid,"2562000,1168000",Walk,Walk,16
+home_grid,"2562000,1170000",Bike,Bike,2
+home_grid,"2562000,1170000",Car driver,Car driver,59
+home_grid,"2562000,1170000",Car passenger,Car passenger,16
+home_grid,"2562000,1170000",Public Transport,Public Transport,10
+home_grid,"2562000,1170000",Walk,Walk,15
+home_grid,"2562000,1172000",Bike,Bike,2
+home_grid,"2562000,1172000",Car driver,Car driver,77
+home_grid,"2562000,1172000",Car driver,Car passenger,5
+home_grid,"2562000,1172000",Car driver,Public Transport,4
+home_grid,"2562000,1172000",Car driver,Walk,1
+home_grid,"2562000,1172000",Car passenger,Car passenger,23
+home_grid,"2562000,1172000",Public Transport,Car passenger,1
+home_grid,"2562000,1172000",Public Transport,Public Transport,16
+home_grid,"2562000,1172000",Walk,Walk,24
+home_grid,"2562000,1174000",Bike,Bike,11
+home_grid,"2562000,1174000",Car driver,Car driver,151
+home_grid,"2562000,1174000",Car driver,Car passenger,1
+home_grid,"2562000,1174000",Car driver,Public Transport,2
+home_grid,"2562000,1174000",Car driver,Walk,1
+home_grid,"2562000,1174000",Car passenger,Car passenger,35
+home_grid,"2562000,1174000",Car passenger,Public Transport,3
+home_grid,"2562000,1174000",Car passenger,Walk,1
+home_grid,"2562000,1174000",Public Transport,Car passenger,3
+home_grid,"2562000,1174000",Public Transport,Public Transport,62
+home_grid,"2562000,1174000",Public Transport,Walk,1
+home_grid,"2562000,1174000",Walk,Car passenger,1
+home_grid,"2562000,1174000",Walk,Public Transport,1
+home_grid,"2562000,1174000",Walk,Walk,59
+home_grid,"2562000,1176000",Bike,Bike,6
+home_grid,"2562000,1176000",Car driver,Car driver,66
+home_grid,"2562000,1176000",Car driver,Car passenger,5
+home_grid,"2562000,1176000",Car driver,Public Transport,5
+home_grid,"2562000,1176000",Car driver,Walk,1
+home_grid,"2562000,1176000",Car passenger,Car passenger,25
+home_grid,"2562000,1176000",Car passenger,Public Transport,2
+home_grid,"2562000,1176000",Public Transport,Public Transport,13
+home_grid,"2562000,1176000",Walk,Walk,11
+home_grid,"2562000,1178000",Bike,Bike,3
+home_grid,"2562000,1178000",Car driver,Car driver,53
+home_grid,"2562000,1178000",Car driver,Car passenger,1
+home_grid,"2562000,1178000",Car driver,Public Transport,1
+home_grid,"2562000,1178000",Car passenger,Car passenger,19
+home_grid,"2562000,1178000",Car passenger,Public Transport,1
+home_grid,"2562000,1178000",Public Transport,Car passenger,1
+home_grid,"2562000,1178000",Public Transport,Public Transport,20
+home_grid,"2562000,1178000",Walk,Walk,24
+home_grid,"2562000,1180000",Bike,Bike,4
+home_grid,"2562000,1180000",Car driver,Bike,6
+home_grid,"2562000,1180000",Car driver,Car driver,94
+home_grid,"2562000,1180000",Car driver,Car passenger,8
+home_grid,"2562000,1180000",Car driver,Public Transport,4
+home_grid,"2562000,1180000",Car driver,Walk,4
+home_grid,"2562000,1180000",Car passenger,Car passenger,22
+home_grid,"2562000,1180000",Public Transport,Public Transport,15
+home_grid,"2562000,1180000",Walk,Walk,18
+home_grid,"2562000,1182000",Car driver,Car driver,3
+home_grid,"2562000,1182000",Car passenger,Car passenger,1
+home_grid,"2562000,1182000",Walk,Walk,1
+home_grid,"2562000,1184000",Car driver,Car driver,7
+home_grid,"2562000,1184000",Car passenger,Car passenger,1
+home_grid,"2562000,1184000",Public Transport,Public Transport,7
+home_grid,"2562000,1190000",Bike,Bike,2
+home_grid,"2562000,1190000",Car driver,Car driver,21
+home_grid,"2562000,1190000",Car passenger,Car passenger,1
+home_grid,"2562000,1190000",Public Transport,Public Transport,1
+home_grid,"2562000,1192000",Bike,Bike,4
+home_grid,"2562000,1192000",Car driver,Car driver,71
+home_grid,"2562000,1192000",Car driver,Car passenger,1
+home_grid,"2562000,1192000",Car driver,Public Transport,1
+home_grid,"2562000,1192000",Car passenger,Car passenger,12
+home_grid,"2562000,1192000",Car passenger,Public Transport,1
+home_grid,"2562000,1192000",Car passenger,Walk,1
+home_grid,"2562000,1192000",Public Transport,Car passenger,2
+home_grid,"2562000,1192000",Public Transport,Public Transport,6
+home_grid,"2562000,1192000",Public Transport,Walk,1
+home_grid,"2562000,1192000",Walk,Walk,8
+home_grid,"2562000,1194000",Bike,Bike,10
+home_grid,"2562000,1194000",Car driver,Car driver,89
+home_grid,"2562000,1194000",Car passenger,Car passenger,14
+home_grid,"2562000,1194000",Car passenger,Walk,1
+home_grid,"2562000,1194000",Public Transport,Car passenger,1
+home_grid,"2562000,1194000",Public Transport,Public Transport,12
+home_grid,"2562000,1194000",Walk,Walk,11
+home_grid,"2562000,1196000",Car driver,Car driver,111
+home_grid,"2562000,1196000",Car passenger,Car passenger,11
+home_grid,"2562000,1196000",Public Transport,Public Transport,10
+home_grid,"2562000,1196000",Walk,Walk,30
+home_grid,"2564000,1162000",Bike,Bike,12
+home_grid,"2564000,1162000",Car driver,Car driver,178
+home_grid,"2564000,1162000",Car driver,Car passenger,1
+home_grid,"2564000,1162000",Car driver,Public Transport,2
+home_grid,"2564000,1162000",Car driver,Walk,3
+home_grid,"2564000,1162000",Car passenger,Car passenger,30
+home_grid,"2564000,1162000",Car passenger,Walk,1
+home_grid,"2564000,1162000",Public Transport,Public Transport,26
+home_grid,"2564000,1162000",Walk,Walk,74
+home_grid,"2564000,1164000",Bike,Bike,8
+home_grid,"2564000,1164000",Car driver,Car driver,132
+home_grid,"2564000,1164000",Car driver,Car passenger,1
+home_grid,"2564000,1164000",Car driver,Public Transport,1
+home_grid,"2564000,1164000",Car passenger,Car passenger,22
+home_grid,"2564000,1164000",Car passenger,Public Transport,1
+home_grid,"2564000,1164000",Public Transport,Car passenger,1
+home_grid,"2564000,1164000",Public Transport,Public Transport,23
+home_grid,"2564000,1164000",Walk,Walk,43
+home_grid,"2564000,1166000",Car driver,Car driver,44
+home_grid,"2564000,1166000",Car driver,Car passenger,4
+home_grid,"2564000,1166000",Car driver,Public Transport,1
+home_grid,"2564000,1166000",Car driver,Walk,2
+home_grid,"2564000,1166000",Car passenger,Car passenger,11
+home_grid,"2564000,1166000",Car passenger,Public Transport,2
+home_grid,"2564000,1166000",Public Transport,Car passenger,2
+home_grid,"2564000,1166000",Public Transport,Public Transport,7
+home_grid,"2564000,1166000",Public Transport,Walk,1
+home_grid,"2564000,1166000",Walk,Walk,8
+home_grid,"2564000,1168000",Car driver,Car driver,55
+home_grid,"2564000,1168000",Car passenger,Car passenger,17
+home_grid,"2564000,1168000",Car passenger,Walk,1
+home_grid,"2564000,1168000",Public Transport,Public Transport,13
+home_grid,"2564000,1168000",Walk,Walk,18
+home_grid,"2564000,1170000",Car driver,Car driver,34
+home_grid,"2564000,1170000",Car passenger,Car passenger,9
+home_grid,"2564000,1170000",Public Transport,Public Transport,13
+home_grid,"2564000,1170000",Walk,Walk,14
+home_grid,"2564000,1172000",Bike,Bike,2
+home_grid,"2564000,1172000",Car driver,Car driver,103
+home_grid,"2564000,1172000",Car passenger,Car passenger,16
+home_grid,"2564000,1172000",Public Transport,Public Transport,28
+home_grid,"2564000,1172000",Walk,Walk,31
+home_grid,"2564000,1174000",Bike,Bike,8
+home_grid,"2564000,1174000",Car driver,Car driver,62
+home_grid,"2564000,1174000",Car passenger,Car passenger,3
+home_grid,"2564000,1174000",Public Transport,Public Transport,6
+home_grid,"2564000,1174000",Walk,Walk,5
+home_grid,"2564000,1176000",Car driver,Car driver,2
+home_grid,"2564000,1176000",Car passenger,Car passenger,1
+home_grid,"2564000,1176000",Public Transport,Public Transport,1
+home_grid,"2564000,1176000",Walk,Walk,1
+home_grid,"2564000,1180000",Bike,Bike,8
+home_grid,"2564000,1180000",Car driver,Car driver,165
+home_grid,"2564000,1180000",Car driver,Car passenger,1
+home_grid,"2564000,1180000",Car driver,Public Transport,1
+home_grid,"2564000,1180000",Car passenger,Car driver,1
+home_grid,"2564000,1180000",Car passenger,Car passenger,24
+home_grid,"2564000,1180000",Car passenger,Walk,1
+home_grid,"2564000,1180000",Public Transport,Car driver,1
+home_grid,"2564000,1180000",Public Transport,Car passenger,1
+home_grid,"2564000,1180000",Public Transport,Public Transport,17
+home_grid,"2564000,1180000",Walk,Walk,38
+home_grid,"2564000,1182000",Bike,Bike,4
+home_grid,"2564000,1182000",Car driver,Car driver,66
+home_grid,"2564000,1182000",Car passenger,Car passenger,28
+home_grid,"2564000,1182000",Public Transport,Public Transport,4
+home_grid,"2564000,1182000",Walk,Walk,15
+home_grid,"2564000,1184000",Bike,Bike,7
+home_grid,"2564000,1184000",Bike,Walk,2
+home_grid,"2564000,1184000",Car driver,Car driver,264
+home_grid,"2564000,1184000",Car driver,Car passenger,2
+home_grid,"2564000,1184000",Car driver,Public Transport,7
+home_grid,"2564000,1184000",Car passenger,Bike,2
+home_grid,"2564000,1184000",Car passenger,Car passenger,60
+home_grid,"2564000,1184000",Car passenger,Public Transport,3
+home_grid,"2564000,1184000",Car passenger,Walk,1
+home_grid,"2564000,1184000",Public Transport,Car passenger,2
+home_grid,"2564000,1184000",Public Transport,Public Transport,79
+home_grid,"2564000,1184000",Walk,Car passenger,1
+home_grid,"2564000,1184000",Walk,Walk,83
+home_grid,"2564000,1188000",Bike,Bike,6
+home_grid,"2564000,1188000",Car driver,Car driver,135
+home_grid,"2564000,1188000",Car driver,Public Transport,2
+home_grid,"2564000,1188000",Car driver,Walk,1
+home_grid,"2564000,1188000",Car passenger,Car passenger,24
+home_grid,"2564000,1188000",Car passenger,Public Transport,5
+home_grid,"2564000,1188000",Car passenger,Walk,2
+home_grid,"2564000,1188000",Public Transport,Car passenger,3
+home_grid,"2564000,1188000",Public Transport,Public Transport,36
+home_grid,"2564000,1188000",Public Transport,Walk,1
+home_grid,"2564000,1188000",Walk,Car passenger,2
+home_grid,"2564000,1188000",Walk,Public Transport,1
+home_grid,"2564000,1188000",Walk,Walk,58
+home_grid,"2564000,1192000",Bike,Bike,18
+home_grid,"2564000,1192000",Bike,Walk,4
+home_grid,"2564000,1192000",Car driver,Car driver,388
+home_grid,"2564000,1192000",Car driver,Public Transport,4
+home_grid,"2564000,1192000",Car driver,Walk,2
+home_grid,"2564000,1192000",Car passenger,Car driver,1
+home_grid,"2564000,1192000",Car passenger,Car passenger,64
+home_grid,"2564000,1192000",Car passenger,Public Transport,4
+home_grid,"2564000,1192000",Car passenger,Walk,4
+home_grid,"2564000,1192000",Public Transport,Car driver,1
+home_grid,"2564000,1192000",Public Transport,Car passenger,1
+home_grid,"2564000,1192000",Public Transport,Public Transport,39
+home_grid,"2564000,1192000",Public Transport,Walk,1
+home_grid,"2564000,1192000",Walk,Car passenger,1
+home_grid,"2564000,1192000",Walk,Public Transport,2
+home_grid,"2564000,1192000",Walk,Walk,103
+home_grid,"2564000,1194000",Bike,Bike,4
+home_grid,"2564000,1194000",Car driver,Bike,3
+home_grid,"2564000,1194000",Car driver,Car driver,106
+home_grid,"2564000,1194000",Car passenger,Car passenger,25
+home_grid,"2564000,1194000",Car passenger,Public Transport,1
+home_grid,"2564000,1194000",Public Transport,Public Transport,13
+home_grid,"2564000,1194000",Walk,Bike,2
+home_grid,"2564000,1194000",Walk,Walk,31
+home_grid,"2564000,1196000",Bike,Bike,2
+home_grid,"2564000,1196000",Car driver,Car driver,35
+home_grid,"2564000,1196000",Car driver,Car passenger,1
+home_grid,"2564000,1196000",Car driver,Walk,1
+home_grid,"2564000,1196000",Car passenger,Car passenger,3
+home_grid,"2564000,1196000",Public Transport,Public Transport,2
+home_grid,"2564000,1196000",Walk,Walk,5
+home_grid,"2566000,1146000",Car driver,Bike,2
+home_grid,"2566000,1146000",Car driver,Car driver,11
+home_grid,"2566000,1146000",Car driver,Walk,2
+home_grid,"2566000,1146000",Car passenger,Car passenger,9
+home_grid,"2566000,1146000",Walk,Walk,1
+home_grid,"2566000,1160000",Car driver,Car driver,2
+home_grid,"2566000,1160000",Car passenger,Car passenger,1
+home_grid,"2566000,1160000",Public Transport,Public Transport,1
+home_grid,"2566000,1162000",Bike,Bike,19
+home_grid,"2566000,1162000",Car driver,Car driver,200
+home_grid,"2566000,1162000",Car driver,Car passenger,1
+home_grid,"2566000,1162000",Car driver,Public Transport,1
+home_grid,"2566000,1162000",Car passenger,Car passenger,59
+home_grid,"2566000,1162000",Car passenger,Public Transport,2
+home_grid,"2566000,1162000",Public Transport,Bike,1
+home_grid,"2566000,1162000",Public Transport,Car passenger,1
+home_grid,"2566000,1162000",Public Transport,Public Transport,64
+home_grid,"2566000,1162000",Public Transport,Walk,2
+home_grid,"2566000,1162000",Walk,Bike,1
+home_grid,"2566000,1162000",Walk,Car passenger,1
+home_grid,"2566000,1162000",Walk,Public Transport,3
+home_grid,"2566000,1162000",Walk,Walk,98
+home_grid,"2566000,1164000",Bike,Bike,2
+home_grid,"2566000,1164000",Car driver,Car driver,23
+home_grid,"2566000,1164000",Walk,Walk,2
+home_grid,"2566000,1168000",Bike,Bike,2
+home_grid,"2566000,1168000",Car driver,Bike,2
+home_grid,"2566000,1168000",Car driver,Car driver,20
+home_grid,"2566000,1170000",Car driver,Car driver,24
+home_grid,"2566000,1170000",Car passenger,Car passenger,10
+home_grid,"2566000,1170000",Car passenger,Public Transport,1
+home_grid,"2566000,1170000",Car passenger,Walk,1
+home_grid,"2566000,1170000",Public Transport,Public Transport,8
+home_grid,"2566000,1170000",Walk,Walk,10
+home_grid,"2566000,1172000",Bike,Bike,4
+home_grid,"2566000,1172000",Car driver,Bike,1
+home_grid,"2566000,1172000",Car driver,Car driver,223
+home_grid,"2566000,1172000",Car passenger,Car passenger,38
+home_grid,"2566000,1172000",Car passenger,Walk,1
+home_grid,"2566000,1172000",Public Transport,Car passenger,1
+home_grid,"2566000,1172000",Public Transport,Public Transport,30
+home_grid,"2566000,1172000",Walk,Bike,2
+home_grid,"2566000,1172000",Walk,Car passenger,1
+home_grid,"2566000,1172000",Walk,Walk,43
+home_grid,"2566000,1174000",Car driver,Car driver,37
+home_grid,"2566000,1174000",Car passenger,Car passenger,6
+home_grid,"2566000,1174000",Public Transport,Public Transport,3
+home_grid,"2566000,1174000",Walk,Walk,28
+home_grid,"2566000,1176000",Bike,Bike,20
+home_grid,"2566000,1176000",Car driver,Car driver,201
+home_grid,"2566000,1176000",Car driver,Car passenger,4
+home_grid,"2566000,1176000",Car driver,Public Transport,2
+home_grid,"2566000,1176000",Car driver,Walk,2
+home_grid,"2566000,1176000",Car passenger,Car passenger,43
+home_grid,"2566000,1176000",Public Transport,Public Transport,31
+home_grid,"2566000,1176000",Walk,Car passenger,2
+home_grid,"2566000,1176000",Walk,Walk,61
+home_grid,"2566000,1178000",Bike,Bike,8
+home_grid,"2566000,1178000",Car driver,Car driver,190
+home_grid,"2566000,1178000",Car driver,Car passenger,5
+home_grid,"2566000,1178000",Car driver,Public Transport,5
+home_grid,"2566000,1178000",Car passenger,Car passenger,38
+home_grid,"2566000,1178000",Car passenger,Walk,2
+home_grid,"2566000,1178000",Public Transport,Car passenger,1
+home_grid,"2566000,1178000",Public Transport,Public Transport,29
+home_grid,"2566000,1178000",Walk,Walk,62
+home_grid,"2566000,1180000",Bike,Bike,12
+home_grid,"2566000,1180000",Car driver,Bike,8
+home_grid,"2566000,1180000",Car driver,Car driver,243
+home_grid,"2566000,1180000",Car driver,Car passenger,2
+home_grid,"2566000,1180000",Car driver,Public Transport,2
+home_grid,"2566000,1180000",Car driver,Walk,2
+home_grid,"2566000,1180000",Car passenger,Car passenger,43
+home_grid,"2566000,1180000",Car passenger,Public Transport,3
+home_grid,"2566000,1180000",Car passenger,Walk,2
+home_grid,"2566000,1180000",Public Transport,Public Transport,27
+home_grid,"2566000,1180000",Walk,Car passenger,1
+home_grid,"2566000,1180000",Walk,Walk,70
+home_grid,"2566000,1182000",Car driver,Car driver,8
+home_grid,"2566000,1184000",Bike,Bike,8
+home_grid,"2566000,1184000",Car driver,Car driver,92
+home_grid,"2566000,1184000",Car passenger,Car passenger,14
+home_grid,"2566000,1184000",Car passenger,Public Transport,1
+home_grid,"2566000,1184000",Car passenger,Walk,1
+home_grid,"2566000,1184000",Public Transport,Public Transport,3
+home_grid,"2566000,1184000",Walk,Public Transport,1
+home_grid,"2566000,1184000",Walk,Walk,14
+home_grid,"2566000,1186000",Bike,Bike,16
+home_grid,"2566000,1186000",Car driver,Car driver,174
+home_grid,"2566000,1186000",Car driver,Public Transport,2
+home_grid,"2566000,1186000",Car driver,Walk,1
+home_grid,"2566000,1186000",Car passenger,Car passenger,33
+home_grid,"2566000,1186000",Car passenger,Walk,1
+home_grid,"2566000,1186000",Public Transport,Car passenger,1
+home_grid,"2566000,1186000",Public Transport,Public Transport,34
+home_grid,"2566000,1186000",Walk,Car passenger,1
+home_grid,"2566000,1186000",Walk,Public Transport,2
+home_grid,"2566000,1186000",Walk,Walk,48
+home_grid,"2566000,1188000",Bike,Bike,4
+home_grid,"2566000,1188000",Car driver,Car driver,143
+home_grid,"2566000,1188000",Car passenger,Car passenger,30
+home_grid,"2566000,1188000",Public Transport,Car passenger,1
+home_grid,"2566000,1188000",Public Transport,Public Transport,22
+home_grid,"2566000,1188000",Walk,Car passenger,1
+home_grid,"2566000,1188000",Walk,Public Transport,1
+home_grid,"2566000,1188000",Walk,Walk,45
+home_grid,"2566000,1190000",Bike,Bike,16
+home_grid,"2566000,1190000",Car driver,Car driver,270
+home_grid,"2566000,1190000",Car driver,Car passenger,1
+home_grid,"2566000,1190000",Car driver,Public Transport,1
+home_grid,"2566000,1190000",Car passenger,Car driver,1
+home_grid,"2566000,1190000",Car passenger,Car passenger,48
+home_grid,"2566000,1190000",Car passenger,Walk,1
+home_grid,"2566000,1190000",Public Transport,Car driver,1
+home_grid,"2566000,1190000",Public Transport,Public Transport,69
+home_grid,"2566000,1190000",Walk,Car passenger,1
+home_grid,"2566000,1190000",Walk,Walk,158
+home_grid,"2568000,1148000",Car driver,Car driver,60
+home_grid,"2568000,1148000",Car passenger,Car passenger,13
+home_grid,"2568000,1148000",Car passenger,Public Transport,1
+home_grid,"2568000,1148000",Public Transport,Public Transport,14
+home_grid,"2568000,1148000",Walk,Walk,33
+home_grid,"2568000,1156000",Car driver,Car driver,51
+home_grid,"2568000,1156000",Car passenger,Car passenger,8
+home_grid,"2568000,1156000",Walk,Walk,2
+home_grid,"2568000,1160000",Bike,Bike,18
+home_grid,"2568000,1160000",Car driver,Car driver,54
+home_grid,"2568000,1160000",Car driver,Public Transport,2
+home_grid,"2568000,1160000",Car passenger,Car passenger,8
+home_grid,"2568000,1160000",Public Transport,Public Transport,5
+home_grid,"2568000,1160000",Walk,Walk,16
+home_grid,"2568000,1162000",Bike,Bike,52
+home_grid,"2568000,1162000",Car driver,Car driver,517
+home_grid,"2568000,1162000",Car driver,Car passenger,9
+home_grid,"2568000,1162000",Car driver,Public Transport,13
+home_grid,"2568000,1162000",Car driver,Walk,7
+home_grid,"2568000,1162000",Car passenger,Car passenger,122
+home_grid,"2568000,1162000",Car passenger,Public Transport,8
+home_grid,"2568000,1162000",Car passenger,Walk,1
+home_grid,"2568000,1162000",Public Transport,Car passenger,4
+home_grid,"2568000,1162000",Public Transport,Public Transport,187
+home_grid,"2568000,1162000",Public Transport,Walk,3
+home_grid,"2568000,1162000",Walk,Car passenger,1
+home_grid,"2568000,1162000",Walk,Walk,289
+home_grid,"2568000,1164000",Car driver,Car driver,10
+home_grid,"2568000,1164000",Car passenger,Car passenger,1
+home_grid,"2568000,1164000",Public Transport,Public Transport,1
+home_grid,"2568000,1168000",Car driver,Bike,5
+home_grid,"2568000,1168000",Car driver,Car driver,20
+home_grid,"2568000,1168000",Car driver,Car passenger,3
+home_grid,"2568000,1168000",Car driver,Public Transport,2
+home_grid,"2568000,1168000",Car passenger,Car passenger,3
+home_grid,"2568000,1168000",Car passenger,Public Transport,1
+home_grid,"2568000,1168000",Walk,Car passenger,1
+home_grid,"2568000,1168000",Walk,Walk,4
+home_grid,"2568000,1170000",Car driver,Car driver,4
+home_grid,"2568000,1170000",Car passenger,Car passenger,2
+home_grid,"2568000,1172000",Bike,Bike,10
+home_grid,"2568000,1172000",Bike,Car passenger,1
+home_grid,"2568000,1172000",Bike,Walk,1
+home_grid,"2568000,1172000",Car driver,Car driver,134
+home_grid,"2568000,1172000",Car driver,Car passenger,1
+home_grid,"2568000,1172000",Car driver,Public Transport,3
+home_grid,"2568000,1172000",Car passenger,Car passenger,35
+home_grid,"2568000,1172000",Car passenger,Public Transport,1
+home_grid,"2568000,1172000",Car passenger,Walk,1
+home_grid,"2568000,1172000",Public Transport,Car driver,1
+home_grid,"2568000,1172000",Public Transport,Public Transport,30
+home_grid,"2568000,1172000",Walk,Car driver,1
+home_grid,"2568000,1172000",Walk,Public Transport,1
+home_grid,"2568000,1172000",Walk,Walk,17
+home_grid,"2568000,1174000",Bike,Bike,6
+home_grid,"2568000,1174000",Car driver,Car driver,115
+home_grid,"2568000,1174000",Car passenger,Car passenger,25
+home_grid,"2568000,1174000",Car passenger,Walk,1
+home_grid,"2568000,1174000",Public Transport,Car passenger,1
+home_grid,"2568000,1174000",Public Transport,Public Transport,18
+home_grid,"2568000,1174000",Walk,Walk,25
+home_grid,"2568000,1176000",Car driver,Car driver,116
+home_grid,"2568000,1176000",Car driver,Car passenger,1
+home_grid,"2568000,1176000",Car driver,Public Transport,1
+home_grid,"2568000,1176000",Car passenger,Car passenger,31
+home_grid,"2568000,1176000",Car passenger,Public Transport,2
+home_grid,"2568000,1176000",Car passenger,Walk,1
+home_grid,"2568000,1176000",Public Transport,Car passenger,4
+home_grid,"2568000,1176000",Public Transport,Public Transport,28
+home_grid,"2568000,1176000",Walk,Walk,59
+home_grid,"2568000,1178000",Bike,Bike,16
+home_grid,"2568000,1178000",Car driver,Bike,4
+home_grid,"2568000,1178000",Car driver,Car driver,212
+home_grid,"2568000,1178000",Car driver,Car passenger,5
+home_grid,"2568000,1178000",Car driver,Public Transport,1
+home_grid,"2568000,1178000",Car driver,Walk,2
+home_grid,"2568000,1178000",Car passenger,Car passenger,42
+home_grid,"2568000,1178000",Car passenger,Public Transport,5
+home_grid,"2568000,1178000",Car passenger,Walk,3
+home_grid,"2568000,1178000",Public Transport,Public Transport,35
+home_grid,"2568000,1178000",Walk,Bike,2
+home_grid,"2568000,1178000",Walk,Walk,78
+home_grid,"2568000,1180000",Bike,Bike,10
+home_grid,"2568000,1180000",Car driver,Car driver,237
+home_grid,"2568000,1180000",Car driver,Car passenger,2
+home_grid,"2568000,1180000",Car driver,Public Transport,2
+home_grid,"2568000,1180000",Car passenger,Car passenger,44
+home_grid,"2568000,1180000",Car passenger,Public Transport,1
+home_grid,"2568000,1180000",Public Transport,Car passenger,1
+home_grid,"2568000,1180000",Public Transport,Public Transport,26
+home_grid,"2568000,1180000",Walk,Bike,2
+home_grid,"2568000,1180000",Walk,Walk,55
+home_grid,"2568000,1182000",Bike,Bike,2
+home_grid,"2568000,1182000",Car driver,Bike,4
+home_grid,"2568000,1182000",Car driver,Car driver,127
+home_grid,"2568000,1182000",Car passenger,Car passenger,37
+home_grid,"2568000,1182000",Car passenger,Walk,2
+home_grid,"2568000,1182000",Public Transport,Car driver,2
+home_grid,"2568000,1182000",Public Transport,Car passenger,1
+home_grid,"2568000,1182000",Public Transport,Public Transport,24
+home_grid,"2568000,1182000",Walk,Walk,25
+home_grid,"2568000,1184000",Bike,Bike,4
+home_grid,"2568000,1184000",Car driver,Car driver,53
+home_grid,"2568000,1184000",Car passenger,Car passenger,10
+home_grid,"2568000,1184000",Public Transport,Public Transport,3
+home_grid,"2568000,1184000",Public Transport,Walk,1
+home_grid,"2568000,1184000",Walk,Public Transport,1
+home_grid,"2568000,1184000",Walk,Walk,8
+home_grid,"2568000,1186000",Car driver,Car driver,21
+home_grid,"2568000,1186000",Car passenger,Car passenger,2
+home_grid,"2568000,1186000",Walk,Walk,2
+home_grid,"2568000,1188000",Bike,Bike,2
+home_grid,"2568000,1188000",Car driver,Car driver,42
+home_grid,"2568000,1188000",Public Transport,Public Transport,2
+home_grid,"2568000,1188000",Walk,Walk,4
+home_grid,"2568000,1190000",Bike,Bike,9
+home_grid,"2568000,1190000",Car driver,Bike,2
+home_grid,"2568000,1190000",Car driver,Car driver,227
+home_grid,"2568000,1190000",Car driver,Car passenger,5
+home_grid,"2568000,1190000",Car driver,Public Transport,5
+home_grid,"2568000,1190000",Car passenger,Car passenger,55
+home_grid,"2568000,1190000",Car passenger,Public Transport,7
+home_grid,"2568000,1190000",Car passenger,Walk,1
+home_grid,"2568000,1190000",Public Transport,Car passenger,3
+home_grid,"2568000,1190000",Public Transport,Public Transport,35
+home_grid,"2568000,1190000",Walk,Car passenger,2
+home_grid,"2568000,1190000",Walk,Public Transport,1
+home_grid,"2568000,1190000",Walk,Walk,109
+home_grid,"2570000,1148000",Car driver,Car driver,2
+home_grid,"2570000,1148000",Car passenger,Car passenger,4
+home_grid,"2570000,1148000",Public Transport,Public Transport,3
+home_grid,"2570000,1148000",Walk,Walk,1
+home_grid,"2570000,1150000",Car driver,Car driver,124
+home_grid,"2570000,1150000",Car driver,Public Transport,2
+home_grid,"2570000,1150000",Car passenger,Car driver,1
+home_grid,"2570000,1150000",Car passenger,Car passenger,30
+home_grid,"2570000,1150000",Public Transport,Car driver,1
+home_grid,"2570000,1150000",Public Transport,Public Transport,22
+home_grid,"2570000,1150000",Walk,Walk,43
+home_grid,"2570000,1152000",Car driver,Car driver,66
+home_grid,"2570000,1152000",Car passenger,Car passenger,12
+home_grid,"2570000,1152000",Public Transport,Public Transport,15
+home_grid,"2570000,1152000",Walk,Walk,15
+home_grid,"2570000,1154000",Bike,Bike,2
+home_grid,"2570000,1154000",Car driver,Bike,2
+home_grid,"2570000,1154000",Car driver,Car driver,74
+home_grid,"2570000,1154000",Car passenger,Car passenger,10
+home_grid,"2570000,1154000",Car passenger,Public Transport,1
+home_grid,"2570000,1154000",Public Transport,Public Transport,18
+home_grid,"2570000,1154000",Public Transport,Walk,1
+home_grid,"2570000,1154000",Walk,Walk,14
+home_grid,"2570000,1156000",Bike,Bike,2
+home_grid,"2570000,1156000",Car driver,Car driver,19
+home_grid,"2570000,1156000",Walk,Walk,1
+home_grid,"2570000,1158000",Bike,Bike,17
+home_grid,"2570000,1158000",Car driver,Car driver,140
+home_grid,"2570000,1158000",Car driver,Car passenger,1
+home_grid,"2570000,1158000",Car driver,Walk,1
+home_grid,"2570000,1158000",Car passenger,Car passenger,27
+home_grid,"2570000,1158000",Car passenger,Public Transport,3
+home_grid,"2570000,1158000",Car passenger,Walk,4
+home_grid,"2570000,1158000",Public Transport,Car passenger,4
+home_grid,"2570000,1158000",Public Transport,Public Transport,34
+home_grid,"2570000,1158000",Walk,Public Transport,4
+home_grid,"2570000,1158000",Walk,Walk,39
+home_grid,"2570000,1160000",Bike,Bike,99
+home_grid,"2570000,1160000",Car driver,Car driver,468
+home_grid,"2570000,1160000",Car driver,Car passenger,4
+home_grid,"2570000,1160000",Car driver,Public Transport,2
+home_grid,"2570000,1160000",Car driver,Walk,4
+home_grid,"2570000,1160000",Car passenger,Car driver,1
+home_grid,"2570000,1160000",Car passenger,Car passenger,125
+home_grid,"2570000,1160000",Car passenger,Public Transport,3
+home_grid,"2570000,1160000",Car passenger,Walk,3
+home_grid,"2570000,1160000",Public Transport,Car driver,1
+home_grid,"2570000,1160000",Public Transport,Car passenger,4
+home_grid,"2570000,1160000",Public Transport,Public Transport,219
+home_grid,"2570000,1160000",Public Transport,Walk,4
+home_grid,"2570000,1160000",Walk,Bike,2
+home_grid,"2570000,1160000",Walk,Car passenger,2
+home_grid,"2570000,1160000",Walk,Public Transport,1
+home_grid,"2570000,1160000",Walk,Walk,319
+home_grid,"2570000,1162000",Bike,Bike,264
+home_grid,"2570000,1162000",Bike,Walk,2
+home_grid,"2570000,1162000",Car driver,Car driver,1792
+home_grid,"2570000,1162000",Car driver,Car passenger,25
+home_grid,"2570000,1162000",Car driver,Public Transport,31
+home_grid,"2570000,1162000",Car driver,Walk,11
+home_grid,"2570000,1162000",Car passenger,Car driver,3
+home_grid,"2570000,1162000",Car passenger,Car passenger,515
+home_grid,"2570000,1162000",Car passenger,Public Transport,31
+home_grid,"2570000,1162000",Car passenger,Walk,11
+home_grid,"2570000,1162000",Public Transport,Bike,1
+home_grid,"2570000,1162000",Public Transport,Car driver,2
+home_grid,"2570000,1162000",Public Transport,Car passenger,19
+home_grid,"2570000,1162000",Public Transport,Public Transport,1127
+home_grid,"2570000,1162000",Public Transport,Walk,16
+home_grid,"2570000,1162000",Walk,Bike,1
+home_grid,"2570000,1162000",Walk,Car driver,3
+home_grid,"2570000,1162000",Walk,Car passenger,15
+home_grid,"2570000,1162000",Walk,Public Transport,9
+home_grid,"2570000,1162000",Walk,Walk,2078
+home_grid,"2570000,1164000",Bike,Bike,66
+home_grid,"2570000,1164000",Car driver,Bike,2
+home_grid,"2570000,1164000",Car driver,Car driver,514
+home_grid,"2570000,1164000",Car driver,Car passenger,4
+home_grid,"2570000,1164000",Car driver,Public Transport,9
+home_grid,"2570000,1164000",Car driver,Walk,5
+home_grid,"2570000,1164000",Car passenger,Car passenger,150
+home_grid,"2570000,1164000",Car passenger,Public Transport,10
+home_grid,"2570000,1164000",Car passenger,Walk,2
+home_grid,"2570000,1164000",Public Transport,Car passenger,7
+home_grid,"2570000,1164000",Public Transport,Public Transport,201
+home_grid,"2570000,1164000",Public Transport,Walk,5
+home_grid,"2570000,1164000",Walk,Bike,2
+home_grid,"2570000,1164000",Walk,Car passenger,2
+home_grid,"2570000,1164000",Walk,Public Transport,1
+home_grid,"2570000,1164000",Walk,Walk,360
+home_grid,"2570000,1166000",Bike,Bike,6
+home_grid,"2570000,1166000",Car driver,Car driver,300
+home_grid,"2570000,1166000",Car driver,Car passenger,2
+home_grid,"2570000,1166000",Car driver,Public Transport,6
+home_grid,"2570000,1166000",Car passenger,Car driver,1
+home_grid,"2570000,1166000",Car passenger,Car passenger,53
+home_grid,"2570000,1166000",Car passenger,Public Transport,6
+home_grid,"2570000,1166000",Public Transport,Car driver,1
+home_grid,"2570000,1166000",Public Transport,Car passenger,1
+home_grid,"2570000,1166000",Public Transport,Public Transport,87
+home_grid,"2570000,1166000",Walk,Car passenger,1
+home_grid,"2570000,1166000",Walk,Walk,142
+home_grid,"2570000,1168000",Bike,Bike,11
+home_grid,"2570000,1168000",Car driver,Car driver,225
+home_grid,"2570000,1168000",Car driver,Car passenger,2
+home_grid,"2570000,1168000",Car driver,Public Transport,2
+home_grid,"2570000,1168000",Car passenger,Car passenger,51
+home_grid,"2570000,1168000",Car passenger,Public Transport,3
+home_grid,"2570000,1168000",Car passenger,Walk,1
+home_grid,"2570000,1168000",Public Transport,Car passenger,1
+home_grid,"2570000,1168000",Public Transport,Public Transport,35
+home_grid,"2570000,1168000",Public Transport,Walk,1
+home_grid,"2570000,1168000",Walk,Walk,53
+home_grid,"2570000,1170000",Car driver,Car driver,29
+home_grid,"2570000,1170000",Car driver,Car passenger,1
+home_grid,"2570000,1170000",Car driver,Public Transport,2
+home_grid,"2570000,1170000",Car driver,Walk,1
+home_grid,"2570000,1170000",Car passenger,Car passenger,1
+home_grid,"2570000,1170000",Public Transport,Public Transport,1
+home_grid,"2570000,1170000",Walk,Walk,2
+home_grid,"2570000,1172000",Bike,Bike,8
+home_grid,"2570000,1172000",Car driver,Car driver,252
+home_grid,"2570000,1172000",Car driver,Car passenger,1
+home_grid,"2570000,1172000",Car driver,Walk,1
+home_grid,"2570000,1172000",Car passenger,Car passenger,43
+home_grid,"2570000,1172000",Car passenger,Public Transport,2
+home_grid,"2570000,1172000",Public Transport,Car passenger,1
+home_grid,"2570000,1172000",Public Transport,Public Transport,40
+home_grid,"2570000,1172000",Walk,Car passenger,1
+home_grid,"2570000,1172000",Walk,Walk,66
+home_grid,"2570000,1174000",Bike,Bike,19
+home_grid,"2570000,1174000",Car driver,Car driver,333
+home_grid,"2570000,1174000",Car driver,Car passenger,3
+home_grid,"2570000,1174000",Car driver,Public Transport,4
+home_grid,"2570000,1174000",Car driver,Walk,4
+home_grid,"2570000,1174000",Car passenger,Car driver,1
+home_grid,"2570000,1174000",Car passenger,Car passenger,50
+home_grid,"2570000,1174000",Car passenger,Public Transport,2
+home_grid,"2570000,1174000",Car passenger,Walk,1
+home_grid,"2570000,1174000",Public Transport,Car passenger,3
+home_grid,"2570000,1174000",Public Transport,Public Transport,54
+home_grid,"2570000,1174000",Public Transport,Walk,2
+home_grid,"2570000,1174000",Walk,Car driver,1
+home_grid,"2570000,1174000",Walk,Car passenger,4
+home_grid,"2570000,1174000",Walk,Walk,129
+home_grid,"2570000,1176000",Bike,Bike,2
+home_grid,"2570000,1176000",Car driver,Car driver,26
+home_grid,"2570000,1176000",Car passenger,Car passenger,3
+home_grid,"2570000,1176000",Car passenger,Public Transport,2
+home_grid,"2570000,1176000",Public Transport,Walk,1
+home_grid,"2570000,1176000",Walk,Walk,4
+home_grid,"2570000,1178000",Bike,Bike,8
+home_grid,"2570000,1178000",Car driver,Car driver,238
+home_grid,"2570000,1178000",Car driver,Car passenger,12
+home_grid,"2570000,1178000",Car driver,Public Transport,7
+home_grid,"2570000,1178000",Car driver,Walk,4
+home_grid,"2570000,1178000",Car passenger,Car passenger,55
+home_grid,"2570000,1178000",Car passenger,Public Transport,2
+home_grid,"2570000,1178000",Car passenger,Walk,2
+home_grid,"2570000,1178000",Public Transport,Car passenger,1
+home_grid,"2570000,1178000",Public Transport,Public Transport,93
+home_grid,"2570000,1178000",Walk,Car passenger,2
+home_grid,"2570000,1178000",Walk,Walk,126
+home_grid,"2570000,1180000",Bike,Bike,16
+home_grid,"2570000,1180000",Bike,Public Transport,1
+home_grid,"2570000,1180000",Bike,Walk,1
+home_grid,"2570000,1180000",Car driver,Car driver,218
+home_grid,"2570000,1180000",Car driver,Car passenger,3
+home_grid,"2570000,1180000",Car driver,Public Transport,6
+home_grid,"2570000,1180000",Car passenger,Car passenger,43
+home_grid,"2570000,1180000",Car passenger,Public Transport,1
+home_grid,"2570000,1180000",Car passenger,Walk,1
+home_grid,"2570000,1180000",Public Transport,Car passenger,4
+home_grid,"2570000,1180000",Public Transport,Public Transport,47
+home_grid,"2570000,1180000",Walk,Car passenger,1
+home_grid,"2570000,1180000",Walk,Walk,77
+home_grid,"2570000,1182000",Bike,Bike,7
+home_grid,"2570000,1182000",Car driver,Car driver,77
+home_grid,"2570000,1182000",Car passenger,Car passenger,18
+home_grid,"2570000,1182000",Car passenger,Public Transport,1
+home_grid,"2570000,1182000",Car passenger,Walk,2
+home_grid,"2570000,1182000",Public Transport,Public Transport,16
+home_grid,"2570000,1182000",Public Transport,Walk,1
+home_grid,"2570000,1182000",Walk,Car passenger,3
+home_grid,"2570000,1182000",Walk,Walk,30
+home_grid,"2570000,1184000",Bike,Bike,9
+home_grid,"2570000,1184000",Car driver,Car driver,57
+home_grid,"2570000,1184000",Car passenger,Car passenger,26
+home_grid,"2570000,1184000",Car passenger,Public Transport,1
+home_grid,"2570000,1184000",Public Transport,Car driver,1
+home_grid,"2570000,1184000",Public Transport,Car passenger,1
+home_grid,"2570000,1184000",Public Transport,Public Transport,19
+home_grid,"2570000,1184000",Walk,Car driver,1
+home_grid,"2570000,1184000",Walk,Walk,10
+home_grid,"2570000,1186000",Bike,Bike,6
+home_grid,"2570000,1186000",Bike,Walk,2
+home_grid,"2570000,1186000",Car driver,Car driver,320
+home_grid,"2570000,1186000",Car driver,Car passenger,3
+home_grid,"2570000,1186000",Car driver,Public Transport,6
+home_grid,"2570000,1186000",Car driver,Walk,4
+home_grid,"2570000,1186000",Car passenger,Car passenger,55
+home_grid,"2570000,1186000",Car passenger,Public Transport,5
+home_grid,"2570000,1186000",Car passenger,Walk,1
+home_grid,"2570000,1186000",Public Transport,Car passenger,2
+home_grid,"2570000,1186000",Public Transport,Public Transport,79
+home_grid,"2570000,1186000",Public Transport,Walk,1
+home_grid,"2570000,1186000",Walk,Bike,2
+home_grid,"2570000,1186000",Walk,Car passenger,1
+home_grid,"2570000,1186000",Walk,Public Transport,1
+home_grid,"2570000,1186000",Walk,Walk,132
+home_grid,"2570000,1188000",Bike,Bike,8
+home_grid,"2570000,1188000",Car driver,Car driver,214
+home_grid,"2570000,1188000",Car driver,Public Transport,3
+home_grid,"2570000,1188000",Car driver,Walk,1
+home_grid,"2570000,1188000",Car passenger,Car passenger,49
+home_grid,"2570000,1188000",Car passenger,Public Transport,3
+home_grid,"2570000,1188000",Public Transport,Car passenger,3
+home_grid,"2570000,1188000",Public Transport,Public Transport,29
+home_grid,"2570000,1188000",Walk,Walk,69
+home_grid,"2570000,1192000",Car driver,Car driver,42
+home_grid,"2570000,1192000",Car passenger,Car passenger,17
+home_grid,"2570000,1192000",Car passenger,Walk,1
+home_grid,"2570000,1192000",Public Transport,Public Transport,16
+home_grid,"2570000,1192000",Walk,Car passenger,1
+home_grid,"2570000,1192000",Walk,Walk,12
+home_grid,"2570000,1198000",Bike,Bike,6
+home_grid,"2570000,1198000",Car driver,Car driver,62
+home_grid,"2570000,1198000",Car passenger,Car passenger,15
+home_grid,"2570000,1198000",Car passenger,Public Transport,1
+home_grid,"2570000,1198000",Public Transport,Public Transport,3
+home_grid,"2570000,1198000",Walk,Walk,18
+home_grid,"2570000,1200000",Car driver,Car driver,14
+home_grid,"2570000,1200000",Walk,Walk,5
+home_grid,"2572000,1152000",Car driver,Car driver,20
+home_grid,"2572000,1152000",Car passenger,Car passenger,1
+home_grid,"2572000,1152000",Public Transport,Public Transport,1
+home_grid,"2572000,1154000",Bike,Bike,5
+home_grid,"2572000,1154000",Car driver,Bike,3
+home_grid,"2572000,1154000",Car driver,Car driver,115
+home_grid,"2572000,1154000",Car driver,Car passenger,2
+home_grid,"2572000,1154000",Car driver,Public Transport,5
+home_grid,"2572000,1154000",Car driver,Walk,2
+home_grid,"2572000,1154000",Car passenger,Car passenger,17
+home_grid,"2572000,1154000",Public Transport,Public Transport,6
+home_grid,"2572000,1154000",Walk,Bike,2
+home_grid,"2572000,1154000",Walk,Walk,49
+home_grid,"2572000,1156000",Bike,Bike,7
+home_grid,"2572000,1156000",Car driver,Car driver,126
+home_grid,"2572000,1156000",Car passenger,Car passenger,16
+home_grid,"2572000,1156000",Car passenger,Public Transport,1
+home_grid,"2572000,1156000",Car passenger,Walk,2
+home_grid,"2572000,1156000",Public Transport,Car passenger,1
+home_grid,"2572000,1156000",Public Transport,Public Transport,27
+home_grid,"2572000,1156000",Walk,Public Transport,1
+home_grid,"2572000,1156000",Walk,Walk,32
+home_grid,"2572000,1158000",Bike,Bike,6
+home_grid,"2572000,1158000",Car driver,Car driver,143
+home_grid,"2572000,1158000",Car passenger,Bike,1
+home_grid,"2572000,1158000",Car passenger,Car driver,1
+home_grid,"2572000,1158000",Car passenger,Car passenger,15
+home_grid,"2572000,1158000",Car passenger,Public Transport,2
+home_grid,"2572000,1158000",Public Transport,Car driver,1
+home_grid,"2572000,1158000",Public Transport,Car passenger,1
+home_grid,"2572000,1158000",Public Transport,Public Transport,18
+home_grid,"2572000,1158000",Walk,Bike,1
+home_grid,"2572000,1158000",Walk,Public Transport,1
+home_grid,"2572000,1158000",Walk,Walk,55
+home_grid,"2572000,1160000",Bike,Bike,10
+home_grid,"2572000,1160000",Car driver,Bike,2
+home_grid,"2572000,1160000",Car driver,Car driver,185
+home_grid,"2572000,1160000",Car driver,Public Transport,2
+home_grid,"2572000,1160000",Car passenger,Car passenger,46
+home_grid,"2572000,1160000",Car passenger,Walk,2
+home_grid,"2572000,1160000",Public Transport,Public Transport,52
+home_grid,"2572000,1160000",Public Transport,Walk,1
+home_grid,"2572000,1160000",Walk,Car passenger,4
+home_grid,"2572000,1160000",Walk,Public Transport,1
+home_grid,"2572000,1160000",Walk,Walk,80
+home_grid,"2572000,1162000",Bike,Bike,20
+home_grid,"2572000,1162000",Car driver,Car driver,143
+home_grid,"2572000,1162000",Car driver,Car passenger,4
+home_grid,"2572000,1162000",Car driver,Public Transport,7
+home_grid,"2572000,1162000",Car driver,Walk,9
+home_grid,"2572000,1162000",Car passenger,Car passenger,42
+home_grid,"2572000,1162000",Car passenger,Public Transport,4
+home_grid,"2572000,1162000",Car passenger,Walk,3
+home_grid,"2572000,1162000",Public Transport,Car passenger,4
+home_grid,"2572000,1162000",Public Transport,Public Transport,69
+home_grid,"2572000,1162000",Public Transport,Walk,1
+home_grid,"2572000,1162000",Walk,Car passenger,2
+home_grid,"2572000,1162000",Walk,Public Transport,2
+home_grid,"2572000,1162000",Walk,Walk,62
+home_grid,"2572000,1164000",Bike,Bike,10
+home_grid,"2572000,1164000",Car driver,Car driver,43
+home_grid,"2572000,1164000",Car passenger,Bike,1
+home_grid,"2572000,1164000",Car passenger,Car passenger,6
+home_grid,"2572000,1164000",Car passenger,Public Transport,1
+home_grid,"2572000,1164000",Public Transport,Bike,1
+home_grid,"2572000,1164000",Public Transport,Public Transport,6
+home_grid,"2572000,1164000",Walk,Bike,2
+home_grid,"2572000,1164000",Walk,Walk,9
+home_grid,"2572000,1166000",Bike,Bike,14
+home_grid,"2572000,1166000",Car driver,Bike,9
+home_grid,"2572000,1166000",Car driver,Car driver,154
+home_grid,"2572000,1166000",Car driver,Car passenger,1
+home_grid,"2572000,1166000",Car driver,Public Transport,2
+home_grid,"2572000,1166000",Car driver,Walk,1
+home_grid,"2572000,1166000",Car passenger,Car passenger,28
+home_grid,"2572000,1166000",Car passenger,Public Transport,1
+home_grid,"2572000,1166000",Car passenger,Walk,1
+home_grid,"2572000,1166000",Public Transport,Public Transport,31
+home_grid,"2572000,1166000",Walk,Walk,79
+home_grid,"2572000,1168000",Bike,Bike,4
+home_grid,"2572000,1168000",Car driver,Car driver,122
+home_grid,"2572000,1168000",Car driver,Car passenger,2
+home_grid,"2572000,1168000",Car driver,Public Transport,1
+home_grid,"2572000,1168000",Car driver,Walk,1
+home_grid,"2572000,1168000",Car passenger,Car passenger,26
+home_grid,"2572000,1168000",Car passenger,Public Transport,1
+home_grid,"2572000,1168000",Car passenger,Walk,1
+home_grid,"2572000,1168000",Public Transport,Car passenger,1
+home_grid,"2572000,1168000",Public Transport,Public Transport,17
+home_grid,"2572000,1168000",Walk,Public Transport,1
+home_grid,"2572000,1168000",Walk,Walk,43
+home_grid,"2572000,1170000",Bike,Bike,2
+home_grid,"2572000,1170000",Car driver,Bike,2
+home_grid,"2572000,1170000",Car driver,Car driver,181
+home_grid,"2572000,1170000",Car driver,Car passenger,4
+home_grid,"2572000,1170000",Car driver,Public Transport,4
+home_grid,"2572000,1170000",Car driver,Walk,3
+home_grid,"2572000,1170000",Car passenger,Car passenger,31
+home_grid,"2572000,1170000",Car passenger,Public Transport,3
+home_grid,"2572000,1170000",Public Transport,Public Transport,16
+home_grid,"2572000,1170000",Walk,Walk,32
+home_grid,"2572000,1172000",Bike,Bike,2
+home_grid,"2572000,1172000",Car driver,Car driver,83
+home_grid,"2572000,1172000",Car passenger,Car passenger,15
+home_grid,"2572000,1172000",Car passenger,Walk,2
+home_grid,"2572000,1172000",Public Transport,Public Transport,6
+home_grid,"2572000,1172000",Walk,Walk,15
+home_grid,"2572000,1174000",Bike,Bike,4
+home_grid,"2572000,1174000",Bike,Public Transport,1
+home_grid,"2572000,1174000",Bike,Walk,1
+home_grid,"2572000,1174000",Car driver,Car driver,94
+home_grid,"2572000,1174000",Car driver,Car passenger,3
+home_grid,"2572000,1174000",Car driver,Public Transport,4
+home_grid,"2572000,1174000",Car driver,Walk,4
+home_grid,"2572000,1174000",Car passenger,Car passenger,28
+home_grid,"2572000,1174000",Car passenger,Public Transport,1
+home_grid,"2572000,1174000",Public Transport,Car passenger,1
+home_grid,"2572000,1174000",Public Transport,Public Transport,32
+home_grid,"2572000,1174000",Walk,Car passenger,1
+home_grid,"2572000,1174000",Walk,Walk,39
+home_grid,"2572000,1176000",Bike,Bike,15
+home_grid,"2572000,1176000",Car driver,Car driver,220
+home_grid,"2572000,1176000",Car driver,Car passenger,5
+home_grid,"2572000,1176000",Car driver,Public Transport,4
+home_grid,"2572000,1176000",Car driver,Walk,3
+home_grid,"2572000,1176000",Car passenger,Car passenger,29
+home_grid,"2572000,1176000",Car passenger,Public Transport,4
+home_grid,"2572000,1176000",Public Transport,Car passenger,2
+home_grid,"2572000,1176000",Public Transport,Public Transport,23
+home_grid,"2572000,1176000",Public Transport,Walk,1
+home_grid,"2572000,1176000",Walk,Car passenger,1
+home_grid,"2572000,1176000",Walk,Walk,56
+home_grid,"2572000,1178000",Bike,Bike,27
+home_grid,"2572000,1178000",Car driver,Car driver,309
+home_grid,"2572000,1178000",Car driver,Public Transport,1
+home_grid,"2572000,1178000",Car driver,Walk,1
+home_grid,"2572000,1178000",Car passenger,Car passenger,51
+home_grid,"2572000,1178000",Car passenger,Public Transport,1
+home_grid,"2572000,1178000",Car passenger,Walk,1
+home_grid,"2572000,1178000",Public Transport,Car passenger,4
+home_grid,"2572000,1178000",Public Transport,Public Transport,59
+home_grid,"2572000,1178000",Walk,Car passenger,1
+home_grid,"2572000,1178000",Walk,Walk,147
+home_grid,"2572000,1180000",Bike,Bike,18
+home_grid,"2572000,1180000",Car driver,Car driver,306
+home_grid,"2572000,1180000",Car driver,Car passenger,14
+home_grid,"2572000,1180000",Car driver,Public Transport,10
+home_grid,"2572000,1180000",Car driver,Walk,3
+home_grid,"2572000,1180000",Car passenger,Car driver,1
+home_grid,"2572000,1180000",Car passenger,Car passenger,72
+home_grid,"2572000,1180000",Car passenger,Public Transport,3
+home_grid,"2572000,1180000",Car passenger,Walk,4
+home_grid,"2572000,1180000",Public Transport,Car driver,1
+home_grid,"2572000,1180000",Public Transport,Car passenger,3
+home_grid,"2572000,1180000",Public Transport,Public Transport,71
+home_grid,"2572000,1180000",Walk,Bike,2
+home_grid,"2572000,1180000",Walk,Car passenger,2
+home_grid,"2572000,1180000",Walk,Public Transport,1
+home_grid,"2572000,1180000",Walk,Walk,149
+home_grid,"2572000,1182000",Car driver,Car driver,18
+home_grid,"2572000,1182000",Car passenger,Car passenger,8
+home_grid,"2572000,1182000",Public Transport,Public Transport,15
+home_grid,"2572000,1182000",Walk,Walk,22
+home_grid,"2572000,1184000",Bike,Bike,10
+home_grid,"2572000,1184000",Car driver,Car driver,185
+home_grid,"2572000,1184000",Car driver,Car passenger,7
+home_grid,"2572000,1184000",Car driver,Public Transport,5
+home_grid,"2572000,1184000",Car driver,Walk,7
+home_grid,"2572000,1184000",Car passenger,Bike,1
+home_grid,"2572000,1184000",Car passenger,Car passenger,54
+home_grid,"2572000,1184000",Public Transport,Bike,1
+home_grid,"2572000,1184000",Public Transport,Public Transport,32
+home_grid,"2572000,1184000",Walk,Walk,36
+home_grid,"2572000,1186000",Bike,Bike,5
+home_grid,"2572000,1186000",Car driver,Car driver,62
+home_grid,"2572000,1186000",Car passenger,Car passenger,16
+home_grid,"2572000,1186000",Car passenger,Walk,1
+home_grid,"2572000,1186000",Public Transport,Car passenger,1
+home_grid,"2572000,1186000",Public Transport,Public Transport,21
+home_grid,"2572000,1186000",Walk,Walk,17
+home_grid,"2572000,1188000",Bike,Bike,6
+home_grid,"2572000,1188000",Car driver,Bike,4
+home_grid,"2572000,1188000",Car driver,Car driver,52
+home_grid,"2572000,1188000",Car passenger,Car passenger,13
+home_grid,"2572000,1188000",Car passenger,Public Transport,1
+home_grid,"2572000,1188000",Public Transport,Car passenger,1
+home_grid,"2572000,1188000",Public Transport,Public Transport,7
+home_grid,"2572000,1188000",Walk,Walk,21
+home_grid,"2572000,1190000",Bike,Bike,2
+home_grid,"2572000,1190000",Car driver,Car driver,69
+home_grid,"2572000,1190000",Car passenger,Car passenger,4
+home_grid,"2572000,1190000",Car passenger,Public Transport,1
+home_grid,"2572000,1190000",Public Transport,Public Transport,10
+home_grid,"2572000,1190000",Walk,Walk,6
+home_grid,"2572000,1192000",Bike,Bike,2
+home_grid,"2572000,1192000",Car driver,Car driver,115
+home_grid,"2572000,1192000",Car driver,Car passenger,1
+home_grid,"2572000,1192000",Car driver,Public Transport,1
+home_grid,"2572000,1192000",Car passenger,Car passenger,11
+home_grid,"2572000,1192000",Car passenger,Walk,1
+home_grid,"2572000,1192000",Public Transport,Public Transport,8
+home_grid,"2572000,1192000",Walk,Walk,14
+home_grid,"2572000,1194000",Bike,Bike,2
+home_grid,"2572000,1194000",Car driver,Car driver,24
+home_grid,"2572000,1194000",Car passenger,Car passenger,5
+home_grid,"2572000,1194000",Public Transport,Public Transport,1
+home_grid,"2572000,1194000",Walk,Walk,4
+home_grid,"2572000,1196000",Car driver,Car driver,14
+home_grid,"2572000,1196000",Walk,Walk,4
+home_grid,"2572000,1198000",Bike,Bike,2
+home_grid,"2572000,1198000",Car driver,Car driver,88
+home_grid,"2572000,1198000",Car driver,Car passenger,2
+home_grid,"2572000,1198000",Car passenger,Car passenger,23
+home_grid,"2572000,1198000",Public Transport,Public Transport,5
+home_grid,"2572000,1198000",Walk,Car passenger,1
+home_grid,"2572000,1198000",Walk,Walk,17
+home_grid,"2572000,1200000",Car driver,Bike,2
+home_grid,"2572000,1200000",Car driver,Car driver,89
+home_grid,"2572000,1200000",Car passenger,Car driver,1
+home_grid,"2572000,1200000",Car passenger,Car passenger,24
+home_grid,"2572000,1200000",Car passenger,Walk,1
+home_grid,"2572000,1200000",Public Transport,Public Transport,2
+home_grid,"2572000,1200000",Walk,Car passenger,1
+home_grid,"2572000,1200000",Walk,Walk,12
+home_grid,"2572000,1202000",Car driver,Car driver,18
+home_grid,"2574000,1156000",Bike,Bike,2
+home_grid,"2574000,1156000",Car driver,Car driver,77
+home_grid,"2574000,1156000",Car driver,Car passenger,1
+home_grid,"2574000,1156000",Car driver,Public Transport,2
+home_grid,"2574000,1156000",Car passenger,Car passenger,17
+home_grid,"2574000,1156000",Public Transport,Bike,1
+home_grid,"2574000,1156000",Public Transport,Public Transport,16
+home_grid,"2574000,1156000",Walk,Bike,1
+home_grid,"2574000,1156000",Walk,Car passenger,1
+home_grid,"2574000,1156000",Walk,Public Transport,1
+home_grid,"2574000,1156000",Walk,Walk,18
+home_grid,"2574000,1160000",Bike,Bike,12
+home_grid,"2574000,1160000",Car driver,Bike,3
+home_grid,"2574000,1160000",Car driver,Car driver,268
+home_grid,"2574000,1160000",Car driver,Car passenger,4
+home_grid,"2574000,1160000",Car driver,Public Transport,4
+home_grid,"2574000,1160000",Car passenger,Car passenger,41
+home_grid,"2574000,1160000",Car passenger,Public Transport,2
+home_grid,"2574000,1160000",Public Transport,Car passenger,1
+home_grid,"2574000,1160000",Public Transport,Public Transport,60
+home_grid,"2574000,1160000",Walk,Public Transport,1
+home_grid,"2574000,1160000",Walk,Walk,144
+home_grid,"2574000,1162000",Bike,Bike,8
+home_grid,"2574000,1162000",Bike,Car passenger,1
+home_grid,"2574000,1162000",Bike,Walk,1
+home_grid,"2574000,1162000",Car driver,Car driver,150
+home_grid,"2574000,1162000",Car driver,Car passenger,1
+home_grid,"2574000,1162000",Car driver,Public Transport,3
+home_grid,"2574000,1162000",Car passenger,Car passenger,25
+home_grid,"2574000,1162000",Public Transport,Public Transport,43
+home_grid,"2574000,1162000",Walk,Car passenger,1
+home_grid,"2574000,1162000",Walk,Walk,33
+home_grid,"2574000,1164000",Car driver,Bike,2
+home_grid,"2574000,1164000",Car driver,Car driver,56
+home_grid,"2574000,1164000",Car passenger,Car passenger,11
+home_grid,"2574000,1164000",Public Transport,Car passenger,1
+home_grid,"2574000,1164000",Public Transport,Public Transport,7
+home_grid,"2574000,1164000",Public Transport,Walk,1
+home_grid,"2574000,1164000",Walk,Car passenger,1
+home_grid,"2574000,1164000",Walk,Walk,17
+home_grid,"2574000,1166000",Bike,Bike,8
+home_grid,"2574000,1166000",Car driver,Car driver,126
+home_grid,"2574000,1166000",Car driver,Public Transport,3
+home_grid,"2574000,1166000",Car driver,Walk,1
+home_grid,"2574000,1166000",Car passenger,Bike,2
+home_grid,"2574000,1166000",Car passenger,Car passenger,32
+home_grid,"2574000,1166000",Public Transport,Car passenger,1
+home_grid,"2574000,1166000",Public Transport,Public Transport,49
+home_grid,"2574000,1166000",Walk,Walk,46
+home_grid,"2574000,1168000",Car driver,Car driver,115
+home_grid,"2574000,1168000",Car driver,Car passenger,2
+home_grid,"2574000,1168000",Car driver,Public Transport,5
+home_grid,"2574000,1168000",Car passenger,Car passenger,27
+home_grid,"2574000,1168000",Car passenger,Public Transport,1
+home_grid,"2574000,1168000",Public Transport,Car passenger,1
+home_grid,"2574000,1168000",Public Transport,Public Transport,25
+home_grid,"2574000,1168000",Walk,Walk,41
+home_grid,"2574000,1170000",Bike,Bike,4
+home_grid,"2574000,1170000",Car driver,Car driver,85
+home_grid,"2574000,1170000",Car driver,Public Transport,3
+home_grid,"2574000,1170000",Car driver,Walk,1
+home_grid,"2574000,1170000",Car passenger,Car passenger,15
+home_grid,"2574000,1170000",Car passenger,Public Transport,2
+home_grid,"2574000,1170000",Car passenger,Walk,1
+home_grid,"2574000,1170000",Public Transport,Public Transport,9
+home_grid,"2574000,1170000",Public Transport,Walk,1
+home_grid,"2574000,1170000",Walk,Public Transport,1
+home_grid,"2574000,1170000",Walk,Walk,17
+home_grid,"2574000,1172000",Bike,Walk,2
+home_grid,"2574000,1172000",Car driver,Car driver,73
+home_grid,"2574000,1172000",Car driver,Car passenger,2
+home_grid,"2574000,1172000",Car driver,Public Transport,4
+home_grid,"2574000,1172000",Car passenger,Car passenger,7
+home_grid,"2574000,1172000",Car passenger,Walk,1
+home_grid,"2574000,1172000",Public Transport,Public Transport,1
+home_grid,"2574000,1172000",Walk,Car passenger,1
+home_grid,"2574000,1172000",Walk,Walk,19
+home_grid,"2574000,1174000",Bike,Bike,14
+home_grid,"2574000,1174000",Car driver,Car driver,186
+home_grid,"2574000,1174000",Car passenger,Car passenger,53
+home_grid,"2574000,1174000",Car passenger,Public Transport,1
+home_grid,"2574000,1174000",Car passenger,Walk,3
+home_grid,"2574000,1174000",Public Transport,Car passenger,1
+home_grid,"2574000,1174000",Public Transport,Public Transport,37
+home_grid,"2574000,1174000",Public Transport,Walk,1
+home_grid,"2574000,1174000",Walk,Car passenger,3
+home_grid,"2574000,1174000",Walk,Walk,64
+home_grid,"2574000,1176000",Bike,Bike,4
+home_grid,"2574000,1176000",Car driver,Car driver,122
+home_grid,"2574000,1176000",Car driver,Car passenger,1
+home_grid,"2574000,1176000",Car driver,Public Transport,4
+home_grid,"2574000,1176000",Car passenger,Car passenger,35
+home_grid,"2574000,1176000",Car passenger,Public Transport,2
+home_grid,"2574000,1176000",Public Transport,Car passenger,1
+home_grid,"2574000,1176000",Public Transport,Public Transport,23
+home_grid,"2574000,1176000",Walk,Car passenger,2
+home_grid,"2574000,1176000",Walk,Walk,53
+home_grid,"2574000,1178000",Bike,Bike,6
+home_grid,"2574000,1178000",Car driver,Car driver,66
+home_grid,"2574000,1178000",Car driver,Car passenger,1
+home_grid,"2574000,1178000",Car driver,Public Transport,1
+home_grid,"2574000,1178000",Car passenger,Car passenger,19
+home_grid,"2574000,1178000",Car passenger,Public Transport,4
+home_grid,"2574000,1178000",Car passenger,Walk,1
+home_grid,"2574000,1178000",Public Transport,Car passenger,2
+home_grid,"2574000,1178000",Public Transport,Public Transport,41
+home_grid,"2574000,1178000",Public Transport,Walk,2
+home_grid,"2574000,1178000",Walk,Car passenger,1
+home_grid,"2574000,1178000",Walk,Walk,19
+home_grid,"2574000,1180000",Bike,Bike,9
+home_grid,"2574000,1180000",Car driver,Car driver,128
+home_grid,"2574000,1180000",Car driver,Car passenger,1
+home_grid,"2574000,1180000",Car driver,Public Transport,4
+home_grid,"2574000,1180000",Car driver,Walk,5
+home_grid,"2574000,1180000",Car passenger,Car passenger,30
+home_grid,"2574000,1180000",Car passenger,Public Transport,1
+home_grid,"2574000,1180000",Car passenger,Walk,2
+home_grid,"2574000,1180000",Public Transport,Car driver,1
+home_grid,"2574000,1180000",Public Transport,Public Transport,29
+home_grid,"2574000,1180000",Walk,Car driver,1
+home_grid,"2574000,1180000",Walk,Public Transport,1
+home_grid,"2574000,1180000",Walk,Walk,51
+home_grid,"2574000,1182000",Bike,Bike,34
+home_grid,"2574000,1182000",Car driver,Bike,4
+home_grid,"2574000,1182000",Car driver,Car driver,723
+home_grid,"2574000,1182000",Car driver,Car passenger,5
+home_grid,"2574000,1182000",Car driver,Public Transport,7
+home_grid,"2574000,1182000",Car passenger,Car driver,2
+home_grid,"2574000,1182000",Car passenger,Car passenger,163
+home_grid,"2574000,1182000",Car passenger,Public Transport,6
+home_grid,"2574000,1182000",Car passenger,Walk,3
+home_grid,"2574000,1182000",Public Transport,Car driver,1
+home_grid,"2574000,1182000",Public Transport,Car passenger,5
+home_grid,"2574000,1182000",Public Transport,Public Transport,252
+home_grid,"2574000,1182000",Public Transport,Walk,6
+home_grid,"2574000,1182000",Walk,Car driver,2
+home_grid,"2574000,1182000",Walk,Car passenger,11
+home_grid,"2574000,1182000",Walk,Public Transport,1
+home_grid,"2574000,1182000",Walk,Walk,377
+home_grid,"2574000,1184000",Bike,Bike,51
+home_grid,"2574000,1184000",Car driver,Car driver,694
+home_grid,"2574000,1184000",Car driver,Car passenger,11
+home_grid,"2574000,1184000",Car driver,Public Transport,12
+home_grid,"2574000,1184000",Car driver,Walk,6
+home_grid,"2574000,1184000",Car passenger,Car driver,2
+home_grid,"2574000,1184000",Car passenger,Car passenger,177
+home_grid,"2574000,1184000",Car passenger,Public Transport,6
+home_grid,"2574000,1184000",Car passenger,Walk,8
+home_grid,"2574000,1184000",Public Transport,Car driver,2
+home_grid,"2574000,1184000",Public Transport,Car passenger,6
+home_grid,"2574000,1184000",Public Transport,Public Transport,257
+home_grid,"2574000,1184000",Public Transport,Walk,3
+home_grid,"2574000,1184000",Walk,Car passenger,6
+home_grid,"2574000,1184000",Walk,Public Transport,2
+home_grid,"2574000,1184000",Walk,Walk,443
+home_grid,"2574000,1186000",Bike,Bike,14
+home_grid,"2574000,1186000",Car driver,Bike,2
+home_grid,"2574000,1186000",Car driver,Car driver,261
+home_grid,"2574000,1186000",Car driver,Car passenger,5
+home_grid,"2574000,1186000",Car driver,Public Transport,5
+home_grid,"2574000,1186000",Car driver,Walk,3
+home_grid,"2574000,1186000",Car passenger,Car passenger,41
+home_grid,"2574000,1186000",Car passenger,Public Transport,1
+home_grid,"2574000,1186000",Car passenger,Walk,3
+home_grid,"2574000,1186000",Public Transport,Car passenger,1
+home_grid,"2574000,1186000",Public Transport,Public Transport,27
+home_grid,"2574000,1186000",Walk,Public Transport,1
+home_grid,"2574000,1186000",Walk,Walk,68
+home_grid,"2574000,1188000",Bike,Bike,8
+home_grid,"2574000,1188000",Car driver,Car driver,159
+home_grid,"2574000,1188000",Car passenger,Car passenger,37
+home_grid,"2574000,1188000",Car passenger,Public Transport,4
+home_grid,"2574000,1188000",Public Transport,Car passenger,2
+home_grid,"2574000,1188000",Public Transport,Public Transport,36
+home_grid,"2574000,1188000",Walk,Car passenger,2
+home_grid,"2574000,1188000",Walk,Walk,33
+home_grid,"2574000,1190000",Bike,Bike,12
+home_grid,"2574000,1190000",Car driver,Car driver,188
+home_grid,"2574000,1190000",Car driver,Car passenger,4
+home_grid,"2574000,1190000",Car driver,Public Transport,6
+home_grid,"2574000,1190000",Car driver,Walk,3
+home_grid,"2574000,1190000",Car passenger,Car passenger,38
+home_grid,"2574000,1190000",Car passenger,Public Transport,2
+home_grid,"2574000,1190000",Car passenger,Walk,2
+home_grid,"2574000,1190000",Public Transport,Car passenger,2
+home_grid,"2574000,1190000",Public Transport,Public Transport,58
+home_grid,"2574000,1190000",Walk,Car passenger,4
+home_grid,"2574000,1190000",Walk,Public Transport,2
+home_grid,"2574000,1190000",Walk,Walk,116
+home_grid,"2574000,1192000",Bike,Bike,2
+home_grid,"2574000,1192000",Car driver,Car driver,46
+home_grid,"2574000,1192000",Car passenger,Car passenger,16
+home_grid,"2574000,1192000",Car passenger,Public Transport,1
+home_grid,"2574000,1192000",Car passenger,Walk,1
+home_grid,"2574000,1192000",Public Transport,Public Transport,11
+home_grid,"2574000,1192000",Walk,Public Transport,1
+home_grid,"2574000,1192000",Walk,Walk,9
+home_grid,"2574000,1194000",Bike,Bike,8
+home_grid,"2574000,1194000",Car driver,Car driver,186
+home_grid,"2574000,1194000",Car passenger,Car passenger,41
+home_grid,"2574000,1194000",Car passenger,Public Transport,2
+home_grid,"2574000,1194000",Car passenger,Walk,8
+home_grid,"2574000,1194000",Public Transport,Public Transport,38
+home_grid,"2574000,1194000",Walk,Car passenger,5
+home_grid,"2574000,1194000",Walk,Public Transport,2
+home_grid,"2574000,1194000",Walk,Walk,99
+home_grid,"2574000,1196000",Bike,Bike,44
+home_grid,"2574000,1196000",Car driver,Bike,6
+home_grid,"2574000,1196000",Car driver,Car driver,824
+home_grid,"2574000,1196000",Car driver,Car passenger,4
+home_grid,"2574000,1196000",Car driver,Public Transport,5
+home_grid,"2574000,1196000",Car driver,Walk,3
+home_grid,"2574000,1196000",Car passenger,Car driver,2
+home_grid,"2574000,1196000",Car passenger,Car passenger,165
+home_grid,"2574000,1196000",Car passenger,Public Transport,5
+home_grid,"2574000,1196000",Car passenger,Walk,7
+home_grid,"2574000,1196000",Public Transport,Car driver,1
+home_grid,"2574000,1196000",Public Transport,Car passenger,3
+home_grid,"2574000,1196000",Public Transport,Public Transport,166
+home_grid,"2574000,1196000",Public Transport,Walk,1
+home_grid,"2574000,1196000",Walk,Car driver,3
+home_grid,"2574000,1196000",Walk,Car passenger,9
+home_grid,"2574000,1196000",Walk,Public Transport,1
+home_grid,"2574000,1196000",Walk,Walk,501
+home_grid,"2574000,1198000",Car driver,Car driver,21
+home_grid,"2574000,1198000",Car passenger,Car passenger,5
+home_grid,"2574000,1198000",Car passenger,Walk,1
+home_grid,"2574000,1198000",Public Transport,Public Transport,1
+home_grid,"2574000,1198000",Walk,Walk,12
+home_grid,"2574000,1200000",Bike,Bike,38
+home_grid,"2574000,1200000",Car driver,Car driver,426
+home_grid,"2574000,1200000",Car driver,Car passenger,1
+home_grid,"2574000,1200000",Car driver,Public Transport,4
+home_grid,"2574000,1200000",Car driver,Walk,1
+home_grid,"2574000,1200000",Car passenger,Car passenger,104
+home_grid,"2574000,1200000",Car passenger,Walk,2
+home_grid,"2574000,1200000",Public Transport,Public Transport,43
+home_grid,"2574000,1200000",Walk,Car passenger,1
+home_grid,"2574000,1200000",Walk,Walk,187
+home_grid,"2574000,1202000",Car driver,Car driver,2
+home_grid,"2576000,1160000",Car driver,Car driver,4
+home_grid,"2576000,1162000",Car driver,Car driver,103
+home_grid,"2576000,1162000",Car driver,Car passenger,1
+home_grid,"2576000,1162000",Car driver,Walk,2
+home_grid,"2576000,1162000",Car passenger,Car passenger,21
+home_grid,"2576000,1162000",Public Transport,Public Transport,28
+home_grid,"2576000,1162000",Public Transport,Walk,2
+home_grid,"2576000,1162000",Walk,Car passenger,1
+home_grid,"2576000,1162000",Walk,Walk,21
+home_grid,"2576000,1164000",Car driver,Car driver,7
+home_grid,"2576000,1164000",Car passenger,Car passenger,1
+home_grid,"2576000,1164000",Public Transport,Public Transport,1
+home_grid,"2576000,1164000",Walk,Walk,4
+home_grid,"2576000,1168000",Car driver,Car driver,5
+home_grid,"2576000,1168000",Car passenger,Car passenger,6
+home_grid,"2576000,1168000",Car passenger,Walk,1
+home_grid,"2576000,1168000",Public Transport,Public Transport,7
+home_grid,"2576000,1168000",Walk,Walk,3
+home_grid,"2576000,1170000",Bike,Bike,3
+home_grid,"2576000,1170000",Car driver,Car driver,167
+home_grid,"2576000,1170000",Car driver,Car passenger,1
+home_grid,"2576000,1170000",Car driver,Public Transport,2
+home_grid,"2576000,1170000",Car driver,Walk,3
+home_grid,"2576000,1170000",Car passenger,Car passenger,32
+home_grid,"2576000,1170000",Car passenger,Public Transport,1
+home_grid,"2576000,1170000",Car passenger,Walk,2
+home_grid,"2576000,1170000",Public Transport,Public Transport,39
+home_grid,"2576000,1170000",Public Transport,Walk,1
+home_grid,"2576000,1170000",Walk,Car passenger,1
+home_grid,"2576000,1170000",Walk,Public Transport,1
+home_grid,"2576000,1170000",Walk,Walk,74
+home_grid,"2576000,1172000",Car driver,Car driver,121
+home_grid,"2576000,1172000",Car driver,Car passenger,1
+home_grid,"2576000,1172000",Car driver,Public Transport,2
+home_grid,"2576000,1172000",Car passenger,Car passenger,14
+home_grid,"2576000,1172000",Car passenger,Public Transport,1
+home_grid,"2576000,1172000",Car passenger,Walk,1
+home_grid,"2576000,1172000",Public Transport,Car passenger,1
+home_grid,"2576000,1172000",Public Transport,Public Transport,10
+home_grid,"2576000,1172000",Walk,Bike,2
+home_grid,"2576000,1172000",Walk,Walk,17
+home_grid,"2576000,1174000",Bike,Bike,6
+home_grid,"2576000,1174000",Car driver,Car driver,275
+home_grid,"2576000,1174000",Car driver,Car passenger,2
+home_grid,"2576000,1174000",Car driver,Public Transport,3
+home_grid,"2576000,1174000",Car driver,Walk,3
+home_grid,"2576000,1174000",Car passenger,Car driver,1
+home_grid,"2576000,1174000",Car passenger,Car passenger,42
+home_grid,"2576000,1174000",Car passenger,Public Transport,3
+home_grid,"2576000,1174000",Car passenger,Walk,1
+home_grid,"2576000,1174000",Public Transport,Car driver,1
+home_grid,"2576000,1174000",Public Transport,Car passenger,1
+home_grid,"2576000,1174000",Public Transport,Public Transport,37
+home_grid,"2576000,1174000",Public Transport,Walk,1
+home_grid,"2576000,1174000",Walk,Public Transport,1
+home_grid,"2576000,1174000",Walk,Walk,92
+home_grid,"2576000,1176000",Bike,Bike,4
+home_grid,"2576000,1176000",Car driver,Car driver,136
+home_grid,"2576000,1176000",Car driver,Car passenger,1
+home_grid,"2576000,1176000",Car driver,Public Transport,3
+home_grid,"2576000,1176000",Car driver,Walk,2
+home_grid,"2576000,1176000",Car passenger,Car driver,2
+home_grid,"2576000,1176000",Car passenger,Car passenger,27
+home_grid,"2576000,1176000",Public Transport,Public Transport,23
+home_grid,"2576000,1176000",Walk,Car passenger,1
+home_grid,"2576000,1176000",Walk,Walk,50
+home_grid,"2576000,1178000",Bike,Bike,4
+home_grid,"2576000,1178000",Car driver,Car driver,110
+home_grid,"2576000,1178000",Car driver,Car passenger,4
+home_grid,"2576000,1178000",Car driver,Public Transport,1
+home_grid,"2576000,1178000",Car driver,Walk,1
+home_grid,"2576000,1178000",Car passenger,Car passenger,29
+home_grid,"2576000,1178000",Car passenger,Public Transport,1
+home_grid,"2576000,1178000",Car passenger,Walk,1
+home_grid,"2576000,1178000",Public Transport,Car passenger,1
+home_grid,"2576000,1178000",Public Transport,Public Transport,41
+home_grid,"2576000,1178000",Public Transport,Walk,1
+home_grid,"2576000,1178000",Walk,Car passenger,2
+home_grid,"2576000,1178000",Walk,Walk,61
+home_grid,"2576000,1180000",Bike,Bike,35
+home_grid,"2576000,1180000",Car driver,Car driver,279
+home_grid,"2576000,1180000",Car driver,Car passenger,6
+home_grid,"2576000,1180000",Car driver,Public Transport,9
+home_grid,"2576000,1180000",Car driver,Walk,6
+home_grid,"2576000,1180000",Car passenger,Car driver,1
+home_grid,"2576000,1180000",Car passenger,Car passenger,54
+home_grid,"2576000,1180000",Car passenger,Public Transport,1
+home_grid,"2576000,1180000",Car passenger,Walk,4
+home_grid,"2576000,1180000",Public Transport,Car driver,1
+home_grid,"2576000,1180000",Public Transport,Car passenger,1
+home_grid,"2576000,1180000",Public Transport,Public Transport,133
+home_grid,"2576000,1180000",Walk,Car passenger,1
+home_grid,"2576000,1180000",Walk,Public Transport,1
+home_grid,"2576000,1180000",Walk,Walk,210
+home_grid,"2576000,1182000",Bike,Bike,229
+home_grid,"2576000,1182000",Bike,Walk,4
+home_grid,"2576000,1182000",Car driver,Bike,3
+home_grid,"2576000,1182000",Car driver,Car driver,1397
+home_grid,"2576000,1182000",Car driver,Car passenger,17
+home_grid,"2576000,1182000",Car driver,Public Transport,40
+home_grid,"2576000,1182000",Car driver,Walk,13
+home_grid,"2576000,1182000",Car passenger,Bike,4
+home_grid,"2576000,1182000",Car passenger,Car driver,2
+home_grid,"2576000,1182000",Car passenger,Car passenger,560
+home_grid,"2576000,1182000",Car passenger,Public Transport,26
+home_grid,"2576000,1182000",Car passenger,Walk,20
+home_grid,"2576000,1182000",Public Transport,Car driver,5
+home_grid,"2576000,1182000",Public Transport,Car passenger,21
+home_grid,"2576000,1182000",Public Transport,Public Transport,1370
+home_grid,"2576000,1182000",Public Transport,Walk,10
+home_grid,"2576000,1182000",Walk,Bike,6
+home_grid,"2576000,1182000",Walk,Car driver,1
+home_grid,"2576000,1182000",Walk,Car passenger,19
+home_grid,"2576000,1182000",Walk,Public Transport,17
+home_grid,"2576000,1182000",Walk,Walk,1990
+home_grid,"2576000,1184000",Bike,Bike,138
+home_grid,"2576000,1184000",Bike,Walk,2
+home_grid,"2576000,1184000",Car driver,Car driver,1035
+home_grid,"2576000,1184000",Car driver,Car passenger,16
+home_grid,"2576000,1184000",Car driver,Public Transport,21
+home_grid,"2576000,1184000",Car driver,Walk,11
+home_grid,"2576000,1184000",Car passenger,Bike,1
+home_grid,"2576000,1184000",Car passenger,Car driver,3
+home_grid,"2576000,1184000",Car passenger,Car passenger,344
+home_grid,"2576000,1184000",Car passenger,Public Transport,18
+home_grid,"2576000,1184000",Car passenger,Walk,14
+home_grid,"2576000,1184000",Public Transport,Car driver,7
+home_grid,"2576000,1184000",Public Transport,Car passenger,10
+home_grid,"2576000,1184000",Public Transport,Public Transport,663
+home_grid,"2576000,1184000",Public Transport,Walk,11
+home_grid,"2576000,1184000",Walk,Bike,5
+home_grid,"2576000,1184000",Walk,Car driver,4
+home_grid,"2576000,1184000",Walk,Car passenger,13
+home_grid,"2576000,1184000",Walk,Public Transport,7
+home_grid,"2576000,1184000",Walk,Walk,1170
+home_grid,"2576000,1186000",Bike,Bike,7
+home_grid,"2576000,1186000",Car driver,Car driver,66
+home_grid,"2576000,1186000",Car passenger,Car passenger,16
+home_grid,"2576000,1186000",Public Transport,Public Transport,25
+home_grid,"2576000,1186000",Walk,Public Transport,1
+home_grid,"2576000,1186000",Walk,Walk,23
+home_grid,"2576000,1188000",Bike,Bike,6
+home_grid,"2576000,1188000",Car driver,Car driver,100
+home_grid,"2576000,1188000",Car passenger,Car passenger,35
+home_grid,"2576000,1188000",Car passenger,Public Transport,1
+home_grid,"2576000,1188000",Car passenger,Walk,1
+home_grid,"2576000,1188000",Public Transport,Car passenger,1
+home_grid,"2576000,1188000",Public Transport,Public Transport,18
+home_grid,"2576000,1188000",Walk,Car passenger,1
+home_grid,"2576000,1188000",Walk,Public Transport,1
+home_grid,"2576000,1188000",Walk,Walk,49
+home_grid,"2576000,1190000",Bike,Bike,27
+home_grid,"2576000,1190000",Car driver,Car driver,561
+home_grid,"2576000,1190000",Car driver,Car passenger,14
+home_grid,"2576000,1190000",Car driver,Public Transport,13
+home_grid,"2576000,1190000",Car driver,Walk,6
+home_grid,"2576000,1190000",Car passenger,Bike,2
+home_grid,"2576000,1190000",Car passenger,Car driver,3
+home_grid,"2576000,1190000",Car passenger,Car passenger,101
+home_grid,"2576000,1190000",Car passenger,Public Transport,3
+home_grid,"2576000,1190000",Car passenger,Walk,4
+home_grid,"2576000,1190000",Public Transport,Car driver,2
+home_grid,"2576000,1190000",Public Transport,Car passenger,2
+home_grid,"2576000,1190000",Public Transport,Public Transport,73
+home_grid,"2576000,1190000",Public Transport,Walk,2
+home_grid,"2576000,1190000",Walk,Car driver,3
+home_grid,"2576000,1190000",Walk,Car passenger,3
+home_grid,"2576000,1190000",Walk,Walk,285
+home_grid,"2576000,1192000",Bike,Bike,4
+home_grid,"2576000,1192000",Car driver,Car driver,31
+home_grid,"2576000,1192000",Car passenger,Car passenger,5
+home_grid,"2576000,1192000",Public Transport,Public Transport,4
+home_grid,"2576000,1192000",Walk,Walk,8
+home_grid,"2576000,1194000",Bike,Bike,15
+home_grid,"2576000,1194000",Car driver,Car driver,167
+home_grid,"2576000,1194000",Car driver,Car passenger,1
+home_grid,"2576000,1194000",Car driver,Public Transport,1
+home_grid,"2576000,1194000",Car passenger,Car passenger,44
+home_grid,"2576000,1194000",Car passenger,Walk,2
+home_grid,"2576000,1194000",Public Transport,Car passenger,3
+home_grid,"2576000,1194000",Public Transport,Public Transport,50
+home_grid,"2576000,1194000",Walk,Walk,100
+home_grid,"2576000,1196000",Bike,Bike,26
+home_grid,"2576000,1196000",Bike,Walk,3
+home_grid,"2576000,1196000",Car driver,Car driver,354
+home_grid,"2576000,1196000",Car driver,Car passenger,6
+home_grid,"2576000,1196000",Car driver,Public Transport,4
+home_grid,"2576000,1196000",Car driver,Walk,2
+home_grid,"2576000,1196000",Car passenger,Car passenger,69
+home_grid,"2576000,1196000",Car passenger,Public Transport,4
+home_grid,"2576000,1196000",Car passenger,Walk,6
+home_grid,"2576000,1196000",Public Transport,Car passenger,3
+home_grid,"2576000,1196000",Public Transport,Public Transport,19
+home_grid,"2576000,1196000",Public Transport,Walk,2
+home_grid,"2576000,1196000",Walk,Car passenger,2
+home_grid,"2576000,1196000",Walk,Walk,194
+home_grid,"2576000,1198000",Bike,Bike,16
+home_grid,"2576000,1198000",Car driver,Car driver,151
+home_grid,"2576000,1198000",Car passenger,Car driver,4
+home_grid,"2576000,1198000",Car passenger,Car passenger,29
+home_grid,"2576000,1198000",Car passenger,Walk,1
+home_grid,"2576000,1198000",Public Transport,Public Transport,32
+home_grid,"2576000,1198000",Public Transport,Walk,1
+home_grid,"2576000,1198000",Walk,Walk,63
+home_grid,"2576000,1200000",Car driver,Car driver,15
+home_grid,"2576000,1200000",Car passenger,Car passenger,11
+home_grid,"2576000,1200000",Public Transport,Public Transport,1
+home_grid,"2576000,1200000",Walk,Walk,14
+home_grid,"2576000,1202000",Car driver,Car driver,5
+home_grid,"2578000,1162000",Bike,Bike,12
+home_grid,"2578000,1162000",Car driver,Bike,2
+home_grid,"2578000,1162000",Car driver,Car driver,300
+home_grid,"2578000,1162000",Car driver,Car passenger,5
+home_grid,"2578000,1162000",Car driver,Public Transport,6
+home_grid,"2578000,1162000",Car driver,Walk,3
+home_grid,"2578000,1162000",Car passenger,Car driver,2
+home_grid,"2578000,1162000",Car passenger,Car passenger,33
+home_grid,"2578000,1162000",Car passenger,Public Transport,2
+home_grid,"2578000,1162000",Car passenger,Walk,2
+home_grid,"2578000,1162000",Public Transport,Car driver,3
+home_grid,"2578000,1162000",Public Transport,Car passenger,3
+home_grid,"2578000,1162000",Public Transport,Public Transport,45
+home_grid,"2578000,1162000",Public Transport,Walk,2
+home_grid,"2578000,1162000",Walk,Car passenger,3
+home_grid,"2578000,1162000",Walk,Walk,145
+home_grid,"2578000,1164000",Bike,Bike,8
+home_grid,"2578000,1164000",Car driver,Car driver,83
+home_grid,"2578000,1164000",Car driver,Car passenger,1
+home_grid,"2578000,1164000",Car driver,Public Transport,2
+home_grid,"2578000,1164000",Car driver,Walk,1
+home_grid,"2578000,1164000",Car passenger,Car passenger,23
+home_grid,"2578000,1164000",Car passenger,Public Transport,2
+home_grid,"2578000,1164000",Public Transport,Car passenger,2
+home_grid,"2578000,1164000",Public Transport,Public Transport,18
+home_grid,"2578000,1164000",Public Transport,Walk,1
+home_grid,"2578000,1164000",Walk,Car passenger,1
+home_grid,"2578000,1164000",Walk,Walk,13
+home_grid,"2578000,1170000",Car driver,Car driver,10
+home_grid,"2578000,1170000",Walk,Walk,6
+home_grid,"2578000,1172000",Bike,Bike,7
+home_grid,"2578000,1172000",Car driver,Car driver,34
+home_grid,"2578000,1172000",Car passenger,Car passenger,7
+home_grid,"2578000,1172000",Car passenger,Walk,2
+home_grid,"2578000,1172000",Public Transport,Public Transport,7
+home_grid,"2578000,1172000",Walk,Public Transport,2
+home_grid,"2578000,1172000",Walk,Walk,5
+home_grid,"2578000,1174000",Car driver,Car driver,33
+home_grid,"2578000,1174000",Car passenger,Car passenger,3
+home_grid,"2578000,1174000",Public Transport,Public Transport,4
+home_grid,"2578000,1174000",Walk,Walk,9
+home_grid,"2578000,1176000",Bike,Bike,12
+home_grid,"2578000,1176000",Car driver,Car driver,260
+home_grid,"2578000,1176000",Car driver,Car passenger,2
+home_grid,"2578000,1176000",Car driver,Public Transport,4
+home_grid,"2578000,1176000",Car driver,Walk,1
+home_grid,"2578000,1176000",Car passenger,Car passenger,51
+home_grid,"2578000,1176000",Car passenger,Public Transport,1
+home_grid,"2578000,1176000",Car passenger,Walk,1
+home_grid,"2578000,1176000",Public Transport,Car passenger,2
+home_grid,"2578000,1176000",Public Transport,Public Transport,59
+home_grid,"2578000,1176000",Walk,Walk,66
+home_grid,"2578000,1178000",Car driver,Car driver,78
+home_grid,"2578000,1178000",Car passenger,Car passenger,13
+home_grid,"2578000,1178000",Public Transport,Car passenger,1
+home_grid,"2578000,1178000",Public Transport,Public Transport,15
+home_grid,"2578000,1178000",Public Transport,Walk,1
+home_grid,"2578000,1178000",Walk,Car passenger,2
+home_grid,"2578000,1178000",Walk,Walk,3
+home_grid,"2578000,1180000",Bike,Bike,76
+home_grid,"2578000,1180000",Bike,Walk,2
+home_grid,"2578000,1180000",Car driver,Car driver,792
+home_grid,"2578000,1180000",Car driver,Car passenger,11
+home_grid,"2578000,1180000",Car driver,Public Transport,18
+home_grid,"2578000,1180000",Car driver,Walk,10
+home_grid,"2578000,1180000",Car passenger,Car driver,6
+home_grid,"2578000,1180000",Car passenger,Car passenger,202
+home_grid,"2578000,1180000",Car passenger,Public Transport,16
+home_grid,"2578000,1180000",Car passenger,Walk,8
+home_grid,"2578000,1180000",Public Transport,Car driver,4
+home_grid,"2578000,1180000",Public Transport,Car passenger,4
+home_grid,"2578000,1180000",Public Transport,Public Transport,487
+home_grid,"2578000,1180000",Public Transport,Walk,7
+home_grid,"2578000,1180000",Walk,Car driver,6
+home_grid,"2578000,1180000",Walk,Car passenger,12
+home_grid,"2578000,1180000",Walk,Public Transport,4
+home_grid,"2578000,1180000",Walk,Walk,696
+home_grid,"2578000,1182000",Bike,Bike,85
+home_grid,"2578000,1182000",Bike,Public Transport,1
+home_grid,"2578000,1182000",Bike,Walk,1
+home_grid,"2578000,1182000",Car driver,Car driver,654
+home_grid,"2578000,1182000",Car driver,Car passenger,17
+home_grid,"2578000,1182000",Car driver,Public Transport,19
+home_grid,"2578000,1182000",Car driver,Walk,4
+home_grid,"2578000,1182000",Car passenger,Car driver,3
+home_grid,"2578000,1182000",Car passenger,Car passenger,250
+home_grid,"2578000,1182000",Car passenger,Public Transport,20
+home_grid,"2578000,1182000",Public Transport,Car driver,6
+home_grid,"2578000,1182000",Public Transport,Car passenger,17
+home_grid,"2578000,1182000",Public Transport,Public Transport,889
+home_grid,"2578000,1182000",Public Transport,Walk,6
+home_grid,"2578000,1182000",Walk,Bike,4
+home_grid,"2578000,1182000",Walk,Car driver,2
+home_grid,"2578000,1182000",Walk,Car passenger,13
+home_grid,"2578000,1182000",Walk,Public Transport,5
+home_grid,"2578000,1182000",Walk,Walk,1316
+home_grid,"2578000,1184000",Bike,Bike,107
+home_grid,"2578000,1184000",Car driver,Car driver,884
+home_grid,"2578000,1184000",Car driver,Car passenger,14
+home_grid,"2578000,1184000",Car driver,Public Transport,20
+home_grid,"2578000,1184000",Car driver,Walk,4
+home_grid,"2578000,1184000",Car passenger,Bike,1
+home_grid,"2578000,1184000",Car passenger,Car passenger,342
+home_grid,"2578000,1184000",Car passenger,Public Transport,18
+home_grid,"2578000,1184000",Car passenger,Walk,10
+home_grid,"2578000,1184000",Public Transport,Car passenger,8
+home_grid,"2578000,1184000",Public Transport,Public Transport,821
+home_grid,"2578000,1184000",Public Transport,Walk,9
+home_grid,"2578000,1184000",Walk,Bike,1
+home_grid,"2578000,1184000",Walk,Car passenger,7
+home_grid,"2578000,1184000",Walk,Public Transport,10
+home_grid,"2578000,1184000",Walk,Walk,1171
+home_grid,"2578000,1186000",Car driver,Car driver,9
+home_grid,"2578000,1186000",Car passenger,Car passenger,5
+home_grid,"2578000,1186000",Walk,Walk,2
+home_grid,"2578000,1188000",Car driver,Car driver,25
+home_grid,"2578000,1188000",Car driver,Car passenger,1
+home_grid,"2578000,1188000",Car driver,Public Transport,1
+home_grid,"2578000,1188000",Car passenger,Walk,1
+home_grid,"2578000,1188000",Walk,Car passenger,1
+home_grid,"2578000,1188000",Walk,Walk,5
+home_grid,"2578000,1190000",Bike,Bike,4
+home_grid,"2578000,1190000",Car driver,Car driver,139
+home_grid,"2578000,1190000",Car driver,Car passenger,6
+home_grid,"2578000,1190000",Car driver,Public Transport,3
+home_grid,"2578000,1190000",Car driver,Walk,2
+home_grid,"2578000,1190000",Car passenger,Bike,1
+home_grid,"2578000,1190000",Car passenger,Car passenger,30
+home_grid,"2578000,1190000",Car passenger,Public Transport,1
+home_grid,"2578000,1190000",Car passenger,Walk,1
+home_grid,"2578000,1190000",Public Transport,Public Transport,12
+home_grid,"2578000,1190000",Walk,Bike,2
+home_grid,"2578000,1190000",Walk,Walk,11
+home_grid,"2578000,1192000",Bike,Bike,6
+home_grid,"2578000,1192000",Car driver,Car driver,186
+home_grid,"2578000,1192000",Car driver,Car passenger,4
+home_grid,"2578000,1192000",Car driver,Public Transport,1
+home_grid,"2578000,1192000",Car passenger,Car driver,1
+home_grid,"2578000,1192000",Car passenger,Car passenger,28
+home_grid,"2578000,1192000",Car passenger,Public Transport,1
+home_grid,"2578000,1192000",Public Transport,Car passenger,2
+home_grid,"2578000,1192000",Public Transport,Public Transport,31
+home_grid,"2578000,1192000",Walk,Car driver,1
+home_grid,"2578000,1192000",Walk,Car passenger,1
+home_grid,"2578000,1192000",Walk,Walk,125
+home_grid,"2578000,1194000",Bike,Bike,8
+home_grid,"2578000,1194000",Car driver,Car driver,122
+home_grid,"2578000,1194000",Car passenger,Car passenger,18
+home_grid,"2578000,1194000",Car passenger,Public Transport,1
+home_grid,"2578000,1194000",Car passenger,Walk,2
+home_grid,"2578000,1194000",Public Transport,Car passenger,1
+home_grid,"2578000,1194000",Public Transport,Public Transport,24
+home_grid,"2578000,1194000",Walk,Car passenger,1
+home_grid,"2578000,1194000",Walk,Walk,26
+home_grid,"2578000,1196000",Car driver,Car driver,79
+home_grid,"2578000,1196000",Car passenger,Car passenger,5
+home_grid,"2578000,1196000",Public Transport,Public Transport,1
+home_grid,"2578000,1196000",Walk,Walk,5
+home_grid,"2578000,1198000",Bike,Bike,7
+home_grid,"2578000,1198000",Car driver,Car driver,118
+home_grid,"2578000,1198000",Car passenger,Car passenger,25
+home_grid,"2578000,1198000",Public Transport,Public Transport,12
+home_grid,"2578000,1198000",Walk,Walk,24
+home_grid,"2578000,1200000",Bike,Bike,2
+home_grid,"2578000,1200000",Car driver,Car driver,32
+home_grid,"2578000,1200000",Car passenger,Car passenger,4
+home_grid,"2578000,1200000",Public Transport,Public Transport,4
+home_grid,"2578000,1200000",Walk,Car passenger,1
+home_grid,"2578000,1200000",Walk,Walk,9
+home_grid,"2578000,1202000",Car driver,Car driver,4
+home_grid,"2580000,1162000",Bike,Bike,3
+home_grid,"2580000,1162000",Car driver,Car driver,36
+home_grid,"2580000,1162000",Car passenger,Car passenger,7
+home_grid,"2580000,1162000",Public Transport,Public Transport,4
+home_grid,"2580000,1162000",Walk,Walk,5
+home_grid,"2580000,1166000",Car driver,Car driver,2
+home_grid,"2580000,1166000",Walk,Walk,4
+home_grid,"2580000,1174000",Bike,Bike,4
+home_grid,"2580000,1174000",Car driver,Car driver,35
+home_grid,"2580000,1174000",Car driver,Car passenger,1
+home_grid,"2580000,1174000",Car driver,Public Transport,1
+home_grid,"2580000,1174000",Car passenger,Car driver,1
+home_grid,"2580000,1174000",Car passenger,Car passenger,4
+home_grid,"2580000,1174000",Car passenger,Public Transport,1
+home_grid,"2580000,1174000",Public Transport,Public Transport,3
+home_grid,"2580000,1174000",Walk,Car driver,1
+home_grid,"2580000,1174000",Walk,Walk,4
+home_grid,"2580000,1176000",Bike,Bike,18
+home_grid,"2580000,1176000",Car driver,Car driver,380
+home_grid,"2580000,1176000",Car driver,Car passenger,4
+home_grid,"2580000,1176000",Car driver,Public Transport,8
+home_grid,"2580000,1176000",Car driver,Walk,2
+home_grid,"2580000,1176000",Car passenger,Car driver,1
+home_grid,"2580000,1176000",Car passenger,Car passenger,86
+home_grid,"2580000,1176000",Car passenger,Public Transport,3
+home_grid,"2580000,1176000",Car passenger,Walk,2
+home_grid,"2580000,1176000",Public Transport,Car driver,1
+home_grid,"2580000,1176000",Public Transport,Car passenger,3
+home_grid,"2580000,1176000",Public Transport,Public Transport,67
+home_grid,"2580000,1176000",Public Transport,Walk,1
+home_grid,"2580000,1176000",Walk,Car passenger,1
+home_grid,"2580000,1176000",Walk,Walk,104
+home_grid,"2580000,1178000",Bike,Bike,2
+home_grid,"2580000,1178000",Car driver,Car driver,129
+home_grid,"2580000,1178000",Car driver,Car passenger,1
+home_grid,"2580000,1178000",Car driver,Public Transport,3
+home_grid,"2580000,1178000",Car passenger,Car passenger,29
+home_grid,"2580000,1178000",Car passenger,Public Transport,2
+home_grid,"2580000,1178000",Public Transport,Car passenger,1
+home_grid,"2580000,1178000",Public Transport,Public Transport,21
+home_grid,"2580000,1178000",Public Transport,Walk,1
+home_grid,"2580000,1178000",Walk,Car passenger,1
+home_grid,"2580000,1178000",Walk,Walk,31
+home_grid,"2580000,1180000",Bike,Bike,16
+home_grid,"2580000,1180000",Car driver,Car driver,123
+home_grid,"2580000,1180000",Car driver,Car passenger,1
+home_grid,"2580000,1180000",Car driver,Public Transport,1
+home_grid,"2580000,1180000",Car passenger,Car passenger,28
+home_grid,"2580000,1180000",Car passenger,Public Transport,1
+home_grid,"2580000,1180000",Car passenger,Walk,1
+home_grid,"2580000,1180000",Public Transport,Car passenger,1
+home_grid,"2580000,1180000",Public Transport,Public Transport,21
+home_grid,"2580000,1180000",Public Transport,Walk,1
+home_grid,"2580000,1180000",Walk,Car passenger,1
+home_grid,"2580000,1180000",Walk,Walk,24
+home_grid,"2580000,1182000",Bike,Bike,21
+home_grid,"2580000,1182000",Car driver,Car driver,136
+home_grid,"2580000,1182000",Car driver,Car passenger,3
+home_grid,"2580000,1182000",Car driver,Public Transport,7
+home_grid,"2580000,1182000",Car driver,Walk,2
+home_grid,"2580000,1182000",Car passenger,Car passenger,71
+home_grid,"2580000,1182000",Car passenger,Walk,2
+home_grid,"2580000,1182000",Public Transport,Public Transport,91
+home_grid,"2580000,1182000",Walk,Car passenger,1
+home_grid,"2580000,1182000",Walk,Public Transport,1
+home_grid,"2580000,1182000",Walk,Walk,140
+home_grid,"2580000,1184000",Bike,Bike,6
+home_grid,"2580000,1184000",Car driver,Car driver,160
+home_grid,"2580000,1184000",Car driver,Car passenger,1
+home_grid,"2580000,1184000",Car driver,Public Transport,4
+home_grid,"2580000,1184000",Car driver,Walk,1
+home_grid,"2580000,1184000",Car passenger,Car passenger,59
+home_grid,"2580000,1184000",Car passenger,Public Transport,1
+home_grid,"2580000,1184000",Car passenger,Walk,1
+home_grid,"2580000,1184000",Public Transport,Car passenger,3
+home_grid,"2580000,1184000",Public Transport,Public Transport,132
+home_grid,"2580000,1184000",Walk,Walk,169
+home_grid,"2580000,1186000",Bike,Bike,10
+home_grid,"2580000,1186000",Car driver,Bike,2
+home_grid,"2580000,1186000",Car driver,Car driver,188
+home_grid,"2580000,1186000",Car driver,Car passenger,7
+home_grid,"2580000,1186000",Car driver,Public Transport,6
+home_grid,"2580000,1186000",Car passenger,Car passenger,39
+home_grid,"2580000,1186000",Car passenger,Walk,1
+home_grid,"2580000,1186000",Public Transport,Car passenger,2
+home_grid,"2580000,1186000",Public Transport,Public Transport,19
+home_grid,"2580000,1186000",Public Transport,Walk,1
+home_grid,"2580000,1186000",Walk,Car passenger,3
+home_grid,"2580000,1186000",Walk,Walk,62
+home_grid,"2580000,1188000",Bike,Bike,42
+home_grid,"2580000,1188000",Car driver,Bike,2
+home_grid,"2580000,1188000",Car driver,Car driver,909
+home_grid,"2580000,1188000",Car driver,Car passenger,12
+home_grid,"2580000,1188000",Car driver,Public Transport,14
+home_grid,"2580000,1188000",Car driver,Walk,3
+home_grid,"2580000,1188000",Car passenger,Bike,2
+home_grid,"2580000,1188000",Car passenger,Car driver,9
+home_grid,"2580000,1188000",Car passenger,Car passenger,202
+home_grid,"2580000,1188000",Car passenger,Public Transport,12
+home_grid,"2580000,1188000",Car passenger,Walk,8
+home_grid,"2580000,1188000",Public Transport,Car driver,3
+home_grid,"2580000,1188000",Public Transport,Car passenger,9
+home_grid,"2580000,1188000",Public Transport,Public Transport,276
+home_grid,"2580000,1188000",Public Transport,Walk,2
+home_grid,"2580000,1188000",Walk,Car driver,1
+home_grid,"2580000,1188000",Walk,Car passenger,5
+home_grid,"2580000,1188000",Walk,Public Transport,4
+home_grid,"2580000,1188000",Walk,Walk,568
+home_grid,"2580000,1190000",Bike,Bike,2
+home_grid,"2580000,1190000",Car driver,Car driver,28
+home_grid,"2580000,1190000",Car passenger,Car passenger,8
+home_grid,"2580000,1190000",Public Transport,Car passenger,1
+home_grid,"2580000,1190000",Public Transport,Public Transport,2
+home_grid,"2580000,1190000",Walk,Walk,4
+home_grid,"2580000,1192000",Bike,Bike,16
+home_grid,"2580000,1192000",Car driver,Bike,6
+home_grid,"2580000,1192000",Car driver,Car driver,317
+home_grid,"2580000,1192000",Car driver,Car passenger,7
+home_grid,"2580000,1192000",Car driver,Public Transport,11
+home_grid,"2580000,1192000",Car driver,Walk,6
+home_grid,"2580000,1192000",Car passenger,Car passenger,79
+home_grid,"2580000,1192000",Car passenger,Public Transport,4
+home_grid,"2580000,1192000",Car passenger,Walk,3
+home_grid,"2580000,1192000",Public Transport,Car passenger,2
+home_grid,"2580000,1192000",Public Transport,Public Transport,53
+home_grid,"2580000,1192000",Public Transport,Walk,2
+home_grid,"2580000,1192000",Walk,Car passenger,1
+home_grid,"2580000,1192000",Walk,Public Transport,1
+home_grid,"2580000,1192000",Walk,Walk,108
+home_grid,"2580000,1194000",Bike,Bike,14
+home_grid,"2580000,1194000",Car driver,Bike,2
+home_grid,"2580000,1194000",Car driver,Car driver,185
+home_grid,"2580000,1194000",Car driver,Car passenger,1
+home_grid,"2580000,1194000",Car driver,Public Transport,1
+home_grid,"2580000,1194000",Car driver,Walk,2
+home_grid,"2580000,1194000",Car passenger,Car passenger,24
+home_grid,"2580000,1194000",Public Transport,Car passenger,1
+home_grid,"2580000,1194000",Public Transport,Public Transport,17
+home_grid,"2580000,1194000",Walk,Bike,2
+home_grid,"2580000,1194000",Walk,Walk,25
+home_grid,"2580000,1196000",Car driver,Car driver,37
+home_grid,"2580000,1196000",Car passenger,Car passenger,1
+home_grid,"2580000,1196000",Public Transport,Public Transport,4
+home_grid,"2580000,1196000",Walk,Walk,5
+home_grid,"2580000,1198000",Car driver,Car driver,95
+home_grid,"2580000,1198000",Car passenger,Car passenger,11
+home_grid,"2580000,1198000",Car passenger,Public Transport,2
+home_grid,"2580000,1198000",Car passenger,Walk,1
+home_grid,"2580000,1198000",Public Transport,Public Transport,11
+home_grid,"2580000,1198000",Public Transport,Walk,1
+home_grid,"2580000,1198000",Walk,Car passenger,1
+home_grid,"2580000,1198000",Walk,Walk,17
+home_grid,"2580000,1200000",Bike,Bike,24
+home_grid,"2580000,1200000",Car driver,Car driver,306
+home_grid,"2580000,1200000",Car driver,Car passenger,1
+home_grid,"2580000,1200000",Car driver,Public Transport,1
+home_grid,"2580000,1200000",Car passenger,Car passenger,48
+home_grid,"2580000,1200000",Car passenger,Public Transport,3
+home_grid,"2580000,1200000",Car passenger,Walk,2
+home_grid,"2580000,1200000",Public Transport,Public Transport,33
+home_grid,"2580000,1200000",Walk,Public Transport,1
+home_grid,"2580000,1200000",Walk,Walk,81
+home_grid,"2580000,1202000",Bike,Bike,26
+home_grid,"2580000,1202000",Car driver,Bike,4
+home_grid,"2580000,1202000",Car driver,Car driver,519
+home_grid,"2580000,1202000",Car passenger,Car driver,1
+home_grid,"2580000,1202000",Car passenger,Car passenger,108
+home_grid,"2580000,1202000",Car passenger,Public Transport,1
+home_grid,"2580000,1202000",Car passenger,Walk,3
+home_grid,"2580000,1202000",Public Transport,Car driver,1
+home_grid,"2580000,1202000",Public Transport,Car passenger,1
+home_grid,"2580000,1202000",Public Transport,Public Transport,57
+home_grid,"2580000,1202000",Public Transport,Walk,1
+home_grid,"2580000,1202000",Walk,Car passenger,1
+home_grid,"2580000,1202000",Walk,Public Transport,1
+home_grid,"2580000,1202000",Walk,Walk,341
+home_grid,"2580000,1204000",Car driver,Car driver,9
+home_grid,"2582000,1160000",Car driver,Car driver,6
+home_grid,"2582000,1160000",Car passenger,Car passenger,1
+home_grid,"2582000,1160000",Car passenger,Public Transport,2
+home_grid,"2582000,1160000",Walk,Walk,1
+home_grid,"2582000,1166000",Car driver,Car driver,13
+home_grid,"2582000,1166000",Car passenger,Car passenger,1
+home_grid,"2582000,1166000",Walk,Walk,1
+home_grid,"2582000,1174000",Car driver,Car driver,22
+home_grid,"2582000,1174000",Car passenger,Car passenger,2
+home_grid,"2582000,1174000",Public Transport,Public Transport,3
+home_grid,"2582000,1176000",Bike,Bike,4
+home_grid,"2582000,1176000",Car driver,Car driver,145
+home_grid,"2582000,1176000",Car driver,Car passenger,6
+home_grid,"2582000,1176000",Car driver,Public Transport,10
+home_grid,"2582000,1176000",Car passenger,Car driver,1
+home_grid,"2582000,1176000",Car passenger,Car passenger,25
+home_grid,"2582000,1176000",Car passenger,Public Transport,3
+home_grid,"2582000,1176000",Car passenger,Walk,1
+home_grid,"2582000,1176000",Public Transport,Car driver,1
+home_grid,"2582000,1176000",Public Transport,Public Transport,24
+home_grid,"2582000,1176000",Walk,Car passenger,1
+home_grid,"2582000,1176000",Walk,Walk,36
+home_grid,"2582000,1178000",Bike,Bike,14
+home_grid,"2582000,1178000",Car driver,Car driver,283
+home_grid,"2582000,1178000",Car driver,Car passenger,3
+home_grid,"2582000,1178000",Car driver,Public Transport,6
+home_grid,"2582000,1178000",Car driver,Walk,1
+home_grid,"2582000,1178000",Car passenger,Car driver,1
+home_grid,"2582000,1178000",Car passenger,Car passenger,53
+home_grid,"2582000,1178000",Car passenger,Public Transport,3
+home_grid,"2582000,1178000",Car passenger,Walk,2
+home_grid,"2582000,1178000",Public Transport,Car driver,1
+home_grid,"2582000,1178000",Public Transport,Public Transport,60
+home_grid,"2582000,1178000",Walk,Car passenger,2
+home_grid,"2582000,1178000",Walk,Walk,108
+home_grid,"2582000,1180000",Car driver,Car driver,22
+home_grid,"2582000,1180000",Walk,Walk,5
+home_grid,"2582000,1182000",Bike,Bike,4
+home_grid,"2582000,1182000",Car driver,Car driver,190
+home_grid,"2582000,1182000",Car driver,Public Transport,2
+home_grid,"2582000,1182000",Car driver,Walk,2
+home_grid,"2582000,1182000",Car passenger,Car passenger,48
+home_grid,"2582000,1182000",Car passenger,Public Transport,4
+home_grid,"2582000,1182000",Car passenger,Walk,2
+home_grid,"2582000,1182000",Public Transport,Public Transport,40
+home_grid,"2582000,1182000",Public Transport,Walk,1
+home_grid,"2582000,1182000",Walk,Car passenger,1
+home_grid,"2582000,1182000",Walk,Walk,64
+home_grid,"2582000,1184000",Bike,Bike,17
+home_grid,"2582000,1184000",Car driver,Car driver,383
+home_grid,"2582000,1184000",Car driver,Car passenger,9
+home_grid,"2582000,1184000",Car driver,Public Transport,10
+home_grid,"2582000,1184000",Car driver,Walk,4
+home_grid,"2582000,1184000",Car passenger,Car passenger,97
+home_grid,"2582000,1184000",Car passenger,Public Transport,6
+home_grid,"2582000,1184000",Car passenger,Walk,6
+home_grid,"2582000,1184000",Public Transport,Car driver,1
+home_grid,"2582000,1184000",Public Transport,Car passenger,1
+home_grid,"2582000,1184000",Public Transport,Public Transport,94
+home_grid,"2582000,1184000",Public Transport,Walk,1
+home_grid,"2582000,1184000",Walk,Car driver,3
+home_grid,"2582000,1184000",Walk,Car passenger,4
+home_grid,"2582000,1184000",Walk,Walk,188
+home_grid,"2582000,1186000",Bike,Bike,2
+home_grid,"2582000,1186000",Car driver,Car driver,74
+home_grid,"2582000,1186000",Car passenger,Car passenger,19
+home_grid,"2582000,1186000",Public Transport,Public Transport,15
+home_grid,"2582000,1186000",Walk,Walk,19
+home_grid,"2582000,1188000",Bike,Bike,2
+home_grid,"2582000,1188000",Car driver,Bike,2
+home_grid,"2582000,1188000",Car driver,Car driver,65
+home_grid,"2582000,1188000",Car driver,Car passenger,1
+home_grid,"2582000,1188000",Car driver,Public Transport,1
+home_grid,"2582000,1188000",Car passenger,Car passenger,10
+home_grid,"2582000,1188000",Public Transport,Public Transport,5
+home_grid,"2582000,1188000",Walk,Walk,4
+home_grid,"2582000,1190000",Bike,Bike,10
+home_grid,"2582000,1190000",Bike,Car passenger,2
+home_grid,"2582000,1190000",Car driver,Car driver,74
+home_grid,"2582000,1190000",Car driver,Car passenger,1
+home_grid,"2582000,1190000",Car driver,Public Transport,1
+home_grid,"2582000,1190000",Car passenger,Car passenger,16
+home_grid,"2582000,1190000",Public Transport,Public Transport,12
+home_grid,"2582000,1190000",Walk,Walk,14
+home_grid,"2582000,1192000",Bike,Bike,3
+home_grid,"2582000,1192000",Car driver,Car driver,159
+home_grid,"2582000,1192000",Car driver,Car passenger,2
+home_grid,"2582000,1192000",Car driver,Public Transport,3
+home_grid,"2582000,1192000",Car driver,Walk,1
+home_grid,"2582000,1192000",Car passenger,Car passenger,29
+home_grid,"2582000,1192000",Car passenger,Walk,1
+home_grid,"2582000,1192000",Public Transport,Car passenger,1
+home_grid,"2582000,1192000",Public Transport,Public Transport,15
+home_grid,"2582000,1192000",Walk,Public Transport,1
+home_grid,"2582000,1192000",Walk,Walk,64
+home_grid,"2582000,1194000",Bike,Bike,2
+home_grid,"2582000,1194000",Car driver,Car driver,38
+home_grid,"2582000,1194000",Car passenger,Car passenger,4
+home_grid,"2582000,1194000",Car passenger,Public Transport,1
+home_grid,"2582000,1194000",Car passenger,Walk,1
+home_grid,"2582000,1194000",Public Transport,Car passenger,1
+home_grid,"2582000,1194000",Public Transport,Public Transport,8
+home_grid,"2582000,1194000",Walk,Bike,2
+home_grid,"2582000,1194000",Walk,Car passenger,1
+home_grid,"2582000,1194000",Walk,Walk,5
+home_grid,"2582000,1196000",Bike,Bike,2
+home_grid,"2582000,1196000",Car driver,Car driver,52
+home_grid,"2582000,1196000",Car passenger,Car passenger,5
+home_grid,"2582000,1196000",Car passenger,Public Transport,1
+home_grid,"2582000,1196000",Public Transport,Public Transport,3
+home_grid,"2582000,1196000",Walk,Walk,7
+home_grid,"2582000,1198000",Car driver,Car driver,7
+home_grid,"2582000,1198000",Walk,Walk,4
+home_grid,"2582000,1202000",Bike,Bike,20
+home_grid,"2582000,1202000",Bike,Walk,2
+home_grid,"2582000,1202000",Car driver,Car driver,292
+home_grid,"2582000,1202000",Car passenger,Car driver,1
+home_grid,"2582000,1202000",Car passenger,Car passenger,44
+home_grid,"2582000,1202000",Car passenger,Public Transport,4
+home_grid,"2582000,1202000",Car passenger,Walk,3
+home_grid,"2582000,1202000",Public Transport,Car driver,1
+home_grid,"2582000,1202000",Public Transport,Car passenger,1
+home_grid,"2582000,1202000",Public Transport,Public Transport,9
+home_grid,"2582000,1202000",Public Transport,Walk,1
+home_grid,"2582000,1202000",Walk,Car passenger,1
+home_grid,"2582000,1202000",Walk,Public Transport,1
+home_grid,"2582000,1202000",Walk,Walk,71
+home_grid,"2582000,1204000",Bike,Bike,8
+home_grid,"2582000,1204000",Car driver,Car driver,80
+home_grid,"2582000,1204000",Car passenger,Car passenger,33
+home_grid,"2582000,1204000",Public Transport,Public Transport,4
+home_grid,"2582000,1204000",Walk,Walk,14
+home_grid,"2584000,1160000",Car driver,Car driver,53
+home_grid,"2584000,1160000",Car driver,Car passenger,1
+home_grid,"2584000,1160000",Car driver,Public Transport,1
+home_grid,"2584000,1160000",Car passenger,Car passenger,2
+home_grid,"2584000,1174000",Car driver,Bike,2
+home_grid,"2584000,1174000",Car driver,Car driver,124
+home_grid,"2584000,1174000",Car driver,Car passenger,2
+home_grid,"2584000,1174000",Car driver,Public Transport,1
+home_grid,"2584000,1174000",Car driver,Walk,1
+home_grid,"2584000,1174000",Car passenger,Car passenger,19
+home_grid,"2584000,1174000",Car passenger,Walk,2
+home_grid,"2584000,1174000",Public Transport,Public Transport,11
+home_grid,"2584000,1174000",Public Transport,Walk,1
+home_grid,"2584000,1174000",Walk,Car passenger,1
+home_grid,"2584000,1174000",Walk,Walk,39
+home_grid,"2584000,1176000",Car driver,Car driver,78
+home_grid,"2584000,1176000",Car passenger,Car passenger,5
+home_grid,"2584000,1176000",Car passenger,Public Transport,2
+home_grid,"2584000,1176000",Public Transport,Car passenger,1
+home_grid,"2584000,1176000",Public Transport,Public Transport,8
+home_grid,"2584000,1176000",Walk,Walk,12
+home_grid,"2584000,1178000",Bike,Bike,6
+home_grid,"2584000,1178000",Car driver,Bike,2
+home_grid,"2584000,1178000",Car driver,Car driver,133
+home_grid,"2584000,1178000",Car driver,Car passenger,5
+home_grid,"2584000,1178000",Car driver,Public Transport,5
+home_grid,"2584000,1178000",Car driver,Walk,1
+home_grid,"2584000,1178000",Car passenger,Car driver,1
+home_grid,"2584000,1178000",Car passenger,Car passenger,24
+home_grid,"2584000,1178000",Car passenger,Public Transport,1
+home_grid,"2584000,1178000",Public Transport,Car driver,1
+home_grid,"2584000,1178000",Public Transport,Car passenger,1
+home_grid,"2584000,1178000",Public Transport,Public Transport,23
+home_grid,"2584000,1178000",Walk,Car driver,1
+home_grid,"2584000,1178000",Walk,Car passenger,1
+home_grid,"2584000,1178000",Walk,Walk,70
+home_grid,"2584000,1180000",Bike,Bike,2
+home_grid,"2584000,1180000",Car driver,Car driver,45
+home_grid,"2584000,1180000",Car passenger,Car passenger,10
+home_grid,"2584000,1180000",Public Transport,Public Transport,10
+home_grid,"2584000,1180000",Walk,Walk,13
+home_grid,"2584000,1182000",Car driver,Car driver,58
+home_grid,"2584000,1182000",Car driver,Car passenger,3
+home_grid,"2584000,1182000",Car driver,Public Transport,1
+home_grid,"2584000,1182000",Car driver,Walk,1
+home_grid,"2584000,1182000",Car passenger,Car passenger,13
+home_grid,"2584000,1182000",Car passenger,Public Transport,1
+home_grid,"2584000,1182000",Public Transport,Car passenger,1
+home_grid,"2584000,1182000",Public Transport,Public Transport,17
+home_grid,"2584000,1182000",Walk,Walk,9
+home_grid,"2584000,1184000",Bike,Bike,5
+home_grid,"2584000,1184000",Car driver,Bike,4
+home_grid,"2584000,1184000",Car driver,Car driver,73
+home_grid,"2584000,1184000",Car driver,Car passenger,4
+home_grid,"2584000,1184000",Car driver,Public Transport,1
+home_grid,"2584000,1184000",Car passenger,Car passenger,3
+home_grid,"2584000,1184000",Public Transport,Public Transport,6
+home_grid,"2584000,1184000",Walk,Walk,3
+home_grid,"2584000,1186000",Bike,Bike,4
+home_grid,"2584000,1186000",Car driver,Car driver,24
+home_grid,"2584000,1186000",Car passenger,Car passenger,7
+home_grid,"2584000,1186000",Public Transport,Public Transport,14
+home_grid,"2584000,1186000",Walk,Walk,6
+home_grid,"2584000,1188000",Bike,Bike,10
+home_grid,"2584000,1188000",Car driver,Bike,2
+home_grid,"2584000,1188000",Car driver,Car driver,480
+home_grid,"2584000,1188000",Car driver,Car passenger,2
+home_grid,"2584000,1188000",Car driver,Public Transport,4
+home_grid,"2584000,1188000",Car driver,Walk,1
+home_grid,"2584000,1188000",Car passenger,Car driver,3
+home_grid,"2584000,1188000",Car passenger,Car passenger,111
+home_grid,"2584000,1188000",Car passenger,Public Transport,4
+home_grid,"2584000,1188000",Car passenger,Walk,1
+home_grid,"2584000,1188000",Public Transport,Car driver,1
+home_grid,"2584000,1188000",Public Transport,Car passenger,2
+home_grid,"2584000,1188000",Public Transport,Public Transport,96
+home_grid,"2584000,1188000",Public Transport,Walk,1
+home_grid,"2584000,1188000",Walk,Public Transport,1
+home_grid,"2584000,1188000",Walk,Walk,189
+home_grid,"2584000,1190000",Bike,Bike,8
+home_grid,"2584000,1190000",Car driver,Car driver,78
+home_grid,"2584000,1190000",Car driver,Car passenger,1
+home_grid,"2584000,1190000",Car driver,Public Transport,1
+home_grid,"2584000,1190000",Car passenger,Car passenger,24
+home_grid,"2584000,1190000",Car passenger,Walk,1
+home_grid,"2584000,1190000",Public Transport,Public Transport,16
+home_grid,"2584000,1190000",Walk,Walk,30
+home_grid,"2584000,1192000",Bike,Bike,7
+home_grid,"2584000,1192000",Car driver,Car driver,151
+home_grid,"2584000,1192000",Car passenger,Car passenger,21
+home_grid,"2584000,1192000",Car passenger,Public Transport,1
+home_grid,"2584000,1192000",Car passenger,Walk,2
+home_grid,"2584000,1192000",Public Transport,Public Transport,24
+home_grid,"2584000,1192000",Walk,Public Transport,1
+home_grid,"2584000,1192000",Walk,Walk,44
+home_grid,"2584000,1194000",Bike,Bike,6
+home_grid,"2584000,1194000",Car driver,Car driver,219
+home_grid,"2584000,1194000",Car driver,Car passenger,2
+home_grid,"2584000,1194000",Car driver,Public Transport,1
+home_grid,"2584000,1194000",Car driver,Walk,3
+home_grid,"2584000,1194000",Car passenger,Car driver,3
+home_grid,"2584000,1194000",Car passenger,Car passenger,30
+home_grid,"2584000,1194000",Car passenger,Public Transport,1
+home_grid,"2584000,1194000",Car passenger,Walk,2
+home_grid,"2584000,1194000",Public Transport,Car passenger,1
+home_grid,"2584000,1194000",Public Transport,Public Transport,30
+home_grid,"2584000,1194000",Walk,Car passenger,3
+home_grid,"2584000,1194000",Walk,Walk,117
+home_grid,"2586000,1162000",Car driver,Car driver,35
+home_grid,"2586000,1162000",Public Transport,Public Transport,4
+home_grid,"2586000,1162000",Walk,Walk,32
+home_grid,"2586000,1168000",Car driver,Car driver,7
+home_grid,"2586000,1168000",Car passenger,Car passenger,1
+home_grid,"2586000,1168000",Public Transport,Public Transport,1
+home_grid,"2586000,1174000",Bike,Bike,2
+home_grid,"2586000,1174000",Car driver,Car driver,14
+home_grid,"2586000,1174000",Car passenger,Car passenger,3
+home_grid,"2586000,1174000",Public Transport,Public Transport,1
+home_grid,"2586000,1176000",Bike,Bike,6
+home_grid,"2586000,1176000",Car driver,Car driver,205
+home_grid,"2586000,1176000",Car driver,Car passenger,1
+home_grid,"2586000,1176000",Car driver,Public Transport,1
+home_grid,"2586000,1176000",Car passenger,Car passenger,22
+home_grid,"2586000,1176000",Car passenger,Public Transport,1
+home_grid,"2586000,1176000",Public Transport,Car passenger,2
+home_grid,"2586000,1176000",Public Transport,Public Transport,20
+home_grid,"2586000,1176000",Walk,Bike,2
+home_grid,"2586000,1176000",Walk,Walk,31
+home_grid,"2586000,1178000",Bike,Bike,2
+home_grid,"2586000,1178000",Car driver,Car driver,118
+home_grid,"2586000,1178000",Car driver,Public Transport,2
+home_grid,"2586000,1178000",Car passenger,Car passenger,17
+home_grid,"2586000,1178000",Car passenger,Walk,1
+home_grid,"2586000,1178000",Public Transport,Public Transport,18
+home_grid,"2586000,1178000",Walk,Walk,20
+home_grid,"2586000,1180000",Bike,Bike,2
+home_grid,"2586000,1180000",Car driver,Car driver,21
+home_grid,"2586000,1180000",Car passenger,Car passenger,7
+home_grid,"2586000,1180000",Public Transport,Public Transport,4
+home_grid,"2586000,1180000",Walk,Walk,2
+home_grid,"2586000,1182000",Bike,Bike,4
+home_grid,"2586000,1182000",Car driver,Bike,4
+home_grid,"2586000,1182000",Car driver,Car driver,186
+home_grid,"2586000,1182000",Car driver,Car passenger,6
+home_grid,"2586000,1182000",Car driver,Public Transport,8
+home_grid,"2586000,1182000",Car driver,Walk,3
+home_grid,"2586000,1182000",Car passenger,Car passenger,41
+home_grid,"2586000,1182000",Car passenger,Public Transport,8
+home_grid,"2586000,1182000",Car passenger,Walk,1
+home_grid,"2586000,1182000",Public Transport,Car passenger,2
+home_grid,"2586000,1182000",Public Transport,Public Transport,40
+home_grid,"2586000,1182000",Walk,Car passenger,1
+home_grid,"2586000,1182000",Walk,Walk,62
+home_grid,"2586000,1184000",Car driver,Bike,3
+home_grid,"2586000,1184000",Car driver,Car driver,279
+home_grid,"2586000,1184000",Car passenger,Car driver,2
+home_grid,"2586000,1184000",Car passenger,Car passenger,43
+home_grid,"2586000,1184000",Car passenger,Public Transport,2
+home_grid,"2586000,1184000",Car passenger,Walk,2
+home_grid,"2586000,1184000",Public Transport,Car passenger,1
+home_grid,"2586000,1184000",Public Transport,Public Transport,52
+home_grid,"2586000,1184000",Public Transport,Walk,1
+home_grid,"2586000,1184000",Walk,Walk,86
+home_grid,"2586000,1186000",Bike,Bike,8
+home_grid,"2586000,1186000",Car driver,Car driver,117
+home_grid,"2586000,1186000",Car driver,Car passenger,1
+home_grid,"2586000,1186000",Car driver,Public Transport,1
+home_grid,"2586000,1186000",Car passenger,Car driver,2
+home_grid,"2586000,1186000",Car passenger,Car passenger,12
+home_grid,"2586000,1186000",Car passenger,Public Transport,1
+home_grid,"2586000,1186000",Public Transport,Car driver,2
+home_grid,"2586000,1186000",Public Transport,Public Transport,16
+home_grid,"2586000,1186000",Walk,Walk,8
+home_grid,"2586000,1188000",Car driver,Car driver,43
+home_grid,"2586000,1188000",Car driver,Car passenger,1
+home_grid,"2586000,1188000",Car passenger,Car passenger,7
+home_grid,"2586000,1188000",Public Transport,Public Transport,4
+home_grid,"2586000,1188000",Walk,Car driver,2
+home_grid,"2586000,1188000",Walk,Walk,4
+home_grid,"2586000,1190000",Bike,Bike,28
+home_grid,"2586000,1190000",Car driver,Car driver,428
+home_grid,"2586000,1190000",Car driver,Car passenger,1
+home_grid,"2586000,1190000",Car driver,Public Transport,1
+home_grid,"2586000,1190000",Car passenger,Car passenger,148
+home_grid,"2586000,1190000",Car passenger,Public Transport,2
+home_grid,"2586000,1190000",Car passenger,Walk,4
+home_grid,"2586000,1190000",Public Transport,Car passenger,1
+home_grid,"2586000,1190000",Public Transport,Public Transport,57
+home_grid,"2586000,1190000",Public Transport,Walk,1
+home_grid,"2586000,1190000",Walk,Bike,2
+home_grid,"2586000,1190000",Walk,Car passenger,4
+home_grid,"2586000,1190000",Walk,Walk,219
+home_grid,"2586000,1192000",Bike,Bike,4
+home_grid,"2586000,1192000",Car driver,Bike,2
+home_grid,"2586000,1192000",Car driver,Car driver,38
+home_grid,"2586000,1192000",Car passenger,Car passenger,3
+home_grid,"2586000,1192000",Walk,Walk,7
+home_grid,"2588000,1160000",Bike,Bike,6
+home_grid,"2588000,1160000",Car driver,Car driver,4
+home_grid,"2588000,1160000",Car passenger,Car passenger,6
+home_grid,"2588000,1160000",Public Transport,Public Transport,3
+home_grid,"2588000,1160000",Walk,Walk,8
+home_grid,"2588000,1162000",Car driver,Car driver,40
+home_grid,"2588000,1162000",Car driver,Car passenger,1
+home_grid,"2588000,1162000",Car driver,Public Transport,3
+home_grid,"2588000,1162000",Car passenger,Car passenger,3
+home_grid,"2588000,1162000",Walk,Car passenger,1
+home_grid,"2588000,1162000",Walk,Walk,8
+home_grid,"2588000,1168000",Car driver,Car driver,64
+home_grid,"2588000,1168000",Car driver,Car passenger,2
+home_grid,"2588000,1168000",Car passenger,Car passenger,5
+home_grid,"2588000,1168000",Car passenger,Public Transport,1
+home_grid,"2588000,1168000",Public Transport,Public Transport,7
+home_grid,"2588000,1168000",Walk,Walk,24
+home_grid,"2588000,1170000",Bike,Bike,4
+home_grid,"2588000,1170000",Car driver,Bike,2
+home_grid,"2588000,1170000",Car driver,Car driver,47
+home_grid,"2588000,1170000",Car passenger,Car passenger,20
+home_grid,"2588000,1170000",Public Transport,Public Transport,19
+home_grid,"2588000,1170000",Walk,Walk,14
+home_grid,"2588000,1174000",Bike,Bike,4
+home_grid,"2588000,1174000",Car driver,Car driver,117
+home_grid,"2588000,1174000",Car driver,Public Transport,2
+home_grid,"2588000,1174000",Car driver,Walk,1
+home_grid,"2588000,1174000",Car passenger,Car passenger,10
+home_grid,"2588000,1174000",Car passenger,Public Transport,1
+home_grid,"2588000,1174000",Public Transport,Public Transport,16
+home_grid,"2588000,1174000",Walk,Walk,23
+home_grid,"2588000,1176000",Bike,Bike,6
+home_grid,"2588000,1176000",Car driver,Car driver,244
+home_grid,"2588000,1176000",Car driver,Car passenger,2
+home_grid,"2588000,1176000",Car driver,Public Transport,2
+home_grid,"2588000,1176000",Car driver,Walk,1
+home_grid,"2588000,1176000",Car passenger,Car driver,2
+home_grid,"2588000,1176000",Car passenger,Car passenger,26
+home_grid,"2588000,1176000",Public Transport,Car driver,1
+home_grid,"2588000,1176000",Public Transport,Public Transport,30
+home_grid,"2588000,1176000",Walk,Car driver,1
+home_grid,"2588000,1176000",Walk,Walk,100
+home_grid,"2588000,1178000",Bike,Bike,6
+home_grid,"2588000,1178000",Car driver,Car driver,106
+home_grid,"2588000,1178000",Car driver,Car passenger,1
+home_grid,"2588000,1178000",Car driver,Public Transport,1
+home_grid,"2588000,1178000",Car passenger,Car driver,1
+home_grid,"2588000,1178000",Car passenger,Car passenger,17
+home_grid,"2588000,1178000",Car passenger,Public Transport,1
+home_grid,"2588000,1178000",Public Transport,Car driver,1
+home_grid,"2588000,1178000",Public Transport,Car passenger,4
+home_grid,"2588000,1178000",Public Transport,Public Transport,25
+home_grid,"2588000,1178000",Walk,Public Transport,1
+home_grid,"2588000,1178000",Walk,Walk,11
+home_grid,"2588000,1180000",Bike,Bike,4
+home_grid,"2588000,1180000",Car driver,Car driver,18
+home_grid,"2588000,1180000",Car passenger,Car passenger,2
+home_grid,"2588000,1182000",Car driver,Car driver,14
+home_grid,"2588000,1182000",Car passenger,Car passenger,3
+home_grid,"2588000,1182000",Public Transport,Public Transport,1
+home_grid,"2588000,1184000",Bike,Bike,4
+home_grid,"2588000,1184000",Car driver,Bike,2
+home_grid,"2588000,1184000",Car driver,Car driver,74
+home_grid,"2588000,1184000",Car driver,Car passenger,3
+home_grid,"2588000,1184000",Car driver,Public Transport,2
+home_grid,"2588000,1184000",Car driver,Walk,1
+home_grid,"2588000,1184000",Car passenger,Car passenger,13
+home_grid,"2588000,1184000",Car passenger,Public Transport,1
+home_grid,"2588000,1184000",Car passenger,Walk,1
+home_grid,"2588000,1184000",Public Transport,Car passenger,1
+home_grid,"2588000,1184000",Public Transport,Public Transport,11
+home_grid,"2588000,1184000",Public Transport,Walk,2
+home_grid,"2588000,1184000",Walk,Car passenger,1
+home_grid,"2588000,1184000",Walk,Walk,12
+home_grid,"2588000,1186000",Bike,Bike,4
+home_grid,"2588000,1186000",Car driver,Car driver,192
+home_grid,"2588000,1186000",Car driver,Public Transport,2
+home_grid,"2588000,1186000",Car passenger,Car passenger,35
+home_grid,"2588000,1186000",Car passenger,Public Transport,3
+home_grid,"2588000,1186000",Car passenger,Walk,1
+home_grid,"2588000,1186000",Public Transport,Car passenger,1
+home_grid,"2588000,1186000",Public Transport,Public Transport,30
+home_grid,"2588000,1186000",Walk,Walk,52
+home_grid,"2588000,1188000",Car driver,Car driver,10
+home_grid,"2588000,1188000",Car passenger,Car passenger,4
+home_grid,"2588000,1188000",Walk,Walk,1
+home_grid,"2588000,1190000",Bike,Bike,6
+home_grid,"2588000,1190000",Car driver,Car driver,114
+home_grid,"2588000,1190000",Car driver,Car passenger,1
+home_grid,"2588000,1190000",Car driver,Public Transport,2
+home_grid,"2588000,1190000",Car passenger,Car passenger,38
+home_grid,"2588000,1190000",Car passenger,Walk,1
+home_grid,"2588000,1190000",Public Transport,Public Transport,16
+home_grid,"2588000,1190000",Walk,Walk,42
+home_grid,"2588000,1192000",Bike,Bike,4
+home_grid,"2588000,1192000",Car driver,Car driver,48
+home_grid,"2588000,1192000",Car passenger,Car passenger,17
+home_grid,"2588000,1192000",Public Transport,Public Transport,13
+home_grid,"2588000,1192000",Walk,Walk,13
+home_grid,"2590000,1172000",Car driver,Car driver,13
+home_grid,"2590000,1172000",Car passenger,Car passenger,3
+home_grid,"2590000,1172000",Public Transport,Public Transport,1
+home_grid,"2590000,1186000",Bike,Bike,2
+home_grid,"2590000,1186000",Car driver,Car driver,34
+home_grid,"2590000,1186000",Public Transport,Public Transport,3
+home_grid,"2590000,1186000",Walk,Walk,7
+home_grid,"2590000,1190000",Bike,Bike,19
+home_grid,"2590000,1190000",Car driver,Car driver,312
+home_grid,"2590000,1190000",Car passenger,Bike,2
+home_grid,"2590000,1190000",Car passenger,Car passenger,71
+home_grid,"2590000,1190000",Car passenger,Public Transport,3
+home_grid,"2590000,1190000",Public Transport,Public Transport,42
+home_grid,"2590000,1190000",Walk,Car passenger,1
+home_grid,"2590000,1190000",Walk,Walk,89
+home_grid,"2590000,1192000",Bike,Bike,31
+home_grid,"2590000,1192000",Car driver,Car driver,379
+home_grid,"2590000,1192000",Car passenger,Car passenger,76
+home_grid,"2590000,1192000",Car passenger,Public Transport,1
+home_grid,"2590000,1192000",Car passenger,Walk,1
+home_grid,"2590000,1192000",Public Transport,Public Transport,43
+home_grid,"2590000,1192000",Walk,Walk,235
+home_grid,"2592000,1188000",Car driver,Car driver,8
+home_grid,"2592000,1190000",Car driver,Car driver,26
+home_grid,"2592000,1190000",Car passenger,Car passenger,1
+home_grid,"2592000,1190000",Walk,Walk,3
+home_grid,"2592000,1192000",Car driver,Car driver,24
+home_grid,"2592000,1192000",Car passenger,Car passenger,4
+home_grid,"2592000,1192000",Car passenger,Walk,1
+home_grid,"2592000,1192000",Walk,Car passenger,1
+home_grid,"2592000,1192000",Walk,Walk,8
+commute_distance,10–<20 km,Bike,Bike,34
+commute_distance,10–<20 km,Bike,Walk,2
+commute_distance,10–<20 km,Car driver,Bike,25
+commute_distance,10–<20 km,Car driver,Car driver,5151
+commute_distance,10–<20 km,Car driver,Car passenger,68
+commute_distance,10–<20 km,Car driver,Public Transport,130
+commute_distance,10–<20 km,Car driver,Walk,46
+commute_distance,10–<20 km,Car passenger,Car driver,8
+commute_distance,10–<20 km,Car passenger,Car passenger,408
+commute_distance,10–<20 km,Car passenger,Public Transport,46
+commute_distance,10–<20 km,Car passenger,Walk,15
+commute_distance,10–<20 km,Public Transport,Bike,1
+commute_distance,10–<20 km,Public Transport,Car driver,8
+commute_distance,10–<20 km,Public Transport,Car passenger,19
+commute_distance,10–<20 km,Public Transport,Public Transport,850
+commute_distance,10–<20 km,Public Transport,Walk,8
+commute_distance,10–<20 km,Walk,Bike,5
+commute_distance,10–<20 km,Walk,Car driver,3
+commute_distance,10–<20 km,Walk,Car passenger,11
+commute_distance,10–<20 km,Walk,Public Transport,5
+commute_distance,10–<20 km,Walk,Walk,849
+commute_distance,20+ km,Bike,Bike,17
+commute_distance,20+ km,Car driver,Bike,12
+commute_distance,20+ km,Car driver,Car driver,1863
+commute_distance,20+ km,Car driver,Car passenger,42
+commute_distance,20+ km,Car driver,Public Transport,59
+commute_distance,20+ km,Car driver,Walk,21
+commute_distance,20+ km,Car passenger,Car driver,1
+commute_distance,20+ km,Car passenger,Car passenger,238
+commute_distance,20+ km,Car passenger,Public Transport,24
+commute_distance,20+ km,Car passenger,Walk,10
+commute_distance,20+ km,Public Transport,Car driver,3
+commute_distance,20+ km,Public Transport,Car passenger,18
+commute_distance,20+ km,Public Transport,Public Transport,531
+commute_distance,20+ km,Public Transport,Walk,6
+commute_distance,20+ km,Walk,Car passenger,4
+commute_distance,20+ km,Walk,Public Transport,4
+commute_distance,20+ km,Walk,Walk,352
+commute_distance,2–<5 km,Bike,Bike,280
+commute_distance,2–<5 km,Bike,Car passenger,1
+commute_distance,2–<5 km,Bike,Public Transport,2
+commute_distance,2–<5 km,Bike,Walk,5
+commute_distance,2–<5 km,Car driver,Bike,32
+commute_distance,2–<5 km,Car driver,Car driver,6350
+commute_distance,2–<5 km,Car driver,Car passenger,63
+commute_distance,2–<5 km,Car driver,Public Transport,90
+commute_distance,2–<5 km,Car driver,Walk,52
+commute_distance,2–<5 km,Car passenger,Bike,2
+commute_distance,2–<5 km,Car passenger,Car driver,11
+commute_distance,2–<5 km,Car passenger,Car passenger,487
+commute_distance,2–<5 km,Car passenger,Public Transport,25
+commute_distance,2–<5 km,Car passenger,Walk,25
+commute_distance,2–<5 km,Public Transport,Bike,3
+commute_distance,2–<5 km,Public Transport,Car driver,9
+commute_distance,2–<5 km,Public Transport,Car passenger,31
+commute_distance,2–<5 km,Public Transport,Public Transport,1286
+commute_distance,2–<5 km,Public Transport,Walk,21
+commute_distance,2–<5 km,Walk,Bike,7
+commute_distance,2–<5 km,Walk,Car driver,5
+commute_distance,2–<5 km,Walk,Car passenger,31
+commute_distance,2–<5 km,Walk,Public Transport,26
+commute_distance,2–<5 km,Walk,Walk,1088
+commute_distance,5–<10 km,Bike,Bike,99
+commute_distance,5–<10 km,Car driver,Bike,19
+commute_distance,5–<10 km,Car driver,Car driver,6185
+commute_distance,5–<10 km,Car driver,Car passenger,113
+commute_distance,5–<10 km,Car driver,Public Transport,124
+commute_distance,5–<10 km,Car driver,Walk,43
+commute_distance,5–<10 km,Car passenger,Bike,3
+commute_distance,5–<10 km,Car passenger,Car driver,10
+commute_distance,5–<10 km,Car passenger,Car passenger,353
+commute_distance,5–<10 km,Car passenger,Public Transport,41
+commute_distance,5–<10 km,Car passenger,Walk,18
+commute_distance,5–<10 km,Public Transport,Bike,1
+commute_distance,5–<10 km,Public Transport,Car driver,15
+commute_distance,5–<10 km,Public Transport,Car passenger,24
+commute_distance,5–<10 km,Public Transport,Public Transport,785
+commute_distance,5–<10 km,Public Transport,Walk,7
+commute_distance,5–<10 km,Walk,Bike,4
+commute_distance,5–<10 km,Walk,Car driver,6
+commute_distance,5–<10 km,Walk,Car passenger,11
+commute_distance,5–<10 km,Walk,Public Transport,8
+commute_distance,5–<10 km,Walk,Walk,715
+commute_distance,<2 km,Bike,Bike,587
+commute_distance,<2 km,Bike,Walk,11
+commute_distance,<2 km,Car driver,Bike,8
+commute_distance,<2 km,Car driver,Car driver,5452
+commute_distance,<2 km,Car driver,Car passenger,54
+commute_distance,<2 km,Car driver,Public Transport,59
+commute_distance,<2 km,Car driver,Walk,46
+commute_distance,<2 km,Car passenger,Bike,1
+commute_distance,<2 km,Car passenger,Car driver,14
+commute_distance,<2 km,Car passenger,Car passenger,540
+commute_distance,<2 km,Car passenger,Public Transport,28
+commute_distance,<2 km,Car passenger,Walk,34
+commute_distance,<2 km,Public Transport,Car driver,10
+commute_distance,<2 km,Public Transport,Car passenger,28
+commute_distance,<2 km,Public Transport,Public Transport,1121
+commute_distance,<2 km,Public Transport,Walk,24
+commute_distance,<2 km,Walk,Bike,7
+commute_distance,<2 km,Walk,Car driver,7
+commute_distance,<2 km,Walk,Car passenger,36
+commute_distance,<2 km,Walk,Public Transport,18
+commute_distance,<2 km,Walk,Walk,4081
+commute_distance,No work location observed,Bike,Bike,2224
+commute_distance,No work location observed,Bike,Car passenger,3
+commute_distance,No work location observed,Bike,Public Transport,1
+commute_distance,No work location observed,Bike,Walk,12
+commute_distance,No work location observed,Car driver,Bike,42
+commute_distance,No work location observed,Car driver,Car driver,25039
+commute_distance,No work location observed,Car driver,Car passenger,206
+commute_distance,No work location observed,Car driver,Public Transport,203
+commute_distance,No work location observed,Car driver,Walk,79
+commute_distance,No work location observed,Car passenger,Bike,17
+commute_distance,No work location observed,Car passenger,Car driver,37
+commute_distance,No work location observed,Car passenger,Car passenger,9301
+commute_distance,No work location observed,Car passenger,Public Transport,300
+commute_distance,No work location observed,Car passenger,Walk,222
+commute_distance,No work location observed,Public Transport,Bike,1
+commute_distance,No work location observed,Public Transport,Car driver,20
+commute_distance,No work location observed,Public Transport,Car passenger,190
+commute_distance,No work location observed,Public Transport,Public Transport,9083
+commute_distance,No work location observed,Public Transport,Walk,84
+commute_distance,No work location observed,Walk,Bike,33
+commute_distance,No work location observed,Walk,Car driver,18
+commute_distance,No work location observed,Walk,Car passenger,186
+commute_distance,No work location observed,Walk,Public Transport,71
+commute_distance,No work location observed,Walk,Walk,17952
+household_type,Household with children,Bike,Bike,1996
+household_type,Household with children,Bike,Car passenger,4
+household_type,Household with children,Bike,Public Transport,1
+household_type,Household with children,Bike,Walk,18
+household_type,Household with children,Car driver,Bike,58
+household_type,Household with children,Car driver,Car driver,17475
+household_type,Household with children,Car driver,Car passenger,195
+household_type,Household with children,Car driver,Public Transport,234
+household_type,Household with children,Car driver,Walk,100
+household_type,Household with children,Car passenger,Bike,7
+household_type,Household with children,Car passenger,Car driver,23
+household_type,Household with children,Car passenger,Car passenger,6479
+household_type,Household with children,Car passenger,Public Transport,255
+household_type,Household with children,Car passenger,Walk,167
+household_type,Household with children,Public Transport,Bike,3
+household_type,Household with children,Public Transport,Car driver,14
+household_type,Household with children,Public Transport,Car passenger,161
+household_type,Household with children,Public Transport,Public Transport,6893
+household_type,Household with children,Public Transport,Walk,75
+household_type,Household with children,Walk,Bike,22
+household_type,Household with children,Walk,Car driver,8
+household_type,Household with children,Walk,Car passenger,146
+household_type,Household with children,Walk,Public Transport,69
+household_type,Household with children,Walk,Walk,12514
+household_type,Multi-person household without children,Bike,Bike,1092
+household_type,Multi-person household without children,Bike,Public Transport,2
+household_type,Multi-person household without children,Bike,Walk,12
+household_type,Multi-person household without children,Car driver,Bike,62
+household_type,Multi-person household without children,Car driver,Car driver,26057
+household_type,Multi-person household without children,Car driver,Car passenger,306
+household_type,Multi-person household without children,Car driver,Public Transport,349
+household_type,Multi-person household without children,Car driver,Walk,151
+household_type,Multi-person household without children,Car passenger,Bike,16
+household_type,Multi-person household without children,Car passenger,Car driver,53
+household_type,Multi-person household without children,Car passenger,Car passenger,4190
+household_type,Multi-person household without children,Car passenger,Public Transport,163
+household_type,Multi-person household without children,Car passenger,Walk,129
+household_type,Multi-person household without children,Public Transport,Bike,3
+household_type,Multi-person household without children,Public Transport,Car driver,43
+household_type,Multi-person household without children,Public Transport,Car passenger,120
+household_type,Multi-person household without children,Public Transport,Public Transport,5343
+household_type,Multi-person household without children,Public Transport,Walk,55
+household_type,Multi-person household without children,Walk,Bike,32
+household_type,Multi-person household without children,Walk,Car driver,27
+household_type,Multi-person household without children,Walk,Car passenger,115
+household_type,Multi-person household without children,Walk,Public Transport,48
+household_type,Multi-person household without children,Walk,Walk,10126
+household_type,Single-person household,Bike,Bike,153
+household_type,Single-person household,Car driver,Bike,18
+household_type,Single-person household,Car driver,Car driver,6508
+household_type,Single-person household,Car driver,Car passenger,45
+household_type,Single-person household,Car driver,Public Transport,82
+household_type,Single-person household,Car driver,Walk,36
+household_type,Single-person household,Car passenger,Car driver,5
+household_type,Single-person household,Car passenger,Car passenger,658
+household_type,Single-person household,Car passenger,Public Transport,46
+household_type,Single-person household,Car passenger,Walk,28
+household_type,Single-person household,Public Transport,Car driver,8
+household_type,Single-person household,Public Transport,Car passenger,29
+household_type,Single-person household,Public Transport,Public Transport,1420
+household_type,Single-person household,Public Transport,Walk,20
+household_type,Single-person household,Walk,Bike,2
+household_type,Single-person household,Walk,Car driver,4
+household_type,Single-person household,Walk,Car passenger,18
+household_type,Single-person household,Walk,Public Transport,15
+household_type,Single-person household,Walk,Walk,2397
+pt_access,A,Bike,Bike,692
+pt_access,A,Bike,Walk,4
+pt_access,A,Car driver,Bike,11
+pt_access,A,Car driver,Car driver,7272
+pt_access,A,Car driver,Car passenger,86
+pt_access,A,Car driver,Public Transport,127
+pt_access,A,Car driver,Walk,44
+pt_access,A,Car passenger,Bike,6
+pt_access,A,Car passenger,Car driver,14
+pt_access,A,Car passenger,Car passenger,2106
+pt_access,A,Car passenger,Public Transport,96
+pt_access,A,Car passenger,Walk,63
+pt_access,A,Public Transport,Car driver,19
+pt_access,A,Public Transport,Car passenger,70
+pt_access,A,Public Transport,Public Transport,4389
+pt_access,A,Public Transport,Walk,47
+pt_access,A,Walk,Bike,16
+pt_access,A,Walk,Car driver,12
+pt_access,A,Walk,Car passenger,63
+pt_access,A,Walk,Public Transport,36
+pt_access,A,Walk,Walk,7474
+pt_access,B,Bike,Bike,634
+pt_access,B,Bike,Public Transport,1
+pt_access,B,Bike,Walk,7
+pt_access,B,Car driver,Bike,16
+pt_access,B,Car driver,Car driver,7674
+pt_access,B,Car driver,Car passenger,72
+pt_access,B,Car driver,Public Transport,118
+pt_access,B,Car driver,Walk,39
+pt_access,B,Car passenger,Bike,4
+pt_access,B,Car passenger,Car driver,19
+pt_access,B,Car passenger,Car passenger,2006
+pt_access,B,Car passenger,Public Transport,93
+pt_access,B,Car passenger,Walk,70
+pt_access,B,Public Transport,Car driver,9
+pt_access,B,Public Transport,Car passenger,63
+pt_access,B,Public Transport,Public Transport,3352
+pt_access,B,Public Transport,Walk,29
+pt_access,B,Walk,Bike,4
+pt_access,B,Walk,Car driver,5
+pt_access,B,Walk,Car passenger,62
+pt_access,B,Walk,Public Transport,30
+pt_access,B,Walk,Walk,5800
+pt_access,C,Bike,Bike,650
+pt_access,C,Bike,Walk,3
+pt_access,C,Car driver,Bike,10
+pt_access,C,Car driver,Car driver,7826
+pt_access,C,Car driver,Car passenger,95
+pt_access,C,Car driver,Public Transport,102
+pt_access,C,Car driver,Walk,55
+pt_access,C,Car passenger,Bike,1
+pt_access,C,Car passenger,Car driver,22
+pt_access,C,Car passenger,Car passenger,1844
+pt_access,C,Car passenger,Public Transport,85
+pt_access,C,Car passenger,Walk,60
+pt_access,C,Public Transport,Bike,3
+pt_access,C,Public Transport,Car driver,15
+pt_access,C,Public Transport,Car passenger,63
+pt_access,C,Public Transport,Public Transport,2087
+pt_access,C,Public Transport,Walk,27
+pt_access,C,Walk,Bike,10
+pt_access,C,Walk,Car driver,12
+pt_access,C,Walk,Car passenger,53
+pt_access,C,Walk,Public Transport,31
+pt_access,C,Walk,Walk,4367
+pt_access,D,Bike,Bike,532
+pt_access,D,Bike,Car passenger,1
+pt_access,D,Bike,Public Transport,2
+pt_access,D,Bike,Walk,9
+pt_access,D,Car driver,Bike,22
+pt_access,D,Car driver,Car driver,11873
+pt_access,D,Car driver,Car passenger,136
+pt_access,D,Car driver,Public Transport,143
+pt_access,D,Car driver,Walk,66
+pt_access,D,Car passenger,Bike,5
+pt_access,D,Car passenger,Car driver,12
+pt_access,D,Car passenger,Car passenger,2430
+pt_access,D,Car passenger,Public Transport,100
+pt_access,D,Car passenger,Walk,62
+pt_access,D,Public Transport,Bike,1
+pt_access,D,Public Transport,Car driver,12
+pt_access,D,Public Transport,Car passenger,64
+pt_access,D,Public Transport,Public Transport,2142
+pt_access,D,Public Transport,Walk,26
+pt_access,D,Walk,Bike,8
+pt_access,D,Walk,Car driver,5
+pt_access,D,Walk,Car passenger,58
+pt_access,D,Walk,Public Transport,16
+pt_access,D,Walk,Walk,4441
+pt_access,No class recorded,Bike,Bike,733
+pt_access,No class recorded,Bike,Car passenger,3
+pt_access,No class recorded,Bike,Walk,7
+pt_access,No class recorded,Car driver,Bike,79
+pt_access,No class recorded,Car driver,Car driver,15395
+pt_access,No class recorded,Car driver,Car passenger,157
+pt_access,No class recorded,Car driver,Public Transport,175
+pt_access,No class recorded,Car driver,Walk,83
+pt_access,No class recorded,Car passenger,Bike,7
+pt_access,No class recorded,Car passenger,Car driver,14
+pt_access,No class recorded,Car passenger,Car passenger,2941
+pt_access,No class recorded,Car passenger,Public Transport,90
+pt_access,No class recorded,Car passenger,Walk,69
+pt_access,No class recorded,Public Transport,Bike,2
+pt_access,No class recorded,Public Transport,Car driver,10
+pt_access,No class recorded,Public Transport,Car passenger,50
+pt_access,No class recorded,Public Transport,Public Transport,1686
+pt_access,No class recorded,Public Transport,Walk,21
+pt_access,No class recorded,Walk,Bike,18
+pt_access,No class recorded,Walk,Car driver,5
+pt_access,No class recorded,Walk,Car passenger,43
+pt_access,No class recorded,Walk,Public Transport,19
+pt_access,No class recorded,Walk,Walk,2955
+car_availability,always,Bike,Bike,1644
+car_availability,always,Bike,Car passenger,3
+car_availability,always,Bike,Public Transport,2
+car_availability,always,Bike,Walk,26
+car_availability,always,Car driver,Bike,138
+car_availability,always,Car driver,Car driver,50005
+car_availability,always,Car driver,Car passenger,546
+car_availability,always,Car driver,Public Transport,665
+car_availability,always,Car driver,Walk,287
+car_availability,always,Car passenger,Bike,20
+car_availability,always,Car passenger,Car driver,81
+car_availability,always,Car passenger,Car passenger,4355
+car_availability,always,Car passenger,Public Transport,211
+car_availability,always,Car passenger,Walk,206
+car_availability,always,Public Transport,Bike,4
+car_availability,always,Public Transport,Car driver,65
+car_availability,always,Public Transport,Car passenger,165
+car_availability,always,Public Transport,Public Transport,6726
+car_availability,always,Public Transport,Walk,91
+car_availability,always,Walk,Bike,38
+car_availability,always,Walk,Car driver,39
+car_availability,always,Walk,Car passenger,170
+car_availability,always,Walk,Public Transport,80
+car_availability,always,Walk,Walk,14541
+car_availability,never,Bike,Bike,1597
+car_availability,never,Bike,Car passenger,1
+car_availability,never,Bike,Public Transport,1
+car_availability,never,Bike,Walk,4
+car_availability,never,Car driver,Car driver,35
+car_availability,never,Car passenger,Bike,3
+car_availability,never,Car passenger,Car passenger,6972
+car_availability,never,Car passenger,Public Transport,253
+car_availability,never,Car passenger,Walk,118
+car_availability,never,Public Transport,Bike,2
+car_availability,never,Public Transport,Car passenger,145
+car_availability,never,Public Transport,Public Transport,6930
+car_availability,never,Public Transport,Walk,59
+car_availability,never,Walk,Bike,18
+car_availability,never,Walk,Car passenger,109
+car_availability,never,Walk,Public Transport,52
+car_availability,never,Walk,Walk,10496
