@@ -54,8 +54,22 @@ public class MobilityCreditsParameters implements ParameterDefinition {
 
 	/** Budget and look-ahead (Project_Plan.md D6, D7, D10). */
 	public static class BudgetParameters {
-		/** Fixed daily allowance. Zero uses the PT and car round-trip rule. */
-		public double credits = 0.0;
+		/**
+		 * Fixed daily allowance (Project_Plan.md D6): 25.4405 credits, chosen from the Phase 3B budget sweep. Zero
+		 * uses the PT and car round-trip rule instead.
+		 */
+		public double credits = 25.4405;
+		/**
+		 * Metric-based budget (Phase 4, D25-D27, only with mobilityCredits.metricBudget): residents in a bonus group
+		 * get this much more than the others; the mean allowance stays equal to the budget above.
+		 */
+		public double bonusShare = 0.15;
+		/** Bonus group: longest straight-line distance from home to an activity of the day at least this. */
+		public double bonusDistance_km = 20.0;
+		/** Bonus group: these PT access classes; "none" stands for residents without a recorded class. */
+		public String bonusPtClasses = "D,none";
+		/** Person attribute with the PT access class (OVGK). */
+		public String ptClassAttribute = "ovgk";
 		/** Budget covers this many PT trips (off-peak price). */
 		public double ptTrips = 6.0;
 		/** Budget covers a car round trip of 2 x this distance (uncongested price). */
@@ -158,6 +172,8 @@ public class MobilityCreditsParameters implements ParameterDefinition {
 		}
 
 		requireNonNegative("budget.credits", budget.credits);
+		requireNonNegative("budget.bonusShare", budget.bonusShare);
+		requireNonNegative("budget.bonusDistance_km", budget.bonusDistance_km);
 		requireNonNegative("budget.ptTrips", budget.ptTrips);
 		requireNonNegative("budget.carRoundTripOneWay_km", budget.carRoundTripOneWay_km);
 		requireNonNegative("budget.walkMax_km", budget.walkMax_km);

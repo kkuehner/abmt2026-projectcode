@@ -209,7 +209,16 @@ public class MobilityCreditsModule extends AbstractEqasimExtension {
 
 	@Provides
 	@Singleton
-	CreditBudget provideCreditBudget(CreditCalculator calculator, MobilityCreditsParameters parameters) {
+	CreditBudget provideCreditBudget(CreditCalculator calculator, MobilityCreditsParameters parameters, Config config,
+			Population population, ResidentFilter residentFilter) {
+		if (MobilityCreditsConfigGroup.get(config).isMetricBudget()) {
+			MetricCreditBudget metric = new MetricCreditBudget(CreditBudget.equalAmount(calculator, parameters),
+					parameters, population, residentFilter);
+			logger.info("Metric-based credit budget (mean {} credits/day, +{} for the bonus group): {}",
+					CreditBudget.equalAmount(calculator, parameters), parameters.budget.bonusShare, metric);
+			return metric;
+		}
+
 		CreditBudget budget = CreditBudget.equal(calculator, parameters);
 		if (parameters.budget.credits > 0.0) {
 			logger.info("Fixed credit budget: {} credits/day (before the minimum-need guarantee)",

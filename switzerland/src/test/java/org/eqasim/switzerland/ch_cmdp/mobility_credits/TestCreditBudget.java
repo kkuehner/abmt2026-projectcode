@@ -55,6 +55,7 @@ public class TestCreditBudget {
 		parameters.pt.constant_credits = 0.5;
 		parameters.pt.peakFactor = 1.5;
 		parameters.bike.constant_credits = 0.1;
+		parameters.budget.credits = 0.0; // these tests check the D6 rule; the default is a fixed 25.4405
 		parameters.budget.ptTrips = 6.0;
 		parameters.budget.carRoundTripOneWay_km = 10.0;
 		parameters.budget.walkMax_km = 2.0;
@@ -141,6 +142,68 @@ public class TestCreditBudget {
 		var day = profiles().get(person);
 		assertTrue(day.isRaised());
 		assertEquals(10.0, day.getBudget(), DELTA);
+	}
+
+	// ----- default and metric-based budget (Phase 4) -----
+
+	@Test
+	public void defaultBudgetIsTheFixedAllowanceFromThePhase3bSweep() {
+		var defaults = MobilityCreditsParameters.buildDefault();
+		var calculator = new CreditCalculator(defaults, LinkCongestionTable.empty(), NetworkUtils.createNetwork(),
+				new FreeSpeedTravelTime());
+		assertEquals(25.4405, CreditBudget.equalAmount(calculator, defaults), DELTA);
+	}
+
+	private static Person resident(org.matsim.api.core.v01.population.Population population, String id,
+			String ovgk, double farthest_m) {
+		Person person = person(id, new double[] { 0, farthest_m, 0 }, new double[] { 8, 17 });
+		person.getAttributes().putAttribute("cantonName", "fribourg");
+
+		if (ovgk != null) {
+			person.getAttributes().putAttribute("ovgk", ovgk);
+		}
+
+		population.addPerson(person);
+		return person;
+	}
+
+	@Test
+	public void metricBudgetGivesOneBonusAndKeepsTheMeanEqual() {
+		var population = PopulationUtils.createPopulation(ConfigUtils.createConfig());
+		Person plain = resident(population, "plain", "A", 5000);
+		Person classD = resident(population, "classD", "D", 5000);
+		Person noClass = resident(population, "noClass", null, 5000);
+		Person far = resident(population, "far", "B", 25000);
+		Person both = resident(population, "both", "D", 25000);
+		far.getAttributes().putAttribute("home_coordinate_x", "0.0"); // attributes may be text
+		far.getAttributes().putAttribute("home_coordinate_y", "0.0");
+
+		Person visitor = person("visitor", new double[] { 0, 50000, 0 }, new double[] { 8, 17 });
+		population.addPerson(visitor); // not a resident: not counted
+
+		var filter = ResidentFilter.create(population, "cantonName", "fribourg");
+		var budget = new MetricCreditBudget(25.4405, parameters, population, filter);
+
+		for (Person person : List.of(classD, noClass, far, both)) {
+			assertTrue(person.getId().toString(), budget.hasBonus(person));
+		}
+
+		assertFalse(budget.hasBonus(plain));
+		assertFalse(budget.hasBonus(visitor));
+		assertEquals(1.15, budget.getBonus() / budget.getBase(), DELTA); // "both" gets the bonus once
+
+		double mean = List.of(plain, classD, noClass, far, both).stream().mapToDouble(budget::getBudget).sum() / 5.0;
+		assertEquals(25.4405, mean, DELTA); // same total credits as the equal budget
+		assertEquals(25.4405 / (1.0 + 0.15 * 0.8), budget.getBase(), DELTA);
+	}
+
+	@Test
+	public void longestTripAndPtClassHelpers() {
+		Person person = person("p", new double[] { 0, 3000, 21000, 0 }, new double[] { 8, 12, 17 });
+		assertEquals(21.0, MetricCreditBudget.longestDistance_km(person), DELTA);
+		assertEquals(MetricCreditBudget.NO_CLASS, MetricCreditBudget.ptClass(person, "ovgk"));
+		person.getAttributes().putAttribute("ovgk", "nan");
+		assertEquals(MetricCreditBudget.NO_CLASS, MetricCreditBudget.ptClass(person, "ovgk"));
 	}
 
 	// ----- look-ahead constraint -----

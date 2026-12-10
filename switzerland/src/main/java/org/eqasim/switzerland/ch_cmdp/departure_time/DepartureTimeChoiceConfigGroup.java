@@ -20,7 +20,7 @@ public final class DepartureTimeChoiceConfigGroup extends ReflectiveConfigGroup 
 
 	private boolean enabled = false;
 	private String shifts_min = "-60,-30,0,30,60";
-	private double earlyPenalty_CHF_h = 9.0;
+	private double earlyPenalty_CHF_h = 18.0;
 	private double latePenalty_CHF_h = 36.0;
 	private double strategyWeight = 0.05;
 
@@ -114,7 +114,8 @@ public final class DepartureTimeChoiceConfigGroup extends ReflectiveConfigGroup 
 				+ "without mobility credits (control run: credits off, this on).");
 		comments.put("shifts_min", "Possible tour shifts in minutes relative to the input population, must include 0.");
 		comments.put("earlyPenalty_CHF_h", "Schedule-delay penalty per hour earlier than in the input "
-				+ "(Small 1982: 0.6 x value of time; 0.6 x 15 CHF/h).");
+				+ "(1.2 x value of time = 1.2 x 15 CHF/h; raised from Small's 0.6 x after the 3B runs moved "
+				+ "too many trips earlier, D23).");
 		comments.put("latePenalty_CHF_h", "Schedule-delay penalty per hour later than in the input "
 				+ "(Small 1982: 2.4 x value of time; 2.4 x 15 CHF/h).");
 		comments.put("strategyWeight", "Replanning weight of the DepartureTimeChoice strategy for the main "

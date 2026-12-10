@@ -24,6 +24,7 @@ public final class MobilityCreditsConfigGroup extends ReflectiveConfigGroup {
 	private String residentValue = "fribourg";
 	private boolean budgetEnabled = false;
 	private boolean dynamicPricing = false;
+	private boolean metricBudget = false;
 	private int outputInterval = 10;
 
 	public MobilityCreditsConfigGroup() {
@@ -62,6 +63,16 @@ public final class MobilityCreditsConfigGroup extends ReflectiveConfigGroup {
 	@StringSetter("dynamicPricing")
 	public void setDynamicPricing(boolean dynamicPricing) {
 		this.dynamicPricing = dynamicPricing;
+	}
+
+	@StringGetter("metricBudget")
+	public boolean isMetricBudget() {
+		return metricBudget;
+	}
+
+	@StringSetter("metricBudget")
+	public void setMetricBudget(boolean metricBudget) {
+		this.metricBudget = metricBudget;
 	}
 
 	@StringGetter("outputInterval")
@@ -137,6 +148,9 @@ public final class MobilityCreditsConfigGroup extends ReflectiveConfigGroup {
 		comments.put("dynamicPricing", "Phase 3A: congestion prices follow the congestion measured in the previous "
 				+ "iterations (option C), starting from congestionPath. Default: false (fixed prices, option B). "
 				+ "Works with and without the budget.");
+		comments.put("metricBudget", "Phase 4: residents with poor PT access or a long longest trip get "
+				+ "budget.bonusShare more credits, the others slightly less; the mean stays at the equal budget. "
+				+ "Default: false (equal budget).");
 		comments.put("outputInterval",
 				"Write mobility_credits_persons.csv.gz (and with dynamic pricing mobility_credits_congestion.csv.gz) "
 						+ "every n iterations (and in the last one). 0: last only.");

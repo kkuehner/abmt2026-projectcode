@@ -41,6 +41,7 @@ public class CreditOutputListener implements IterationEndsListener {
 	private final Population population;
 	private final ResidentFilter residentFilter;
 	private final DayProfiles profiles;
+	private final CreditBudget budget;
 	private final CreditCalculator calculator;
 	private final OutputDirectoryHierarchy outputHierarchy;
 	private final CreditStats stats;
@@ -48,10 +49,12 @@ public class CreditOutputListener implements IterationEndsListener {
 
 	@Inject
 	public CreditOutputListener(Population population, ResidentFilter residentFilter, DayProfiles profiles,
-			CreditCalculator calculator, OutputDirectoryHierarchy outputHierarchy, CreditStats stats, Config config) {
+			CreditBudget budget, CreditCalculator calculator, OutputDirectoryHierarchy outputHierarchy,
+			CreditStats stats, Config config) {
 		this.population = population;
 		this.residentFilter = residentFilter;
 		this.profiles = profiles;
+		this.budget = budget;
 		this.calculator = calculator;
 		this.outputHierarchy = outputHierarchy;
 		this.stats = stats;
@@ -108,7 +111,7 @@ public class CreditOutputListener implements IterationEndsListener {
 						: null) {
 			if (persons != null) {
 				persons.write("person_id;budget;budget_raised;credits_used;balance;over_budget;"
-						+ "car_credits;car_passenger_credits;pt_credits;bike_credits\n");
+						+ "car_credits;car_passenger_credits;pt_credits;bike_credits;budget_bonus\n");
 			}
 
 			if (trips != null) {
@@ -155,9 +158,9 @@ public class CreditOutputListener implements IterationEndsListener {
 				tight += balance < 0.1 * day.getBudget() ? 1 : 0;
 
 				if (persons != null) {
-					persons.write(String.format(Locale.US, "%s;%.4f;%b;%.4f;%.4f;%b;%.4f;%.4f;%.4f;%.4f\n",
+					persons.write(String.format(Locale.US, "%s;%.4f;%b;%.4f;%.4f;%b;%.4f;%.4f;%.4f;%.4f;%b\n",
 							person.getId(), day.getBudget(), day.isRaised(), used, balance, over, byMode[0],
-							byMode[1], byMode[2], byMode[3]));
+							byMode[1], byMode[2], byMode[3], budget.hasBonus(person)));
 				}
 			}
 		} catch (IOException e) {
