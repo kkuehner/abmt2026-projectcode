@@ -59,8 +59,11 @@ TIME_BIN = "time_bin_15min"
 DELAY = "total_delay_veh_h"
 
 
-def render_group_plots(report):
+def render_group_plots(report, reference_labels=None):
     data = pd.read_csv(report / "who_changes_by_budget.csv")
+    if reference_labels is None:
+        reference_labels = REFERENCE_LABELS
+    first, second = reference_labels
     destination = report / "group_plots"
     destination.mkdir(exist_ok=True)
     budgets = sorted(data["budget"].unique())
@@ -71,10 +74,10 @@ def render_group_plots(report):
         pressure = subset.pivot(index=["group", "budget"], columns="reference",
                                 values=[metric for metric, _, _ in BUDGET_METRICS])
         for metric, _, _ in BUDGET_METRICS:
-            np.testing.assert_allclose(pressure[metric]["baseline"], pressure[metric]["credits_1000"])
+            np.testing.assert_allclose(pressure[metric][first], pressure[metric][second])
         fig, axes = plt.subplots(5, 2, figsize=(11, 12.3), sharex=True)
         fig.suptitle(title, fontsize=13, y=.98)
-        for column, (reference, label) in enumerate(REFERENCE_LABELS.items()):
+        for column, (reference, label) in enumerate(reference_labels.items()):
             comparison = subset.loc[subset["reference"].eq(reference)]
             axes[0, column].set_title(f"vs. {label}", pad=10)
             for row, (metric, axis_label, limits) in enumerate(GROUP_METRICS):
@@ -82,7 +85,7 @@ def render_group_plots(report):
                 if column == 0:
                     axes[row, column].set_ylabel(axis_label)
             metric, axis_label, limits = BUDGET_METRICS[column]
-            plot_group_metric(axes[-1, column], subset.loc[subset["reference"].eq("baseline")],
+            plot_group_metric(axes[-1, column], subset.loc[subset["reference"].eq(first)],
                               groups, budgets, metric, limits)
             axes[-1, column].set_ylabel(axis_label)
             axes[-1, column].set_xlabel("Daily credit allowance")
@@ -97,16 +100,20 @@ def render_group_plots(report):
 
 
 def plot_group_metric(axis, data, groups, budgets, metric, limits):
+    low, high = limits
     for number, group in enumerate(groups):
         series = data.loc[data["group"].eq(group)].set_index("budget")[metric]
-        if not series.index.is_unique or sorted(series.index) != budgets or not series.between(*limits).all():
-            raise ValueError(f"Missing or out-of-range values for {group}, {metric}")
+        if not series.index.is_unique or sorted(series.index) != budgets:
+            raise ValueError(f"Missing or duplicate budgets for {group}, {metric}")
         series = series.reindex(budgets)
+        if series.notna().any():
+            low = min(low, series.min())
+            high = max(high, series.max())
         axis.plot(budgets, series, color=PALETTE[number], marker=["o", "s", "^", "D", "v", "P"][number],
                   markersize=3.5, linewidth=1.5, label=SHORT_GROUP_LABELS.get(group, group))
-    if limits[0] < 0 < limits[1]:
+    if low < 0 < high:
         axis.axhline(0, color="#777777", linewidth=.7, zorder=0)
-    axis.set_ylim(*limits)
+    axis.set_ylim(low, high)
     axis.set_xticks(budgets, [f"{budget:.2f}" for budget in budgets])
     despine(axis)
 

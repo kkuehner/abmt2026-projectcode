@@ -1,0 +1,5 @@
+scenario	budget	dynamic	departure	metric	control	parameter	value	control_value
+fixed_10000	10000	false	false	false	-	-	-	-
+dynamic_10000	10000	true	false	false	-	-	-	-
+departure_10000	10000	false	true	false	-	-	-	-
+dynamic_departure_10000	10000	true	true	false	-	-	-	-

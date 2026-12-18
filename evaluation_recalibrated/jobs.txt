@@ -1,0 +1,18 @@
+Batch directory: /cluster/scratch/dfuere/abmt-recalibrated.Bn85B4
+Results archive: /cluster/home/dfuere/recalibrated-euler-bundle/recalibrated-results-Bn85B4.tar.gz
+Alpha calibration 24754653
+Calibration congestion 24754655
+Baseline validation 24754659
+controls simulation array 24754664
+controls evaluation array 24754669
+sensitivity simulation array 24754672
+sensitivity evaluation array 24754675
+budgets simulation array 24754678
+budgets evaluation array 24754684
+metric simulation array 24754688
+metric evaluation array 24754712
+Phase 1 policy comparison 24754718
+Phase 2 tendencies 24754720
+Phase 3B budget report 24754726
+Phase 4 distribution report 24754736
+Archive job 24754742

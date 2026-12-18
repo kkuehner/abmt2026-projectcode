@@ -1,0 +1,4 @@
+Batch directory: /cluster/scratch/dfuere/abmt-phase4.JRxEz1
+Results archive: /cluster/home/dfuere/phase4-euler-bundle/phase4-results-JRxEz1.tar.gz
+Simulation array 24726374
+Evaluation job 24726443

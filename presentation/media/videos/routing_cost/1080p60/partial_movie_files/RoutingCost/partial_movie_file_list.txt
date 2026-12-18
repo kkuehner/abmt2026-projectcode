@@ -1,0 +1,8 @@
+# This file records the segment order used by Manim.
+file 'file:/manim/media/videos/routing_cost/1080p60/partial_movie_files/RoutingCost/23131815b62608e6f4d0e08c7a111e20b2861b4ea1a1bb8bab9d530f6913c90f.mp4'
+file 'file:/manim/media/videos/routing_cost/1080p60/partial_movie_files/RoutingCost/07db0d300b60e577e558a666cbc7402f5dd3383721cb02e09dcca4f13bff5513.mp4'
+file 'file:/manim/media/videos/routing_cost/1080p60/partial_movie_files/RoutingCost/0eb3576ea5f98df3c858d079036527d87fe87214dbb9a0d022ccdb1abc5417e7.mp4'
+file 'file:/manim/media/videos/routing_cost/1080p60/partial_movie_files/RoutingCost/aea8c8216422f6e07ad9a5f3480a93629dacb67adf64268a15bb5b2b7457b961.mp4'
+file 'file:/manim/media/videos/routing_cost/1080p60/partial_movie_files/RoutingCost/1c97e3a408aaf536d3d1eed59e51887ff26903e3e9cc8cac3a4cf854a8926967.mp4'
+file 'file:/manim/media/videos/routing_cost/1080p60/partial_movie_files/RoutingCost/b79ad833298bca4b252529143561b29e857244f85e5e559a18a373d63e86dfbb.mp4'
+file 'file:/manim/media/videos/routing_cost/1080p60/partial_movie_files/RoutingCost/507f4f5da3ae85219b6afd4e5728f229d7a1a301f2816199f68cf2731e3ac3df.mp4'

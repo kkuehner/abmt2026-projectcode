@@ -1,0 +1,4 @@
+scenario	budget	metric_budget	label
+credits_1000	1000	false	1,000 credits
+equal_budget	25.4405	false	Equal budget
+metric_budget	25.4405	true	Metric budget

@@ -178,14 +178,22 @@ def match_trips(reference, policy):
     return paired
 
 
-def read_credits(credit_file, persons):
+def read_credits(credit_file, persons, extra_columns=()):
     credits = unique_index(
         pd.read_csv(credit_file, sep=";", dtype={"person_id": str}), "person_id", credit_file,
     )
     if len(credits) != len(persons) or not credits.index.isin(persons.index).all():
         raise ValueError(f"Credit export does not contain the same residents as {credit_file.parent}")
     credits["balance_below_10pct"] = credits["balance"] < 0.1 * credits["budget"]
-    return credits[["credits_used", "balance_below_10pct", "over_budget", "budget_raised"]]
+    return credits[["credits_used", "balance_below_10pct", "over_budget", "budget_raised", *extra_columns]]
+
+
+def summarize_credits(credits):
+    return {
+        "residents_over_budget_pct": 100 * credits["over_budget"].mean(),
+        "residents_with_budget_raised_pct": 100 * credits["budget_raised"].mean(),
+        "mean_credits_used": credits["credits_used"].mean(),
+    }
 
 
 def resident_outcomes(paired, credits):
@@ -256,14 +264,28 @@ def group_outcomes(resident, groups):
 def mode_transitions(paired, groups):
     paired = paired[["person_id", "mode_ref", "mode_run"]].join(groups, on="person_id")
     results = []
+    dimensions = [*GROUPS, *groups.columns.difference(GROUPS, sort=False)]
     for dimension, labels in [("all", pd.Series("All residents", index=paired.index)),
-                              *((column, paired[column]) for column in GROUPS)]:
+                              *((column, paired[column]) for column in dimensions)]:
         counts = (
             paired.groupby([labels.rename("group"), "mode_ref", "mode_run"], dropna=False)
             .size().rename("trips").reset_index()
         )
         results.append(counts.assign(dimension=dimension))
     return pd.concat(results, ignore_index=True)[["dimension", "group", "mode_ref", "mode_run", "trips"]]
+
+
+def write_comparison(reference_trips, policy_trips, credits, groups, destination, reference):
+    paired = match_trips(reference_trips, policy_trips)
+    counts = {"reference_trips": len(reference_trips), "policy_trips": len(policy_trips),
+              "matched_trips": len(paired)}
+    outcomes = group_outcomes(resident_outcomes(paired, credits), groups)
+    outcomes.to_csv(destination / f"groups_vs_{reference}.csv", index=False)
+    mode_transitions(paired, groups).to_csv(destination / f"mode_transitions_vs_{reference}.csv", index=False)
+    pd.DataFrame([counts]).to_csv(destination / f"matching_vs_{reference}.csv", index=False)
+    print(f"{destination.name} vs {reference}: {len(paired):,} matched of "
+          f"{len(reference_trips):,} reference and {len(policy_trips):,} policy trips", flush=True)
+    return outcomes
 
 
 def prepare_references(bundle, batch):
@@ -295,27 +317,13 @@ def evaluate_budget(bundle, batch, label, budget, output, credit_file):
     profile.to_csv(destination / "network_delay_15min.csv", index=False)
     for reference in REFERENCES:
         _, ref_trips = read_trips(bundle / "references" / reference)
-        paired = match_trips(ref_trips, trips)
-        print(f"{label} vs {reference}: {len(paired):,} matched of "
-              f"{len(ref_trips):,} reference and {len(trips):,} policy trips", flush=True)
-        group_outcomes(resident_outcomes(paired, credits), groups).to_csv(
-            destination / f"groups_vs_{reference}.csv", index=False,
-        )
-        mode_transitions(paired, groups).to_csv(
-            destination / f"mode_transitions_vs_{reference}.csv", index=False,
-        )
-        reference_counts = {"reference_trips": len(ref_trips), "policy_trips": len(trips),
-                            "matched_trips": len(paired)}
-        pd.DataFrame([reference_counts]).to_csv(destination / f"matching_vs_{reference}.csv", index=False)
+        write_comparison(ref_trips, trips, credits, groups, destination, reference)
 
-    summary = {"scenario": label, **scenario_summary(trips, delay, budget)}
-    summary.update({"residents_over_budget_pct": 100 * credits["over_budget"].mean(),
-                    "residents_with_budget_raised_pct": 100 * credits["budget_raised"].mean(),
-                    "mean_credits_used": credits["credits_used"].mean()})
+    summary = {"scenario": label, **scenario_summary(trips, delay, budget), **summarize_credits(credits)}
     pd.DataFrame([summary]).to_csv(destination / "summary.csv", index=False)
 
 
-def plot_sweep(summary, destination):
+def plot_sweep(summary, destination, reference_labels=None, policy_label="Phase 3B"):
     finite = summary.loc[summary["status"].eq("complete")].sort_values("budget")
     if finite.empty:
         return
@@ -327,10 +335,12 @@ def plot_sweep(summary, destination):
         "peak_delay_veh_h": "Peak network delay (veh·h)",
     }
     ref = summary.set_index("scenario")
+    if reference_labels is None:
+        reference_labels = {"baseline": "Phase 0 baseline", "credits_1000": "1,000 credits"}
     for axis, (metric, title) in zip(axes.flat, metrics.items()):
-        axis.plot(finite["budget"], finite[metric], marker="o", label="Phase 3B")
-        axis.axhline(ref.loc["baseline", metric], color="0.5", linestyle="--", label="Phase 0 baseline")
-        axis.axhline(ref.loc["credits_1000", metric], color="#c76c26", linestyle=":", label="1,000 credits")
+        axis.plot(finite["budget"], finite[metric], marker="o", label=policy_label)
+        for (reference, label), color, style in zip(reference_labels.items(), ("0.5", "#c76c26"), ("--", ":")):
+            axis.axhline(ref.loc[reference, metric], color=color, linestyle=style, label=label)
         axis.set(xlabel="Daily allowance (credits)", ylabel=title)
         axis.grid(alpha=0.25)
     axes[0, 0].legend(fontsize=8)
@@ -338,9 +348,9 @@ def plot_sweep(summary, destination):
     plt.close(fig)
 
 
-def plot_home_grid(comparisons, destination):
+def plot_home_grid(comparisons, destination, reference="credits_1000", comparison_title=None, single=None):
     home = comparisons.loc[
-        comparisons["dimension"].eq("home_grid") & comparisons["reference"].eq("credits_1000")
+        comparisons["dimension"].eq("home_grid") & comparisons["reference"].eq(reference)
         & comparisons["residents_with_matched_trips"].ge(20) & comparisons["group"].ne("Unknown")
     ].copy()
     if home.empty:
@@ -348,18 +358,27 @@ def plot_home_grid(comparisons, destination):
     home[["x", "y"]] = home["group"].str.split(",", expand=True).astype(float) / 1000 + GRID_SIZE_M / 2000
     values = "residents_with_mode_or_departure_change_pct"
     norm = Normalize(vmin=0, vmax=max(1, home[values].max()))
-    fig, axes = plt.subplots(2, 3, figsize=(13, 8), sharex=True, sharey=True, constrained_layout=True)
+    if single is None:
+        single = comparison_title is not None
+    if not single:
+        layout, figsize = (2, 3), (13, 8)
+    else:
+        layout, figsize = (1, 1), (7, 6)
+    fig, axes = plt.subplots(*layout, figsize=figsize, sharex=True, sharey=True,
+                             constrained_layout=True, squeeze=False)
     for axis in axes.flat:
         axis.set_visible(False)
     for axis, (budget, subset) in zip(axes.flat, home.groupby("budget", sort=True)):
         axis.set_visible(True)
         points = axis.scatter(subset["x"], subset["y"], c=subset[values], norm=norm, cmap="viridis",
                               marker="s", s=22)
-        axis.set(title=f"{budget:g} credits", aspect="equal")
+        axis.set(aspect="equal")
+        if not single:
+            axis.set_title(f"{budget:g} credits")
     fig.supxlabel("LV95 easting (km)")
     fig.supylabel("LV95 northing (km)")
     fig.colorbar(points, ax=list(axes.flat), label="Residents with a mode or ≥30 min departure change (%)")
-    fig.suptitle("Changes by home area vs. the 1,000-credit run")
+    fig.suptitle(comparison_title or "Changes by home area vs. the 1,000-credit run")
     fig.savefig(destination / "home_grid_changes.png", dpi=160)
     plt.close(fig)
 

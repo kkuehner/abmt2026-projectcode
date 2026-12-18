@@ -1,7 +1,8 @@
 """
 MobilityCoins - Video 2: Credits per trip  +  Where the TTI comes from
 
-Two scenes in one file:
+Render a scene:
+    manim -pqh credits_tti.py CreditCostFunctions
     manim -pqh credits_tti.py CreditsPerTrip
     manim -pqh credits_tti.py CongestionTTI
 (use -pql for a quick low-quality preview, add -t for a transparent .mov)
@@ -64,7 +65,7 @@ class LegendScene(Scene):
                                    color=MUTED, stroke_width=1.5)
         return rows, box
 
-    def walk_terms(self, targets, rows):
+    def walk_terms(self, targets, rows, *, dim_previous=True):
         """targets[i] = (mobject or list of mobjects, color), shown with legend row i."""
         highlight = None
         for i, (target, col) in enumerate(targets):
@@ -75,7 +76,7 @@ class LegendScene(Scene):
             anims.append(FadeIn(rows[i], shift=0.25 * RIGHT))
             anims.append(Create(new_box) if highlight is None
                          else ReplacementTransform(highlight, new_box))
-            if i > 0:
+            if dim_previous and i > 0:
                 anims.append(rows[i - 1].animate.set_opacity(0.45))
             self.play(*anims, run_time=1.0)
             self.wait(HOLD)
@@ -98,6 +99,80 @@ def bullet(tex, col, font_size=38):
     return VGroup(d, t).arrange(RIGHT, buff=0.25)
 
 
+def show_car_formula(scene, colors=(C_CAR, C_BASE, C_DELTA, C_DIST, C_SUM, C_PRICE, C_LEN),
+                     *, dim_previous=True):
+    eq = MathTex(
+        r"c_{\text{car}}", r"=", r"c_0", r"+", r"\delta", r"\cdot",
+        r"\ln(1 + d_{\text{km}})", r"+", r"\sum_{l \in \text{route}}",
+        r"p(\text{TTI}_l)", r"\cdot", r"L_l",
+        font_size=56, color=FG,
+    ).move_to(UP * 2.4)
+    car, _, base, _, factor, _, distance, _, route, price, _, length = eq
+    terms = [
+        (car, r"c_{\text{car}}", "Credits of a car trip", ""),
+        (base, r"c_0", "Base charge per trip", "1.0"),
+        (factor, r"\delta", "Distance factor", "2.0"),
+        (distance, r"\ln(1+d)", "Distance driven, damped", "d in km"),
+        (route, r"\textstyle\sum_l", "All links of the route", ""),
+        (price, r"p(\text{TTI}_l)", "Congestion price per km", "0 / 0.5 / 1.0"),
+        (length, r"L_l", "Link length", "km"),
+    ]
+
+    scene.play(Write(eq), run_time=2)
+    scene.wait(0.8)
+    rows, box = scene.build_legend([
+        (symbol, meaning, value, color)
+        for (_, symbol, meaning, value), color in zip(terms, colors)
+    ], top=0.85)
+    scene.play(Create(box), run_time=0.6)
+    scene.walk_terms([(term[0], color) for term, color in zip(terms, colors)],
+                     rows, dim_previous=dim_previous)
+    return eq, rows, box
+
+
+class CreditCostFunctions(LegendScene):
+    def construct(self):
+        car_blue = "#005CB8" if LIGHT_THEME else "#75BFFF"
+        orange = "#BB4900" if LIGHT_THEME else "#FFAB63"
+        green = "#11743C" if LIGHT_THEME else "#73DC84"
+        teal = "#007784" if LIGHT_THEME else "#6CE2E8"
+        magenta = "#AA1C79" if LIGHT_THEME else "#FF80CD"
+        red = "#BC2537" if LIGHT_THEME else "#FF8F9A"
+        purple = "#6638AC" if LIGHT_THEME else "#C5A3FF"
+        colors = (car_blue, orange, green, teal, magenta, red, purple)
+        eq, rows, box = show_car_formula(self, colors, dim_previous=False)
+
+        car_terms = list(eq.tex_strings)
+        car_terms[2] = "1"
+        car_terms[4] = "2"
+        car = MathTex(*car_terms, font_size=56, color=FG).move_to(eq)
+        for index, color in zip((0, 2, 4, 6, 8, 9, 11), colors):
+            car[index].set_color(color)
+        self.play(FadeOut(rows, shift=0.25 * DOWN), FadeOut(box), run_time=0.8)
+        self.play(TransformMatchingTex(eq, car), run_time=0.8)
+
+        pt = MathTex(
+            r"c_{\text{PT}}", r"=",
+            r"\begin{cases}0.75 & \text{peak departure}\\"
+            r"0.50 & \text{off-peak departure}\end{cases}",
+            font_size=48, color=FG,
+        ).move_to(UP * 0.75)
+        bike = MathTex(r"c_{\text{bike}}", r"=", r"0.10", font_size=48, color=FG).move_to(DOWN * 1.15)
+        walk = MathTex(r"c_{\text{walk}}", r"=", r"0", font_size=48, color=FG).move_to(DOWN * 2.25)
+        for formula, color in [(pt, magenta), (bike, green), (walk, orange)]:
+            formula[0].set_color(color)
+            formula.shift((car[1].get_x() - formula[1].get_x()) * RIGHT)
+
+        peak_hours = Text("Peak hours 07:00–09:00 and 16:00–19:00", font_size=22, color=FG)
+        peak_hours.next_to(pt[2], DOWN, buff=0.18).align_to(pt[2], LEFT)
+        self.play(Write(pt), FadeIn(peak_hours), run_time=1.3)
+        self.wait(1.2)
+        self.play(Write(bike), run_time=0.8)
+        self.wait(0.6)
+        self.play(Write(walk), run_time=0.8)
+        self.wait(3)
+
+
 # ==========================================================================
 # Scene 1: credits per trip
 # ==========================================================================
@@ -106,29 +181,7 @@ class CreditsPerTrip(LegendScene):
         # ------------------------------------------------------------------
         # 1) Car formula, term by term
         # ------------------------------------------------------------------
-        eq = MathTex(
-            r"c_{\text{car}}", r"=", r"c_0", r"+", r"\delta", r"\cdot",
-            r"\ln(1 + d_{\text{km}})", r"+", r"\sum_{l \in \text{route}}",
-            r"p(\text{TTI}_l)", r"\cdot", r"L_l",
-            font_size=56, color=FG,
-        ).move_to(UP * 2.4)
-        CC, _, C0, _, DELTA, _, LN, _, SUM, P, _, L = eq
-
-        self.play(Write(eq), run_time=2)
-        self.wait(0.8)
-
-        rows, box = self.build_legend([
-            (r"c_{\text{car}}", "Credits of a car trip", "", C_CAR),
-            (r"c_0", "Base charge per trip", "1.0", C_BASE),
-            (r"\delta", "Distance factor", "2.0", C_DELTA),
-            (r"\ln(1+d)", "Distance driven, damped", "d in km", C_DIST),
-            (r"\sum_l", "All links of the route", "", C_SUM),
-            (r"p(\text{TTI}_l)", "Congestion price per km", "0 / 0.5 / 1.0", C_PRICE),
-            (r"L_l", "Link length", "km", C_LEN),
-        ], top=0.85)
-        self.play(Create(box), run_time=0.6)
-        self.walk_terms([(CC, C_CAR), (C0, C_BASE), (DELTA, C_DELTA), (LN, C_DIST),
-                         (SUM, C_SUM), (P, C_PRICE), (L, C_LEN)], rows)
+        eq, rows, box = show_car_formula(self)
         self.play(FadeOut(rows), FadeOut(box))
 
         # ------------------------------------------------------------------
